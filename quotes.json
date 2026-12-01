@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T10:30Z",
+ "generated_at": "2026-12-01T11:27Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -62,17 +62,18 @@
     "verified": "page text"
    },
    {
-    "source": "E3G",
-    "title": "Europe must maintain momentum on energy and climate cooperation at the EU-UK Summit",
-    "url": "https://www.e3g.org/news/europe-must-maintain-momentum-on-energy-and-climate-cooperation-at-the-eu-uk-summit/",
-    "date": "2026-11-18",
-    "quote": "E3G’s briefing, Closing the North Seas delivery gap: Political leadership to deliver affordability and security from offshore wind, sets out the key actions needed from European leaders to successfully deploy the 300GW of offshore wind ambition. Offshore wind in the North Seas is a strategic opportunity to secure clean homegrown electricity, promote integration of the European market, and transform the region into a clean industrial powerhouse. Published 17 November 2026.",
-    "pieces": [
-     "E3G’s briefing, Closing the North Seas delivery gap: Political leadership to deliver affordability and security from offshore wind, sets out the key actions needed from European leaders to successfully deploy the 300GW of offshore wind ambition. Offshore wind in the North Seas is a strategic opportunity to secure clean homegrown electricity, promote integration of the European market, and transform the region into a clean industrial powerhouse. Published 17 November 2026."
-    ],
+    "source": "Cornwall Insight",
+    "title": "GB Electricity - Flexibility Markets Continue to Evolve",
+    "url": "https://www.cornwall-insight.com/insight-articles/gb-electricity-flexibility-markets-continue-to-evolve/",
+    "date": "2026-11-25",
+    "quote": "The mix of technologies on the system has changed dramatically. Coal-fired power stations have closed, renewables have grown, and battery storage has expanded rapidly. As a result, older services are being phased out and replaced with new ones designed for today’s system. […] The scale of change is striking. Total flexibility capacity, excluding customer demand-side response, has almost quadrupled in the last decade, and it is expected to keep growing to meet future needs.",
     "tag": null,
-    "link": "https://www.e3g.org/news/europe-must-maintain-momentum-on-energy-and-climate-cooperation-at-the-eu-uk-summit/#:~:text=E3G%E2%80%99s%20briefing%2C%20Closing%20the%20North%20Seas%20delivery,clean%20industrial%20powerhouse.%20Published%2017%20November%202026.",
-    "verified": "page text"
+    "verified": "page text",
+    "pieces": [
+     "The mix of technologies on the system has changed dramatically. Coal-fired power stations have closed, renewables have grown, and battery storage has expanded rapidly. As a result, older services are being phased out and replaced with new ones designed for today’s system.",
+     "The scale of change is striking. Total flexibility capacity, excluding customer demand-side response, has almost quadrupled in the last decade, and it is expected to keep growing to meet future needs."
+    ],
+    "link": "https://www.cornwall-insight.com/insight-articles/gb-electricity-flexibility-markets-continue-to-evolve/#:~:text=The%20mix%20of%20technologies%20on%20the%20system,to%20keep%20growing%20to%20meet%20future%20needs."
    },
    {
     "source": "Energy UK",
@@ -794,15 +795,27 @@
   "brent": [
    {
     "source": "CNBC Economy",
-    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "title": "U.S. crude oil posts biggest monthly loss since March 2020",
     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
     "date": "2026-11-30",
-    "quote": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting. Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-    "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "standfirst": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-    "tag": "First monthly fall",
+    "quote": "U.S. crude oil posts biggest monthly loss since March 2020. Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+    "tag": "Biggest fall since 2020",
     "verified": "publisher feed",
-    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=Oil%20prices%20set%20for%20first%20monthly%20decline%20since%20June%20as%20rifts%20emerge%20at%20OPEC%2B%20meeting"
+    "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
+    "standfirst": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=U.S.%20crude%20oil%20posts%20biggest%20monthly%20loss%20since%20March%202020"
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+    "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+    "date": "2026-11-30",
+    "quote": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving. There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+    "tag": "OPEC cohesion",
+    "verified": "publisher feed",
+    "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+    "standfirst": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+    "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html#:~:text=Saudi%20Energy%20Minister%20says%20OPEC%20is%20not%20breaking%20up%20after%20report%20Iraq%20is%20considering%20leaving"
    },
    {
     "source": "CNBC Economy",
@@ -851,19 +864,6 @@
     ],
     "tag": "Supply shock",
     "link": "https://niesr.ac.uk/blog/return-energy-shock#:~:text=We%20must%20state%20two%20things%20about%20this,burst%20of%20price%20pressure%20in%20that%20month.",
-    "verified": "page text"
-   },
-   {
-    "source": "Carbon Tracker",
-    "title": "Oil’s growth engine is changing – and so are the risks of new production",
-    "url": "https://carbontracker.org/oils-growth-engine-is-changing-and-so-are-the-risks-of-new-production/",
-    "date": "2026-11-19",
-    "quote": "The IEA’s Stated Policies Scenario sees oil demand levelling off around 103 million barrels per day by 2030, before gradually declining. Its Current Policies Scenario shows continued growth, while an additional response to the energy crisis could accelerate the shift away from imported fuels.",
-    "pieces": [
-     "The IEA’s Stated Policies Scenario sees oil demand levelling off around 103 million barrels per day by 2030, before gradually declining. Its Current Policies Scenario shows continued growth, while an additional response to the energy crisis could accelerate the shift away from imported fuels."
-    ],
-    "tag": null,
-    "link": "https://carbontracker.org/oils-growth-engine-is-changing-and-so-are-the-risks-of-new-production/#:~:text=The%20IEA%E2%80%99s%20Stated%20Policies%20Scenario%20sees%20oil,accelerate%20the%20shift%20away%20from%20imported%20fuels.",
     "verified": "page text"
    },
    {
@@ -1201,6 +1201,19 @@
     "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=Wholesale%20gas%20prices%2C%20paid%20by%20suppliers%2C%20were,to%20%C2%A360%20extra%20a%20month%20in%20winter."
    },
    {
+    "source": "Resolution Foundation",
+    "title": "Rebellious kids, gaming teens and distracting colleagues",
+    "url": "https://www.resolutionfoundation.org/comment/rebellious-kids-gaming-teens-and-distracting-colleagues/",
+    "date": "2026-11-27",
+    "quote": "Unfortunately, one big change over the last seven years has been the cost of energy bills, and this week Ofgem confirmed the brow-furrowing news that the price cap would jump by more than a quarter come the new year. All the more worrying, then, that the Government has chosen to implement a poorly-targeted energy support scheme that fails to reach one-in-eight of the poorest half of households in England, despite helping 80 per cent of households overall.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Unfortunately, one big change over the last seven years has been the cost of energy bills, and this week Ofgem confirmed the brow-furrowing news that the price cap would jump by more than a quarter come the new year. All the more worrying, then, that the Government has chosen to implement a poorly-targeted energy support scheme that fails to reach one-in-eight of the poorest half of households in England, despite helping 80 per cent of households overall."
+    ],
+    "link": "https://www.resolutionfoundation.org/comment/rebellious-kids-gaming-teens-and-distracting-colleagues/#:~:text=Unfortunately%2C%20one%20big%20change%20over%20the%20last,helping%2080%20per%20cent%20of%20households%20overall."
+   },
+   {
     "source": "Cornwall Insight",
     "title": "Energy Bills Rise in January with Little Relief in Sight for Spring",
     "url": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/",
@@ -1212,19 +1225,6 @@
     "tag": null,
     "verified": "page text",
     "link": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/#:~:text=The%20rises%20in%20October%20and%20January%2C%20and,in%20a%20return%20to%20pre%2Dconflict%20price%20levels."
-   },
-   {
-    "source": "Energy UK",
-    "title": "Energy UK responds to Ofgem’s latest price cap",
-    "url": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-ofgems-latest-price-cap/",
-    "date": "2026-11-25",
-    "quote": "“Despite welcome support from Government with the VAT cut on electricity and the £100 household payment, customers will in effect be paying more for their energy than they did during the height of the 2022/23 crisis. Energy suppliers continue to do all they can to help customers, providing a range of support to those in need, but this scale of price rise requires a stronger Government response.",
-    "pieces": [
-     "“Despite welcome support from Government with the VAT cut on electricity and the £100 household payment, customers will in effect be paying more for their energy than they did during the height of the 2022/23 crisis. Energy suppliers continue to do all they can to help customers, providing a range of support to those in need, but this scale of price rise requires a stronger Government response."
-    ],
-    "tag": null,
-    "link": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-ofgems-latest-price-cap/#:~:text=%E2%80%9CDespite%20welcome%20support%20from%20Government%20with%20the,price%20rise%20requires%20a%20stronger%20Government%20response.",
-    "verified": "page text"
    }
   ],
   "baddebt": [
@@ -1561,6 +1561,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+    "date": "2026-12-01",
+    "quote": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates. The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "standfirst": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
+    "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html#:~:text=Iran%2Dbacked%20Houthis%20fire%20cruise%20missiles%20toward%20Riyadh%2C%20Saudi%2Dled%20coalition%20says%2C%20as%20fighting%20escalates"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
     "date": "2026-11-30",
@@ -1573,27 +1585,41 @@
    },
    {
     "source": "CNBC Economy",
-    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "title": "U.S. crude oil posts biggest monthly loss since March 2020",
     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
     "date": "2026-11-30",
-    "quote": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting. Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-    "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "standfirst": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-    "tag": "First monthly fall",
+    "quote": "U.S. crude oil posts biggest monthly loss since March 2020. Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+    "tag": "Biggest fall since 2020",
     "verified": "publisher feed",
-    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=Oil%20prices%20set%20for%20first%20monthly%20decline%20since%20June%20as%20rifts%20emerge%20at%20OPEC%2B%20meeting"
+    "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
+    "standfirst": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=U.S.%20crude%20oil%20posts%20biggest%20monthly%20loss%20since%20March%202020"
    },
    {
     "source": "CNBC Economy",
-    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-    "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-    "date": "2026-11-29",
-    "quote": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports. The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
-    "headline": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-    "standfirst": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
-    "tag": "Escalation",
+    "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+    "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+    "date": "2026-11-30",
+    "quote": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving. There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+    "tag": "OPEC cohesion",
     "verified": "publisher feed",
-    "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html#:~:text=Saudi%2Dled%20coalition%20strikes%20Houthi%20targets%20as%20the%20Iran%2Dbacked%20group%20vows%20to%20hit%20key%20ports"
+    "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+    "standfirst": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+    "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html#:~:text=Saudi%20Energy%20Minister%20says%20OPEC%20is%20not%20breaking%20up%20after%20report%20Iraq%20is%20considering%20leaving"
+   },
+   {
+    "source": "Oxford Economics",
+    "title": "MENA Key Themes 2027",
+    "url": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/",
+    "date": "2026-11-30",
+    "quote": "The regional war hit MENA hard in 2026, and we expect regional GDP to contract by 3% this year. The Gulf took the biggest blow, with GCC output forecast to fall by 5.4%. […] We expect growth to rebound strongly in 2027. We forecast MENA GDP growth of 4.5% and GCC growth of 4.9%, although our view of the Gulf is more cautious than consensus. Four key themes will shape the region’s outlook.",
+    "tag": "GCC output -5.4%",
+    "verified": "page text",
+    "pieces": [
+     "The regional war hit MENA hard in 2026, and we expect regional GDP to contract by 3% this year. The Gulf took the biggest blow, with GCC output forecast to fall by 5.4%.",
+     "We expect growth to rebound strongly in 2027. We forecast MENA GDP growth of 4.5% and GCC growth of 4.9%, although our view of the Gulf is more cautious than consensus. Four key themes will shape the region’s outlook."
+    ],
+    "link": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/#:~:text=The%20regional%20war%20hit%20MENA%20hard%20in,key%20themes%20will%20shape%20the%20region%E2%80%99s%20outlook."
    },
    {
     "source": "BBC Business",
@@ -1608,30 +1634,6 @@
     "tag": "Winter price warning",
     "verified": "page text",
     "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=The%20head%20of%20the%20International%20Energy%20Agency,how%20it%20was%20before%20the%20Iran%20war."
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-    "url": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-    "date": "2026-11-27",
-    "quote": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’. Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
-    "headline": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-    "standfirst": "Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html#:~:text=Two%20Italians%20killed%20in%20Kuwait%20drone%20attack%3B%20Trump%20says%20Iran%20war%20ends%20%E2%80%98whenever%20I%20want%20it%E2%80%99"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-    "date": "2026-11-24",
-    "quote": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions. Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "headline": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "standfirst": "Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "tag": "Escalation",
-    "link": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html#:~:text=Iran%20says%20three%20tankers%20hit%20mines%20in%20Hormuz%20despite%20U.S.%20escort%2C%20as%20Treasury%20widens%20sanctions",
-    "verified": "publisher feed"
    },
    {
     "source": "CNBC Economy",
