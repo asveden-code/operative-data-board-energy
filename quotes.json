@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:27Z",
+ "generated_at": "2026-12-02T11:07Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -795,6 +795,18 @@
   "brent": [
    {
     "source": "CNBC Economy",
+    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+    "date": "2026-12-02",
+    "quote": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade. Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+    "tag": "Blockade leaking",
+    "verified": "publisher feed",
+    "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "standfirst": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+    "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html#:~:text=Senate%20Democrats%20move%20to%20curb%20Iran%20war%20funds%20as%20oil%20slips%20past%20U.S.%20blockade"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "U.S. crude oil posts biggest monthly loss since March 2020",
     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
     "date": "2026-11-30",
@@ -839,18 +851,6 @@
     "standfirst": "Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
     "tag": "Escalation",
     "link": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html#:~:text=Iran%20says%20three%20tankers%20hit%20mines%20in%20Hormuz%20despite%20U.S.%20escort%2C%20as%20Treasury%20widens%20sanctions",
-    "verified": "publisher feed"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "IEA chief sees no 'credible pathway' back to pre-war normality in the Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html",
-    "date": "2026-11-18",
-    "quote": "IEA chief sees no 'credible pathway' back to pre-war normality in the Strait of Hormuz. The Iran war has 'crushed' confidence in the Strait of Hormuz as a reliable energy and goods corridor, the IEA's chief warned.",
-    "headline": "IEA chief sees no 'credible pathway' back to pre-war normality in the Strait of Hormuz",
-    "standfirst": "The Iran war has 'crushed' confidence in the Strait of Hormuz as a reliable energy and goods corridor, the IEA's chief warned.",
-    "tag": "Structural shift",
-    "link": "https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html#:~:text=IEA%20chief%20sees%20no%20%27credible%20pathway%27%20back%20to%20pre%2Dwar%20normality%20in%20the%20Strait%20of%20Hormuz",
     "verified": "publisher feed"
    },
    {
@@ -1561,6 +1561,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+    "date": "2026-12-02",
+    "quote": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade. Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+    "tag": "Blockade leaking",
+    "verified": "publisher feed",
+    "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "standfirst": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+    "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html#:~:text=Senate%20Democrats%20move%20to%20curb%20Iran%20war%20funds%20as%20oil%20slips%20past%20U.S.%20blockade"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
     "date": "2026-12-01",
@@ -1634,18 +1646,6 @@
     "tag": "Winter price warning",
     "verified": "page text",
     "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=The%20head%20of%20the%20International%20Energy%20Agency,how%20it%20was%20before%20the%20Iran%20war."
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "IEA chief sees no 'credible pathway' back to pre-war normality in the Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html",
-    "date": "2026-11-18",
-    "quote": "IEA chief sees no 'credible pathway' back to pre-war normality in the Strait of Hormuz. The Iran war has 'crushed' confidence in the Strait of Hormuz as a reliable energy and goods corridor, the IEA's chief warned.",
-    "headline": "IEA chief sees no 'credible pathway' back to pre-war normality in the Strait of Hormuz",
-    "standfirst": "The Iran war has 'crushed' confidence in the Strait of Hormuz as a reliable energy and goods corridor, the IEA's chief warned.",
-    "tag": "Structural shift",
-    "link": "https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html#:~:text=IEA%20chief%20sees%20no%20%27credible%20pathway%27%20back%20to%20pre%2Dwar%20normality%20in%20the%20Strait%20of%20Hormuz",
-    "verified": "publisher feed"
    }
   ],
   "ttf": [
