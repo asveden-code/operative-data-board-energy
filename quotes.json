@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:07Z",
+ "generated_at": "2026-12-03T12:31Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -457,6 +457,20 @@
   ],
   "prod": [
    {
+    "source": "BBC Business",
+    "title": "Decision on Rosebank oil field likely to be pushed into next year",
+    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
+    "date": "2026-12-02",
+    "quote": "A decision on the controversial Rosebank oil field is likely to be pushed into next year, MPs believe. The BBC has spoken to politicians from both sides of the debate who believe Energy Secretary Miatta Fahnbulleh will wait until 2027 to officially decide whether to approve the project.",
+    "pieces": [
+     "A decision on the controversial Rosebank oil field is likely to be pushed into next year, MPs believe.",
+     "The BBC has spoken to politicians from both sides of the debate who believe Energy Secretary Miatta Fahnbulleh will wait until 2027 to officially decide whether to approve the project."
+    ],
+    "tag": "Decision delayed",
+    "verified": "page text",
+    "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o#:~:text=A%20decision%20on%20the%20controversial%20Rosebank%20oil,officially%20decide%20whether%20to%20approve%20the%20project."
+   },
+   {
     "source": "Carbon Tracker",
     "title": "Beyond COP31: The energy transition won’t wait for political consensus",
     "url": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/",
@@ -510,6 +524,21 @@
     "verified": "page text"
    },
    {
+    "source": "BBC Business",
+    "title": "Decision on Rosebank oil field likely to be pushed into next year",
+    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
+    "date": "2026-12-02",
+    "quote": "The prime minister said he wanted a more \"pragmatic\" approach to the North Sea, which was interpreted as him being more open to approving Rosebank and Jackdaw. The government approved the Jackdaw gas field in October and gas started flowing from the site in November. But Rosebank is seen as more controversial, because of its impact on the climate and the fact that oil is traded internationally.",
+    "pieces": [
+     "The prime minister said he wanted a more \"pragmatic\" approach to the North Sea, which was interpreted as him being more open to approving Rosebank and Jackdaw.",
+     "The government approved the Jackdaw gas field in October and gas started flowing from the site in November.",
+     "But Rosebank is seen as more controversial, because of its impact on the climate and the fact that oil is traded internationally."
+    ],
+    "tag": null,
+    "verified": "page text",
+    "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o#:~:text=The%20prime%20minister%20said%20he%20wanted%20a,the%20fact%20that%20oil%20is%20traded%20internationally."
+   },
+   {
     "source": "Carbon Tracker",
     "title": "Beyond COP31: The energy transition won’t wait for political consensus",
     "url": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/",
@@ -520,34 +549,6 @@
     ],
     "tag": null,
     "link": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/#:~:text=The%20longer%2Dterm%20outlook%20is%20less%20favourable%20for,importing%20countries%20accelerate%20their%20shift%20towards%20alternatives.",
-    "verified": "page text"
-   },
-   {
-    "source": "Carbon Tracker",
-    "title": "Oil’s growth engine is changing – and so are the risks of new production",
-    "url": "https://carbontracker.org/oils-growth-engine-is-changing-and-so-are-the-risks-of-new-production/",
-    "date": "2026-11-19",
-    "quote": "Crucially, the IEA also finds that much more substitution is already economically competitive using today’s technologies. That has important consequences for investment: the WEO finds that a difference of just 4% in oil demand between two of its scenarios in 2035 translates into a 13% difference in oil prices.",
-    "pieces": [
-     "Crucially, the IEA also finds that much more substitution is already economically competitive using today’s technologies.",
-     "That has important consequences for investment: the WEO finds that a difference of just 4% in oil demand between two of its scenarios in 2035 translates into a 13% difference in oil prices."
-    ],
-    "tag": null,
-    "link": "https://carbontracker.org/oils-growth-engine-is-changing-and-so-are-the-risks-of-new-production/#:~:text=Crucially%2C%20the%20IEA%20also%20finds%20that%20much,into%20a%2013%25%20difference%20in%20oil%20prices.",
-    "verified": "page text"
-   },
-   {
-    "source": "Carbon Tracker",
-    "title": "Oil’s growth engine is changing – and so are the risks of new production",
-    "url": "https://carbontracker.org/oils-growth-engine-is-changing-and-so-are-the-risks-of-new-production/",
-    "date": "2026-11-19",
-    "quote": "Electrification allows economies to expand mobility and other energy services without equivalent increases in fossil-fuel consumption. As a prime example the IEA estimates that electric vehicles are already displacing around 2.3 million barrels of oil per day globally in 2026, despite slower growth in some major vehicle markets.",
-    "pieces": [
-     "Electrification allows economies to expand mobility and other energy services without equivalent increases in fossil-fuel consumption.",
-     "As a prime example the IEA estimates that electric vehicles are already displacing around 2.3 million barrels of oil per day globally in 2026, despite slower growth in some major vehicle markets."
-    ],
-    "tag": null,
-    "link": "https://carbontracker.org/oils-growth-engine-is-changing-and-so-are-the-risks-of-new-production/#:~:text=Electrification%20allows%20economies%20to%20expand%20mobility%20and,slower%20growth%20in%20some%20major%20vehicle%20markets.",
     "verified": "page text"
    }
   ],
@@ -794,6 +795,34 @@
   ],
   "brent": [
    {
+    "source": "BBC Business",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+    "date": "2026-12-03",
+    "quote": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC. The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas. It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation. Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
+    "pieces": [
+     "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
+     "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
+     "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
+     "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling."
+    ],
+    "tag": "Record monthly fall",
+    "verified": "page text",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Petrol%20prices%20saw%20their%20biggest%20monthly%20fall,out%20earlier%20this%20year%2C%20sending%20prices%20spiralling."
+   },
+   {
+    "source": "The Economist",
+    "title": "Is OPEC about to implode?",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+    "date": "2026-12-03",
+    "quote": "Is OPEC about to implode?. Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "tag": "OPEC cohesion",
+    "verified": "publisher feed",
+    "headline": "Is OPEC about to implode?",
+    "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
+   },
+   {
     "source": "CNBC Economy",
     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
@@ -819,18 +848,6 @@
    },
    {
     "source": "CNBC Economy",
-    "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-    "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-    "date": "2026-11-30",
-    "quote": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving. There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
-    "tag": "OPEC cohesion",
-    "verified": "publisher feed",
-    "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-    "standfirst": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
-    "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html#:~:text=Saudi%20Energy%20Minister%20says%20OPEC%20is%20not%20breaking%20up%20after%20report%20Iraq%20is%20considering%20leaving"
-   },
-   {
-    "source": "CNBC Economy",
     "title": "Iran war could shatter rising expectations of surplus oil supply in coming months",
     "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
     "date": "2026-11-28",
@@ -840,18 +857,6 @@
     "tag": "November sell-off",
     "verified": "publisher feed",
     "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html#:~:text=Iran%20war%20could%20shatter%20rising%20expectations%20of%20surplus%20oil%20supply%20in%20coming%20months"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-    "date": "2026-11-24",
-    "quote": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions. Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "headline": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "standfirst": "Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "tag": "Escalation",
-    "link": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html#:~:text=Iran%20says%20three%20tankers%20hit%20mines%20in%20Hormuz%20despite%20U.S.%20escort%2C%20as%20Treasury%20widens%20sanctions",
-    "verified": "publisher feed"
    },
    {
     "source": "NIESR",
@@ -924,6 +929,21 @@
    },
    {
     "source": "BBC Business",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+    "date": "2026-12-03",
+    "quote": "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\". That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme. These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said.",
+    "pieces": [
+     "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\".",
+     "That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme.",
+     "These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said."
+    ],
+    "tag": null,
+    "verified": "page text",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Simon%20French%2C%20chief%20economist%20at%20investment%20bank,Europe%20and%20low%20storage%20levels%2C%20French%20said."
+   },
+   {
+    "source": "BBC Business",
     "title": "Energy bills to rise by 26% from January after gas prices surge",
     "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o",
     "date": "2026-11-25",
@@ -961,19 +981,6 @@
     "tag": null,
     "verified": "page text",
     "link": "https://www.cornwall-insight.com/press-releases/energy-bills-set-for-steep-rise-in-january/#:~:text=As%20with%20October%E2%80%99s%20price%20cap%20rise%2C%20this,into%20winter%2C%20adding%20further%20pressure%20on%20costs."
-   },
-   {
-    "source": "E3G",
-    "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
-    "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
-    "date": "2026-11-02",
-    "quote": "UK household energy bills could increase by as much as a quarter, or by £470 a year, in January 2027 due to the closure of the Strait of Hormuz and the resulting surge in global gas prices. This will hurt for households who are already struggling with a cost-of-living crisis. It is also a stark reminder of the UK’s continued dependence on international gas markets and the urgent need to move to a cleaner more-resilient energy system.",
-    "pieces": [
-     "UK household energy bills could increase by as much as a quarter, or by £470 a year, in January 2027 due to the closure of the Strait of Hormuz and the resulting surge in global gas prices. This will hurt for households who are already struggling with a cost-of-living crisis. It is also a stark reminder of the UK’s continued dependence on international gas markets and the urgent need to move to a cleaner more-resilient energy system."
-    ],
-    "tag": null,
-    "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=UK%20household%20energy%20bills%20could%20increase%20by,move%20to%20a%20cleaner%20more%2Dresilient%20energy%20system.",
-    "verified": "page text"
    }
   ],
   "power": [
@@ -1228,6 +1235,19 @@
    }
   ],
   "baddebt": [
+   {
+    "source": "Energy UK",
+    "title": "Energy UK responds to Ofgem’s latest price cap",
+    "url": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-ofgems-latest-price-cap/",
+    "date": "2026-11-25",
+    "quote": "“This is the biggest increase in the price cap since following Russia’s invasion of Ukraine – and it could not come at a worse time as cold temperatures start to bite and with household energy debt already at record levels.",
+    "pieces": [
+     "“This is the biggest increase in the price cap since following Russia’s invasion of Ukraine – and it could not come at a worse time as cold temperatures start to bite and with household energy debt already at record levels."
+    ],
+    "tag": "Record debt",
+    "verified": "page text",
+    "link": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-ofgems-latest-price-cap/#:~:text=%E2%80%9CThis%20is%20the%20biggest%20increase%20in%20the,household%20energy%20debt%20already%20at%20record%20levels."
+   },
    {
     "source": "Energy UK",
     "title": "Energy UK responds to joint debt strategy from Government and Ofgem",
@@ -1561,6 +1581,30 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+    "date": "2026-12-03",
+    "quote": "Iran threatens to retaliate regionwide if its energy sites are hit. Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "standfirst": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html#:~:text=Iran%20threatens%20to%20retaliate%20regionwide%20if%20its%20energy%20sites%20are%20hit"
+   },
+   {
+    "source": "The Economist",
+    "title": "Is OPEC about to implode?",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+    "date": "2026-12-03",
+    "quote": "Is OPEC about to implode?. Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "tag": "OPEC cohesion",
+    "verified": "publisher feed",
+    "headline": "Is OPEC about to implode?",
+    "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
     "date": "2026-12-02",
@@ -1582,18 +1626,6 @@
     "headline": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
     "standfirst": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
     "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html#:~:text=Iran%2Dbacked%20Houthis%20fire%20cruise%20missiles%20toward%20Riyadh%2C%20Saudi%2Dled%20coalition%20says%2C%20as%20fighting%20escalates"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-    "date": "2026-11-30",
-    "quote": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims. Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-    "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "standfirst": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html#:~:text=Third%20tanker%20hits%20naval%20mine%20in%20Strait%20of%20Hormuz%2C%20IRGC%20claims"
    },
    {
     "source": "CNBC Economy",
@@ -1632,20 +1664,6 @@
      "We expect growth to rebound strongly in 2027. We forecast MENA GDP growth of 4.5% and GCC growth of 4.9%, although our view of the Gulf is more cautious than consensus. Four key themes will shape the region’s outlook."
     ],
     "link": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/#:~:text=The%20regional%20war%20hit%20MENA%20hard%20in,key%20themes%20will%20shape%20the%20region%E2%80%99s%20outlook."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-    "date": "2026-11-29",
-    "quote": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe. Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
-    "pieces": [
-     "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
-     "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war."
-    ],
-    "tag": "Winter price warning",
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=The%20head%20of%20the%20International%20Energy%20Agency,how%20it%20was%20before%20the%20Iran%20war."
    }
   ],
   "ttf": [
@@ -1690,6 +1708,21 @@
    },
    {
     "source": "BBC Business",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+    "date": "2026-12-03",
+    "quote": "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\". That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme. These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said.",
+    "pieces": [
+     "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\".",
+     "That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme.",
+     "These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said."
+    ],
+    "tag": null,
+    "verified": "page text",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Simon%20French%2C%20chief%20economist%20at%20investment%20bank,Europe%20and%20low%20storage%20levels%2C%20French%20said."
+   },
+   {
+    "source": "BBC Business",
     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
     "date": "2026-11-29",
@@ -1714,19 +1747,6 @@
     "tag": null,
     "link": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/#:~:text=The%20longer%2Dterm%20outlook%20is%20less%20favourable%20for,importing%20countries%20accelerate%20their%20shift%20towards%20alternatives.",
     "verified": "page text"
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Energy Bills Set for Steep Rise in January",
-    "url": "https://www.cornwall-insight.com/press-releases/energy-bills-set-for-steep-rise-in-january/",
-    "date": "2026-11-18",
-    "quote": "As with October’s price cap rise, this increase reflects high and volatile wholesale market prices, particularly for gas. The continuing conflict in the Middle East has seen disruption to gas exports and left European gas storage at record lows heading into winter, adding further pressure on costs.",
-    "pieces": [
-     "As with October’s price cap rise, this increase reflects high and volatile wholesale market prices, particularly for gas. The continuing conflict in the Middle East has seen disruption to gas exports and left European gas storage at record lows heading into winter, adding further pressure on costs."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/energy-bills-set-for-steep-rise-in-january/#:~:text=As%20with%20October%E2%80%99s%20price%20cap%20rise%2C%20this,into%20winter%2C%20adding%20further%20pressure%20on%20costs."
    }
   ]
  }
