@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:31Z",
+ "generated_at": "2026-12-04T11:19Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -351,18 +351,6 @@
    },
    {
     "source": "CNBC Economy",
-    "title": "Data center electricity use could double by 2030, IEA says",
-    "url": "https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html",
-    "date": "2026-11-20",
-    "quote": "Data center electricity use could double by 2030, IEA says. Global electricity use by data centers could double by 2030 as the AI boom adds pressure to power grids across the world, according to the IEA.",
-    "headline": "Data center electricity use could double by 2030, IEA says",
-    "standfirst": "Global electricity use by data centers could double by 2030 as the AI boom adds pressure to power grids across the world, according to the IEA.",
-    "tag": "Forecast",
-    "link": "https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html#:~:text=Data%20center%20electricity%20use%20could%20double%20by%202030%2C%20IEA%20says",
-    "verified": "publisher feed"
-   },
-   {
-    "source": "CNBC Economy",
     "title": "The AI data center boom is driving billions into private infrastructure",
     "url": "https://www.cnbc.com/2026/11/23/infrastructure-assets-inflation-investors-ai.html",
     "date": "2026-11-23",
@@ -402,6 +390,38 @@
    }
   ],
   "peak": [
+   {
+    "source": "BBC Business",
+    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
+    "date": "2026-12-03",
+    "quote": "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand. […] This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated. […] The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off. […] This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance. […] Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand.",
+    "tag": "Margin notices",
+    "verified": "page text",
+    "pieces": [
+     "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand.",
+     "This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated.",
+     "The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off.",
+     "This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance.",
+     "Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#:~:text=On%20four%20days%20last%20week%2C%20Neso%20issued,up%20at%20short%20notice%20to%20meet%20demand."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
+    "date": "2026-12-03",
+    "quote": "Fintan Slye resigned as chief executive of the National Energy System Operator (Neso) on Thursday, saying he believed it was \"the right moment to step down\". […] Concerns have been raised about operational issues at Neso in recent months, while an independent investigation found engineers at the body had \"high levels of stress and concern\" about their ability to ensure adequate supply to the grid. […] It comes as it emerged that Britain may have come closer to blackouts during the summer heatwave than Parliament had previously been told.",
+    "tag": "NESO chief resigns",
+    "verified": "page text",
+    "pieces": [
+     "Fintan Slye resigned as chief executive of the National Energy System Operator (Neso) on Thursday, saying he believed it was \"the right moment to step down\".",
+     "Concerns have been raised about operational issues at Neso in recent months, while an independent investigation found engineers at the body had \"high levels of stress and concern\" about their ability to ensure adequate supply to the grid.",
+     "It comes as it emerged that Britain may have come closer to blackouts during the summer heatwave than Parliament had previously been told."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#:~:text=Fintan%20Slye%20resigned%20as%20chief%20executive%20of,heatwave%20than%20Parliament%20had%20previously%20been%20told."
+   },
    {
     "source": "CNBC Economy",
     "title": "An early breakdown in the polar vortex is threatening already depleted gas stocks",
@@ -986,6 +1006,23 @@
   "power": [
    {
     "source": "BBC Business",
+    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
+    "date": "2026-12-03",
+    "quote": "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand. […] This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated. […] The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off. […] This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance. […] Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand.",
+    "tag": "Margin notices",
+    "verified": "page text",
+    "pieces": [
+     "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand.",
+     "This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated.",
+     "The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off.",
+     "This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance.",
+     "Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#:~:text=On%20four%20days%20last%20week%2C%20Neso%20issued,up%20at%20short%20notice%20to%20meet%20demand."
+   },
+   {
+    "source": "BBC Business",
     "title": "What will the energy cap changes mean for my bills?",
     "url": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo",
     "date": "2026-11-25",
@@ -1063,20 +1100,6 @@
     "tag": null,
     "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=In%20general%2C%20the%20correlation%20of%20stress%20events,acting%20as%20a%20buffer%20to%20high%20prices.",
     "verified": "page text"
-   },
-   {
-    "source": "Bruegel",
-    "title": "Where and when it pays: the economic value of solar and wind power placement in Europe",
-    "url": "https://www.bruegel.org/analysis/where-and-when-it-pays-economic-value-solar-and-wind-power-placement-europe",
-    "date": "2026-10-08",
-    "quote": "While increasing renewable capacity is essential for decarbonising the electricity system, additional renewables entering the market affect market prices. When a large amount renewable electricity is generated at the same time, electricity prices tend to decline, a phenomenon called ‘cannibalisation’ (Joskow, 2011; Hirth, 2013; Clò et al, 2015), which matters most where generation is strongly correlated within and across countries, as is the case for solar PV. Capture rates, the share of a technology's market value to the average wholesale price, illustrate this well: technologies that generate electricity when wholesale prices are high, and so realise high market values, show high capture rates. Figure 5 shows how Germany’s and Spain’s solar PV and onshore wind capture rates fall, with solar PV more affected, as generation shares increase. From 2015-2025, as the generation relative to load (total electricity demand) exceeded 20 percent, capture rates fell as low as 20 percent, which means solar PV units earned just a fifth of the average wholesale price that month. Onshore wind's capture rate is more stable, reflecting its lower correlation within and between countries.",
-    "pieces": [
-     "While increasing renewable capacity is essential for decarbonising the electricity system, additional renewables entering the market affect market prices. When a large amount renewable electricity is generated at the same time, electricity prices tend to decline, a phenomenon called ‘cannibalisation’ (Joskow, 2011; Hirth, 2013; Clò et al, 2015), which matters most where generation is strongly correlated within and across countries, as is the case for solar PV. Capture rates8, the share of a technology's market value to the average wholesale price, illustrate this well: technologies that generate electricity when wholesale prices are high, and so realise high market values, show high capture rates.",
-     "Figure 5 shows how Germany’s and Spain’s solar PV and onshore wind capture rates fall, with solar PV more affected, as generation shares increase. From 2015-2025, as the generation relative to load (total electricity demand) exceeded 20 percent, capture rates fell as low as 20 percent, which means solar PV units earned just a fifth of the average wholesale price that month. Onshore wind's capture rate is more stable, reflecting its lower correlation within and between countries."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bruegel.org/analysis/where-and-when-it-pays-economic-value-solar-and-wind-power-placement-europe#:~:text=While%20increasing%20renewable%20capacity%20is%20essential%20for,its%20lower%20correlation%20within%20and%20between%20countries."
    }
   ],
   "carbon": [
@@ -1194,6 +1217,19 @@
     "verified": "page text"
    },
    {
+    "source": "E3G",
+    "title": "English constituencies will suffer Britain’s surging energy costs in January 2027, with Labour MPs hardest hit",
+    "url": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/",
+    "date": "2026-12-04",
+    "quote": "The conflict in Iran has driven up gas prices, causing UK energy bills to rise by a quarter in 2026. UK households are among the most exposed in Europe to fossil fuel price spikes due to dependence on gas for home heating and because wholesale electricity prices are driven by the cost of gas. January’s price cap increase will subject households to a painful increase in their energy bills and have damaging impacts on inflation and the UK’s economy.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The conflict in Iran has driven up gas prices, causing UK energy bills to rise by a quarter in 2026. UK households are among the most exposed in Europe to fossil fuel price spikes due to dependence on gas for home heating and because wholesale electricity prices are driven by the cost of gas. January’s price cap increase will subject households to a painful increase in their energy bills and have damaging impacts on inflation and the UK’s economy."
+    ],
+    "link": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/#:~:text=The%20conflict%20in%20Iran%20has%20driven%20up,impacts%20on%20inflation%20and%20the%20UK%E2%80%99s%20economy."
+   },
+   {
     "source": "BBC Business",
     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
@@ -1206,19 +1242,6 @@
     "tag": null,
     "verified": "page text",
     "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=Wholesale%20gas%20prices%2C%20paid%20by%20suppliers%2C%20were,to%20%C2%A360%20extra%20a%20month%20in%20winter."
-   },
-   {
-    "source": "Resolution Foundation",
-    "title": "Rebellious kids, gaming teens and distracting colleagues",
-    "url": "https://www.resolutionfoundation.org/comment/rebellious-kids-gaming-teens-and-distracting-colleagues/",
-    "date": "2026-11-27",
-    "quote": "Unfortunately, one big change over the last seven years has been the cost of energy bills, and this week Ofgem confirmed the brow-furrowing news that the price cap would jump by more than a quarter come the new year. All the more worrying, then, that the Government has chosen to implement a poorly-targeted energy support scheme that fails to reach one-in-eight of the poorest half of households in England, despite helping 80 per cent of households overall.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Unfortunately, one big change over the last seven years has been the cost of energy bills, and this week Ofgem confirmed the brow-furrowing news that the price cap would jump by more than a quarter come the new year. All the more worrying, then, that the Government has chosen to implement a poorly-targeted energy support scheme that fails to reach one-in-eight of the poorest half of households in England, despite helping 80 per cent of households overall."
-    ],
-    "link": "https://www.resolutionfoundation.org/comment/rebellious-kids-gaming-teens-and-distracting-colleagues/#:~:text=Unfortunately%2C%20one%20big%20change%20over%20the%20last,helping%2080%20per%20cent%20of%20households%20overall."
    },
    {
     "source": "Cornwall Insight",
@@ -1235,6 +1258,32 @@
    }
   ],
   "baddebt": [
+   {
+    "source": "Energy UK",
+    "title": "Vulnerability Commitment: Supplier and debt advice sector collaboration",
+    "url": "https://www.energy-uk.org.uk/publications/vulnerability-commitment-supplier-and-debt-advice-sector-collaboration/",
+    "date": "2026-12-04",
+    "quote": "Energy debt is one of the biggest challenges facing households and the retail energy market across the UK. Debt and arrears are projected to reach nearly £7 billion by the end of 2026, and customers without a repayment plan account for around three quarters of the value of outstanding debt.",
+    "tag": "Near £7bn forecast",
+    "verified": "page text",
+    "pieces": [
+     "Energy debt is one of the biggest challenges facing households and the retail energy market across the UK. Debt and arrears are projected to reach nearly £7 billion by the end of 2026, and customers without a repayment plan account for around three quarters of the value of outstanding debt."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/vulnerability-commitment-supplier-and-debt-advice-sector-collaboration/#:~:text=Energy%20debt%20is%20one%20of%20the%20biggest,quarters%20of%20the%20value%20of%20outstanding%20debt."
+   },
+   {
+    "source": "E3G",
+    "title": "English constituencies will suffer Britain’s surging energy costs in January 2027, with Labour MPs hardest hit",
+    "url": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/",
+    "date": "2026-12-04",
+    "quote": "An unprecedented number of British households are struggling to afford their energy bills. The £100 rebate given to homes in council tax bands A to D will not cover the full additional cost of heating homes over winter under the new price cap. Moreover, this price spike comes after five years of sustained higher prices. For the poorest fifth of households, this means heating homes and filling petrol tanks used a fifth of their income; before factoring in other essential costs like childcare and housing. These unaffordable energy prices have caused national energy debt to climb to a record level of £5bn in September 2026.",
+    "tag": "Record £5bn",
+    "verified": "page text",
+    "pieces": [
+     "An unprecedented number of British households are struggling to afford their energy bills. The £100 rebate given to homes in council tax bands A to D will not cover the full additional cost of heating homes over winter under the new price cap. Moreover, this price spike comes after five years of sustained higher prices. For the poorest fifth of households, this means heating homes and filling petrol tanks used a fifth of their income; before factoring in other essential costs like childcare and housing. These unaffordable energy prices have caused national energy debt to climb to a record level of £5bn in September 2026."
+    ],
+    "link": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/#:~:text=An%20unprecedented%20number%20of%20British%20households%20are,record%20level%20of%20%C2%A35bn%20in%20September%202026."
+   },
    {
     "source": "Energy UK",
     "title": "Energy UK responds to Ofgem’s latest price cap",
@@ -1278,19 +1327,6 @@
    },
    {
     "source": "BBC Business",
-    "title": "What will the energy cap changes mean for my bills?",
-    "url": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo",
-    "date": "2026-11-25",
-    "quote": "Since the Russian invasion of Ukraine in 2022, bills have gone up by about 70% compared with the pre-crisis norm, and since then unpaid bills and charges have shot up.",
-    "pieces": [
-     "Since the Russian invasion of Ukraine in 2022, bills have gone up by about 70% compared with the pre-crisis norm, and since then unpaid bills and charges have shot up."
-    ],
-    "tag": null,
-    "link": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo#:~:text=Since%20the%20Russian%20invasion%20of%20Ukraine%20in,unpaid%20bills%20and%20charges%20have%20shot%20up.",
-    "verified": "page text"
-   },
-   {
-    "source": "BBC Business",
     "title": "Energy bills to rise by 26% from January after gas prices surge",
     "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o",
     "date": "2026-11-25",
@@ -1315,19 +1351,6 @@
     ],
     "tag": null,
     "link": "https://www.resolutionfoundation.org/comment/worried-about-next-weeks-price-cap-heres-what-it-means-for-january/#:~:text=At%20the%20risk%20of%20stating%20the%20obvious%2C,percentage%20point%20rise%20among%20the%20richest%20fifth.",
-    "verified": "page text"
-   },
-   {
-    "source": "Energy UK",
-    "title": "Report highlights energy supplier action on debt, accessible support and prepayment",
-    "url": "https://www.energy-uk.org.uk/news/report-highlights-energy-supplier-action-on-debt-accessible-support-and-prepayment/",
-    "date": "2026-11-23",
-    "quote": "Energy UK’s Vulnerability Commitment Good Practice Guide 2026 highlights how 15 energy suppliers, covering 98% of the domestic retail market, have strengthened their support for customers most in need.",
-    "pieces": [
-     "Energy UK’s Vulnerability Commitment Good Practice Guide 2026 highlights how 15 energy suppliers, covering 98% of the domestic retail market, have strengthened their support for customers most in need."
-    ],
-    "tag": null,
-    "link": "https://www.energy-uk.org.uk/news/report-highlights-energy-supplier-action-on-debt-accessible-support-and-prepayment/#:~:text=Energy%20UK%E2%80%99s%20Vulnerability%20Commitment%20Good%20Practice%20Guide,their%20support%20for%20customers%20most%20in%20need.",
     "verified": "page text"
    }
   ],
