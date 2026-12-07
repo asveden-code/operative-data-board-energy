@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:31Z",
+ "generated_at": "2026-12-07T10:18Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -424,16 +424,17 @@
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=Even%20more%20remarkably%2C%20the%20WEO%20says%20that,with%20the%20latter%20concentrated%20in%20the%20US."
    },
    {
-    "source": "CNBC Economy",
-    "title": "The AI data center boom is driving billions into private infrastructure",
-    "url": "https://www.cnbc.com/2026/11/23/infrastructure-assets-inflation-investors-ai.html",
-    "date": "2026-11-23",
-    "quote": "The AI data center boom is driving billions into private infrastructure. Private infrastructure is drawing record commitments as investors seek inflation protection and exposure to AI, energy security and grid spending.",
-    "headline": "The AI data center boom is driving billions into private infrastructure",
-    "standfirst": "Private infrastructure is drawing record commitments as investors seek inflation protection and exposure to AI, energy security and grid spending.",
+    "source": "Oxford Economics",
+    "title": "Impacts of Unmatched Data Centre Energy Demand",
+    "url": "https://www.oxfordeconomics.com/resource/impacts-of-unmatched-data-centre-energy-demand/",
+    "date": "2026-12-03",
+    "quote": "Electricity supply and infrastructure need to keep pace with rapidly growing demand. Oxford Economics Australia’s forecasts prepared for the Australian Energy Market Operator indicate that data centre electricity consumption in the National Electricity Market will approximately triple between FY26 and FY30. Much of the near-term increase comes from existing facilities ramping up operations and expanding. This demand is emerging alongside broader electrification and the retirement of ageing coal-fired generation, increasing the importance of timely investment in generation, firming and network capacity.",
     "tag": null,
-    "link": "https://www.cnbc.com/2026/11/23/infrastructure-assets-inflation-investors-ai.html#:~:text=The%20AI%20data%20center%20boom%20is%20driving%20billions%20into%20private%20infrastructure",
-    "verified": "publisher feed"
+    "verified": "page text",
+    "pieces": [
+     "Electricity supply and infrastructure need to keep pace with rapidly growing demand. Oxford Economics Australia’s forecasts prepared for the Australian Energy Market Operator indicate that data centre electricity consumption in the National Electricity Market will approximately triple between FY26 and FY30. Much of the near-term increase comes from existing facilities ramping up operations and expanding. This demand is emerging alongside broader electrification and the retirement of ageing coal-fired generation, increasing the importance of timely investment in generation, firming and network capacity."
+    ],
+    "link": "https://www.oxfordeconomics.com/resource/impacts-of-unmatched-data-centre-energy-demand/#:~:text=Electricity%20supply%20and%20infrastructure%20need%20to%20keep,investment%20in%20generation%2C%20firming%20and%20network%20capacity."
    },
    {
     "source": "Cornwall Insight",
@@ -893,6 +894,18 @@
   "brent": [
    {
     "source": "CNBC Economy",
+    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+    "date": "2026-12-07",
+    "quote": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall. The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+    "tag": "Talks stall",
+    "verified": "publisher feed",
+    "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "standfirst": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+    "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html#:~:text=U.S.%20says%20it%20disabled%20tanker%20trying%20to%20run%20Iran%20blockade%20as%20Hormuz%20talks%20stall"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
     "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
     "date": "2026-12-04",
@@ -930,18 +943,6 @@
     "headline": "Is OPEC about to implode?",
     "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
     "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-    "date": "2026-12-02",
-    "quote": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade. Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-    "tag": "Blockade leaking",
-    "verified": "publisher feed",
-    "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-    "standfirst": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-    "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html#:~:text=Senate%20Democrats%20move%20to%20curb%20Iran%20war%20funds%20as%20oil%20slips%20past%20U.S.%20blockade"
    },
    {
     "source": "CNBC Economy",
@@ -1170,17 +1171,18 @@
     "verified": "page text"
    },
    {
-    "source": "Energy UK",
-    "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
-    "url": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/",
-    "date": "2026-11-11",
-    "quote": "In general, the correlation of stress events between GB and the interconnected continent is low. Looking at periods where prices in Belgium, Denmark, France, or the Netherlands exceeded €200/MWh since 2024, the price in GB was below €200/MWh 74% of the time. With this in mind, efficient interconnection serves both sides. GB’s power system diverges enough from its interconnected neighbours to make it a real asset to be coupled with, acting as a buffer to high prices.",
-    "pieces": [
-     "In general, the correlation of stress events between GB and the interconnected continent is low. Looking at periods where prices in Belgium, Denmark, France, or the Netherlands exceeded €200/MWh since 2024, the price in GB was below €200/MWh 74% of the time.[22] With this in mind, efficient interconnection serves both sides. GB’s power system diverges enough from its interconnected neighbours to make it a real asset to be coupled with, acting as a buffer to high prices."
-    ],
+    "source": "Bruegel",
+    "title": "Where and when it pays: the economic value of solar and wind power placement in Europe",
+    "url": "https://www.bruegel.org/analysis/where-and-when-it-pays-economic-value-solar-and-wind-power-placement-europe",
+    "date": "2026-10-08",
+    "quote": "While increasing renewable capacity is essential for decarbonising the electricity system, additional renewables entering the market affect market prices. When a large amount renewable electricity is generated at the same time, electricity prices tend to decline, a phenomenon called ‘cannibalisation’ (Joskow, 2011; Hirth, 2013; Clò et al, 2015), which matters most where generation is strongly correlated within and across countries, as is the case for solar PV. Capture rates, the share of a technology's market value to the average wholesale price, illustrate this well: technologies that generate electricity when wholesale prices are high, and so realise high market values, show high capture rates. […] Cannibalisation creates several problems: it weakens incentives to deploy additional capacity, can raise government spending where subsidies are calculated as the gap between market price and a strike price and simultaneous generation by renewables can strain local electricity grids.",
     "tag": null,
-    "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=In%20general%2C%20the%20correlation%20of%20stress%20events,acting%20as%20a%20buffer%20to%20high%20prices.",
-    "verified": "page text"
+    "verified": "page text",
+    "pieces": [
+     "While increasing renewable capacity is essential for decarbonising the electricity system, additional renewables entering the market affect market prices. When a large amount renewable electricity is generated at the same time, electricity prices tend to decline, a phenomenon called ‘cannibalisation’ (Joskow, 2011; Hirth, 2013; Clò et al, 2015), which matters most where generation is strongly correlated within and across countries, as is the case for solar PV. Capture rates8, the share of a technology's market value to the average wholesale price, illustrate this well: technologies that generate electricity when wholesale prices are high, and so realise high market values, show high capture rates.",
+     "Cannibalisation creates several problems: it weakens incentives to deploy additional capacity, can raise government spending where subsidies are calculated as the gap between market price and a strike price and simultaneous generation by renewables can strain local electricity grids."
+    ],
+    "link": "https://www.bruegel.org/analysis/where-and-when-it-pays-economic-value-solar-and-wind-power-placement-europe#:~:text=While%20increasing%20renewable%20capacity%20is%20essential%20for,by%20renewables%20can%20strain%20local%20electricity%20grids."
    }
   ],
   "carbon": [
@@ -1491,19 +1493,6 @@
     "link": "https://www.cornwall-insight.com/insight-articles/edf-utilita-acquisition-consolidation-continues-in-the-domestic-energy-market/#:~:text=EDF%E2%80%99s%20proposed%20acquisition%20of%20Utilita%2C%20announced%2019,energy%20supply%20market%20is%20continuing%20to%20consolidate."
    },
    {
-    "source": "Cornwall Insight",
-    "title": "Three Energy Firms to Supply Three Quarters of British Homes After E.ON-OVO Deal",
-    "url": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/",
-    "date": "2026-10-07",
-    "quote": "Nearly three quarters of Great Britain’s household energy market will sit with three suppliers after the Competition and Markets Authority cleared E.ON’s takeover of OVO. The merger will leave Octopus Energy, British Gas and E.ON with 74% of the domestic energy market, with some regions of Great Britain (GB) seeing over 79% of customers served by these suppliers.",
-    "pieces": [
-     "Nearly three quarters of Great Britain’s household energy market will sit with three suppliers after the Competition and Markets Authority cleared E.ON’s takeover of OVO. The merger will leave Octopus Energy, British Gas and E.ON with 74% of the domestic energy market, with some regions of Great Britain (GB) seeing over 79% of customers served by these suppliers."
-    ],
-    "tag": "Big three: 74%",
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/#:~:text=Nearly%20three%20quarters%20of%20Great%20Britain%E2%80%99s%20household,79%25%20of%20customers%20served%20by%20these%20suppliers."
-   },
-   {
     "source": "Energy UK",
     "title": "Report highlights energy supplier action on debt, accessible support and prepayment",
     "url": "https://www.energy-uk.org.uk/news/report-highlights-energy-supplier-action-on-debt-accessible-support-and-prepayment/",
@@ -1528,19 +1517,6 @@
     "tag": null,
     "link": "https://www.energy-uk.org.uk/news/report-highlights-energy-supplier-action-on-debt-accessible-support-and-prepayment/#:~:text=All%2015%20participating%20suppliers%2C%20covering%2098%25%20of,and%20tailored%20communications%2C%20and%20supporting%20prepayment%20options.",
     "verified": "page text"
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Three Energy Firms to Supply Three Quarters of British Homes After E.ON-OVO Deal",
-    "url": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/",
-    "date": "2026-10-07",
-    "quote": "Since 2020, high wholesale prices have pushed many smaller suppliers out of the market, and those same high prices, alongside the Price Cap, have kept switching well below pre-2020 levels. With fewer households shopping around, the market has become a far harder place for new entrants to thrive.",
-    "pieces": [
-     "Since 2020, high wholesale prices have pushed many smaller suppliers out of the market, and those same high prices, alongside the Price Cap, have kept switching well below pre-2020 levels. With fewer households shopping around, the market has become a far harder place for new entrants to thrive."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/#:~:text=Since%202020%2C%20high%20wholesale%20prices%20have%20pushed,harder%20place%20for%20new%20entrants%20to%20thrive."
    }
   ],
   "shares": [
@@ -1558,19 +1534,6 @@
     "link": "https://www.cornwall-insight.com/insight-articles/edf-utilita-acquisition-consolidation-continues-in-the-domestic-energy-market/#:~:text=EDF%E2%80%99s%20proposed%20acquisition%20of%20Utilita%2C%20announced%2019,energy%20supply%20market%20is%20continuing%20to%20consolidate."
    },
    {
-    "source": "Cornwall Insight",
-    "title": "Three Energy Firms to Supply Three Quarters of British Homes After E.ON-OVO Deal",
-    "url": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/",
-    "date": "2026-10-07",
-    "quote": "Nearly three quarters of Great Britain’s household energy market will sit with three suppliers after the Competition and Markets Authority cleared E.ON’s takeover of OVO. The merger will leave Octopus Energy, British Gas and E.ON with 74% of the domestic energy market, with some regions of Great Britain (GB) seeing over 79% of customers served by these suppliers.",
-    "pieces": [
-     "Nearly three quarters of Great Britain’s household energy market will sit with three suppliers after the Competition and Markets Authority cleared E.ON’s takeover of OVO. The merger will leave Octopus Energy, British Gas and E.ON with 74% of the domestic energy market, with some regions of Great Britain (GB) seeing over 79% of customers served by these suppliers."
-    ],
-    "tag": "Big three: 74%",
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/#:~:text=Nearly%20three%20quarters%20of%20Great%20Britain%E2%80%99s%20household,79%25%20of%20customers%20served%20by%20these%20suppliers."
-   },
-   {
     "source": "Energy UK",
     "title": "Report highlights energy supplier action on debt, accessible support and prepayment",
     "url": "https://www.energy-uk.org.uk/news/report-highlights-energy-supplier-action-on-debt-accessible-support-and-prepayment/",
@@ -1582,19 +1545,6 @@
     "tag": null,
     "link": "https://www.energy-uk.org.uk/news/report-highlights-energy-supplier-action-on-debt-accessible-support-and-prepayment/#:~:text=Energy%20UK%E2%80%99s%20Vulnerability%20Commitment%20Good%20Practice%20Guide,their%20support%20for%20customers%20most%20in%20need.",
     "verified": "page text"
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Three Energy Firms to Supply Three Quarters of British Homes After E.ON-OVO Deal",
-    "url": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/",
-    "date": "2026-10-07",
-    "quote": "The data from Cornwall Insight’s Domestic Energy Market Share Survey, puts the enlarged E.ON as the second biggest domestic supplier in GB, with 25% of household electricity and gas accounts. This is behind Octopus Energy at 26%, and ahead of British Gas at 23%. Following the merger, the top five suppliers, which includes EDF and Scottish Power (SP) on top of the largest three suppliers, will control 90% of the market.",
-    "pieces": [
-     "The data from Cornwall Insight’s Domestic Energy Market Share Survey, puts the enlarged E.ON as the second biggest domestic supplier in GB, with 25% of household electricity and gas accounts. This is behind Octopus Energy at 26%, and ahead of British Gas at 23%. Following the merger, the top five suppliers, which includes EDF and Scottish Power (SP) on top of the largest three suppliers, will control 90% of the market."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/three-energy-firms-to-supply-three-quarters-of-british-homes-after-e-on-ovo-deal/#:~:text=The%20data%20from%20Cornwall%20Insight%E2%80%99s%20Domestic%20Energy,suppliers%2C%20will%20control%2090%25%20of%20the%20market."
    }
   ],
   "switching": [
@@ -1685,6 +1635,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+    "date": "2026-12-07",
+    "quote": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall. The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+    "tag": "Talks stall",
+    "verified": "publisher feed",
+    "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "standfirst": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+    "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html#:~:text=U.S.%20says%20it%20disabled%20tanker%20trying%20to%20run%20Iran%20blockade%20as%20Hormuz%20talks%20stall"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
     "date": "2026-12-05",
@@ -1736,30 +1698,6 @@
     "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
    },
    {
-    "source": "CNBC Economy",
-    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-    "date": "2026-12-02",
-    "quote": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade. Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-    "tag": "Blockade leaking",
-    "verified": "publisher feed",
-    "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-    "standfirst": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-    "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html#:~:text=Senate%20Democrats%20move%20to%20curb%20Iran%20war%20funds%20as%20oil%20slips%20past%20U.S.%20blockade"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-    "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-    "date": "2026-12-01",
-    "quote": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates. The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-    "standfirst": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
-    "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html#:~:text=Iran%2Dbacked%20Houthis%20fire%20cruise%20missiles%20toward%20Riyadh%2C%20Saudi%2Dled%20coalition%20says%2C%20as%20fighting%20escalates"
-   },
-   {
     "source": "Oxford Economics",
     "title": "MENA Key Themes 2027",
     "url": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/",
@@ -1772,6 +1710,21 @@
      "We expect growth to rebound strongly in 2027. We forecast MENA GDP growth of 4.5% and GCC growth of 4.9%, although our view of the Gulf is more cautious than consensus. Four key themes will shape the region’s outlook."
     ],
     "link": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/#:~:text=The%20regional%20war%20hit%20MENA%20hard%20in,key%20themes%20will%20shape%20the%20region%E2%80%99s%20outlook."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Warning ticket prices will rise if more budget airlines collapse",
+    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
+    "date": "2026-12-07",
+    "quote": "The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East. […] When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs. […] Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East.",
+     "When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs.",
+     "Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go#:~:text=The%20catalyst%20for%20Norse%20Atlantic%27s%20failure%20was,was%20the%20US%20ultra%2Dlow%2Dcost%20carrier%20Spirit%20Airlines."
    }
   ],
   "ttf": [
