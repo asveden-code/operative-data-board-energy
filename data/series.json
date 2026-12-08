@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T10:11Z",
+ "generated_at": "2026-12-08T10:51Z",
  "series": {
   "crude": {
    "rows": [
@@ -53,7 +53,7 @@
    "name": "Crude oil production",
    "unit": "Mt",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "ngl": {
@@ -108,7 +108,7 @@
    "name": "NGLs production",
    "unit": "Mt",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gasprod": {
@@ -163,7 +163,7 @@
    "name": "Natural gas production",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "oilimp": {
@@ -218,7 +218,7 @@
    "name": "Net imports of oil",
    "unit": "mtoe",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gasimp": {
@@ -273,7 +273,7 @@
    "name": "Net imports of natural gas",
    "unit": "mtoe",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gasdem": {
@@ -426,7 +426,7 @@
    "name": "Natural gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gasdom": {
@@ -579,7 +579,7 @@
    "name": "Domestic gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gasgen": {
@@ -732,7 +732,7 @@
    "name": "Gas for electricity generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gascom": {
@@ -885,7 +885,7 @@
    "name": "Commercial and services gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gasind": {
@@ -1038,7 +1038,7 @@
    "name": "Industrial gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gasnet": {
@@ -1191,7 +1191,7 @@
    "name": "Net imports of natural gas (ET 4.2)",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "hp": {
@@ -1246,7 +1246,7 @@
    "name": "Heat pump installations",
    "unit": "thousand",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "power": {
@@ -1357,7 +1357,7 @@
    "name": "Wholesale electricity price (GB)",
    "unit": "£/MWh",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "nbp": {
@@ -1468,7 +1468,7 @@
    "name": "NBP gas price (GB)",
    "unit": "p/therm",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "cap": {
@@ -1559,7 +1559,7 @@
    "name": "Ofgem price cap, typical dual-fuel direct debit",
    "unit": "£/year",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "capparams": {
@@ -1613,7 +1613,7 @@
    "name": "Price cap EBIT allowance parameters",
    "unit": "",
    "cad": "A",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "debt": {
@@ -1693,7 +1693,7 @@
    "name": "Domestic customer debt and arrears",
    "unit": "£bn",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "suppliers": {
@@ -1748,7 +1748,7 @@
    "name": "Active domestic suppliers (GB)",
    "unit": "suppliers",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "shares_e": {
@@ -1899,7 +1899,7 @@
    "unit": "%",
    "cad": "Q",
    "kind": "shares",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "shares_g": {
@@ -2050,7 +2050,7 @@
    "unit": "%",
    "cad": "Q",
    "kind": "shares",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "switch": {
@@ -2189,7 +2189,7 @@
    "name": "Domestic customers switching supplier",
    "unit": "thousand",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "switchrate": {
@@ -2353,7 +2353,7 @@
    "name": "Switching rate, domestic electricity",
    "unit": "% per month",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "uka": {
@@ -2478,7 +2478,7 @@
    "name": "UK ETS allowance price (UKA)",
    "unit": "£/tCO2",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "brent": {
@@ -2588,7 +2588,7 @@
    "name": "Brent crude",
    "unit": "$/bbl",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "ttf": {
@@ -2698,7 +2698,7 @@
    "name": "TTF gas (EU)",
    "unit": "$/MMBtu",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "captotal": {
@@ -2723,12 +2723,12 @@
    "edition": {
     "title": "TEC Register",
     "page": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register",
-    "published": "2026-12-04"
+    "published": "2026-12-08"
    },
    "name": "Total installed capacity (composed)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "capbase": {
@@ -2751,12 +2751,12 @@
    "edition": {
     "title": "TEC Register",
     "page": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register",
-    "published": "2026-12-04"
+    "published": "2026-12-08"
    },
    "name": "Baseload capacity (nuclear, biomass, waste)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "capnuc": {
@@ -2775,12 +2775,12 @@
    "edition": {
     "title": "TEC Register",
     "page": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register",
-    "published": "2026-12-04"
+    "published": "2026-12-08"
    },
    "name": "Nuclear capacity",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "capdisp": {
@@ -2803,12 +2803,12 @@
    "edition": {
     "title": "TEC Register",
     "page": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register",
-    "published": "2026-12-04"
+    "published": "2026-12-08"
    },
    "name": "Dispatchable capacity (gas, hydro, thermal)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "capgas": {
@@ -2827,12 +2827,12 @@
    "edition": {
     "title": "TEC Register",
     "page": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register",
-    "published": "2026-12-04"
+    "published": "2026-12-08"
    },
    "name": "Gas-fired capacity",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "capstor": {
@@ -2912,7 +2912,7 @@
    "name": "Electricity storage capacity",
    "unit": "GW",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "capren": {
@@ -2967,7 +2967,7 @@
    "name": "Renewable capacity",
    "unit": "GW",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gentotal": {
@@ -3022,7 +3022,7 @@
    "name": "Total electricity generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "genbase": {
@@ -3077,7 +3077,7 @@
    "name": "Baseload generation (nuclear and bioenergy)",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gennuc": {
@@ -3132,7 +3132,7 @@
    "name": "Nuclear generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gendisp": {
@@ -3187,7 +3187,7 @@
    "name": "Dispatchable generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "gengas": {
@@ -3242,7 +3242,7 @@
    "name": "Gas-fired generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "genren": {
@@ -3297,7 +3297,7 @@
    "name": "Renewable generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "genstor": {
@@ -3352,7 +3352,7 @@
    "name": "Electricity storage output",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "imports": {
@@ -3407,7 +3407,7 @@
    "name": "Electricity imports",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "exports": {
@@ -3462,7 +3462,7 @@
    "name": "Electricity exports",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "demtotal": {
@@ -3517,7 +3517,7 @@
    "name": "Total electricity demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "demdom": {
@@ -3572,7 +3572,7 @@
    "name": "Domestic electricity consumption",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "demind": {
@@ -3627,7 +3627,7 @@
    "name": "Industrial electricity consumption",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "demcom": {
@@ -3682,7 +3682,7 @@
    "name": "Commercial and other final users",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "losses": {
@@ -3737,7 +3737,7 @@
    "name": "Transmission and distribution losses",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "dc": {
@@ -3803,7 +3803,7 @@
    "name": "Data-centre electricity consumption (GB)",
    "unit": "TWh",
    "cad": "A",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "peak": {
@@ -3951,21 +3951,16 @@
    "edition": {
     "title": "NESO historic demand data",
     "page": "https://www.neso.energy/data-portal/historic-demand-data",
-    "published": "2026-12-07"
+    "published": "2026-12-08"
    },
    "name": "Peak transmission demand (GB)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "mid": {
    "rows": [
-    [
-     "2024-11-27",
-     99.33,
-     120.1
-    ],
     [
      "2024-11-28",
      112.21,
@@ -7660,6 +7655,11 @@
      "2026-12-06",
      193.79,
      102.7
+    ],
+    [
+     "2026-12-07",
+     226.01,
+     130.8
     ]
    ],
    "cols": [
@@ -7670,22 +7670,16 @@
    "edition": {
     "title": "Elexon MID, APXMIDP",
     "page": "https://bmrs.elexon.co.uk/market-index-price",
-    "published": "2026-12-07"
+    "published": "2026-12-08"
    },
    "name": "Wholesale electricity price, daily (APX market index)",
    "unit": "£/MWh",
    "cad": "D",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "sap": {
    "rows": [
-    [
-     "2024-11-27",
-     116.82,
-     118.38,
-     115.25
-    ],
     [
      "2024-11-28",
      117.03,
@@ -12113,6 +12107,12 @@
      196.87,
      199.13,
      193.0
+    ],
+    [
+     "2026-12-06",
+     203.01,
+     205.27,
+     200.0
     ]
    ],
    "cols": [
@@ -12124,20 +12124,16 @@
    "edition": {
     "title": "National Gas data items PUBOB603–605",
     "page": "https://data.nationalgas.com/",
-    "published": "2026-12-07"
+    "published": "2026-12-08"
    },
    "name": "NBP gas price, daily (System Average Price)",
    "unit": "p/therm",
    "cad": "D",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "dayahead": {
    "rows": [
-    [
-     "2024-11-27",
-     129.09
-    ],
     [
      "2024-11-28",
      127.22
@@ -15097,26 +15093,34 @@
     [
      "2026-12-03",
      419.13
+    ],
+    [
+     "2026-12-04",
+     371.74
+    ],
+    [
+     "2026-12-05",
+     241.36
+    ],
+    [
+     "2026-12-06",
+     248.1
     ]
    ],
    "src": "Ember, European wholesale electricity price data (daily): Great Britain day-ahead baseload average, euros per MWh",
    "edition": {
     "title": "Ember European wholesale electricity price data",
     "page": "https://ember-energy.org/data/european-wholesale-electricity-price-data/",
-    "published": "2026-12-07"
+    "published": "2026-12-08"
    },
    "name": "Day-ahead baseload electricity price (GB)",
    "unit": "€/MWh",
    "cad": "D",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "brentd": {
    "rows": [
-    [
-     "2024-11-27",
-     73.91
-    ],
     [
      "2024-11-28",
      73.92
@@ -17154,12 +17158,12 @@
    "edition": {
     "title": "EIA RBRTED",
     "page": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-    "published": "2026-12-07"
+    "published": "2026-12-08"
    },
    "name": "Brent crude, daily spot (EIA)",
    "unit": "$/bbl",
    "cad": "D",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "nbpfwd": {
@@ -17590,7 +17594,7 @@
    "name": "NBP gas forward contracts, weekly",
    "unit": "p/therm",
    "cad": "W",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   },
   "powerfwd": {
@@ -18021,7 +18025,7 @@
    "name": "Electricity forward contracts, weekly",
    "unit": "£/MWh",
    "cad": "W",
-   "fetched": "2026-12-07T10:11Z",
+   "fetched": "2026-12-08T10:51Z",
    "stale": false
   }
  }

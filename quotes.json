@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T10:18Z",
+ "generated_at": "2026-12-08T10:58Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -894,6 +894,18 @@
   "brent": [
    {
     "source": "CNBC Economy",
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "date": "2026-12-08",
+    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "verified": "publisher feed",
+    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "tag": "Tanker attacked",
+    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
     "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
     "date": "2026-12-07",
@@ -931,18 +943,6 @@
     "tag": "Record monthly fall",
     "verified": "page text",
     "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Petrol%20prices%20saw%20their%20biggest%20monthly%20fall,out%20earlier%20this%20year%2C%20sending%20prices%20spiralling."
-   },
-   {
-    "source": "The Economist",
-    "title": "Is OPEC about to implode?",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-    "date": "2026-12-03",
-    "quote": "Is OPEC about to implode?. Months after the Emirati exit, Iraq is questioning the value of the cartel",
-    "tag": "OPEC cohesion",
-    "verified": "publisher feed",
-    "headline": "Is OPEC about to implode?",
-    "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
    },
    {
     "source": "CNBC Economy",
@@ -988,6 +988,18 @@
    }
   ],
   "nbp": [
+   {
+    "source": "CNBC Economy",
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "date": "2026-12-08",
+    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "verified": "publisher feed",
+    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "tag": "LNG tanker attacked",
+    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
+   },
    {
     "source": "CNBC Economy",
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
@@ -1041,21 +1053,6 @@
      "However, it notes that any resolution to the ongoing conflict is “highly uncertain” and that “high [oil and gas] prices are likely to return”."
     ],
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20WEO%20also%20notes%20that%20a%20resolution,and%20gas%5D%20prices%20are%20likely%20to%20return%E2%80%9D."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-    "date": "2026-12-03",
-    "quote": "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\". That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme. These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said.",
-    "pieces": [
-     "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\".",
-     "That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme.",
-     "These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Simon%20French%2C%20chief%20economist%20at%20investment%20bank,Europe%20and%20low%20storage%20levels%2C%20French%20said."
    },
    {
     "source": "BBC Business",
@@ -1169,20 +1166,6 @@
     "tag": null,
     "link": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo#:~:text=In%20December%202025%2C%20Ofgem%20approved%20a%20%C2%A328bn,will%20also%20reduce%20Britain%27s%20dependence%20on%20gas.",
     "verified": "page text"
-   },
-   {
-    "source": "Bruegel",
-    "title": "Where and when it pays: the economic value of solar and wind power placement in Europe",
-    "url": "https://www.bruegel.org/analysis/where-and-when-it-pays-economic-value-solar-and-wind-power-placement-europe",
-    "date": "2026-10-08",
-    "quote": "While increasing renewable capacity is essential for decarbonising the electricity system, additional renewables entering the market affect market prices. When a large amount renewable electricity is generated at the same time, electricity prices tend to decline, a phenomenon called ‘cannibalisation’ (Joskow, 2011; Hirth, 2013; Clò et al, 2015), which matters most where generation is strongly correlated within and across countries, as is the case for solar PV. Capture rates, the share of a technology's market value to the average wholesale price, illustrate this well: technologies that generate electricity when wholesale prices are high, and so realise high market values, show high capture rates. […] Cannibalisation creates several problems: it weakens incentives to deploy additional capacity, can raise government spending where subsidies are calculated as the gap between market price and a strike price and simultaneous generation by renewables can strain local electricity grids.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "While increasing renewable capacity is essential for decarbonising the electricity system, additional renewables entering the market affect market prices. When a large amount renewable electricity is generated at the same time, electricity prices tend to decline, a phenomenon called ‘cannibalisation’ (Joskow, 2011; Hirth, 2013; Clò et al, 2015), which matters most where generation is strongly correlated within and across countries, as is the case for solar PV. Capture rates8, the share of a technology's market value to the average wholesale price, illustrate this well: technologies that generate electricity when wholesale prices are high, and so realise high market values, show high capture rates.",
-     "Cannibalisation creates several problems: it weakens incentives to deploy additional capacity, can raise government spending where subsidies are calculated as the gap between market price and a strike price and simultaneous generation by renewables can strain local electricity grids."
-    ],
-    "link": "https://www.bruegel.org/analysis/where-and-when-it-pays-economic-value-solar-and-wind-power-placement-europe#:~:text=While%20increasing%20renewable%20capacity%20is%20essential%20for,by%20renewables%20can%20strain%20local%20electricity%20grids."
    }
   ],
   "carbon": [
@@ -1635,6 +1618,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "date": "2026-12-08",
+    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "verified": "publisher feed",
+    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "tag": "Tanker attacked",
+    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
     "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
     "date": "2026-12-07",
@@ -1710,24 +1705,21 @@
      "We expect growth to rebound strongly in 2027. We forecast MENA GDP growth of 4.5% and GCC growth of 4.9%, although our view of the Gulf is more cautious than consensus. Four key themes will shape the region’s outlook."
     ],
     "link": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/#:~:text=The%20regional%20war%20hit%20MENA%20hard%20in,key%20themes%20will%20shape%20the%20region%E2%80%99s%20outlook."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Warning ticket prices will rise if more budget airlines collapse",
-    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-    "date": "2026-12-07",
-    "quote": "The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East. […] When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs. […] Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East.",
-     "When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs.",
-     "Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go#:~:text=The%20catalyst%20for%20Norse%20Atlantic%27s%20failure%20was,was%20the%20US%20ultra%2Dlow%2Dcost%20carrier%20Spirit%20Airlines."
    }
   ],
   "ttf": [
+   {
+    "source": "CNBC Economy",
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "date": "2026-12-08",
+    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "verified": "publisher feed",
+    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "tag": "LNG tanker attacked",
+    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
+   },
    {
     "source": "CNBC Economy",
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
@@ -1780,21 +1772,6 @@
      "However, it notes that any resolution to the ongoing conflict is “highly uncertain” and that “high [oil and gas] prices are likely to return”."
     ],
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20WEO%20also%20notes%20that%20a%20resolution,and%20gas%5D%20prices%20are%20likely%20to%20return%E2%80%9D."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-    "date": "2026-12-03",
-    "quote": "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\". That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme. These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said.",
-    "pieces": [
-     "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\".",
-     "That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme.",
-     "These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Simon%20French%2C%20chief%20economist%20at%20investment%20bank,Europe%20and%20low%20storage%20levels%2C%20French%20said."
    },
    {
     "source": "BBC Business",
