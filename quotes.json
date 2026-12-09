@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:58Z",
+ "generated_at": "2026-12-09T15:21Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -62,6 +62,20 @@
     "verified": "page text"
    },
    {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly. […] For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly.",
+     "For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=The%20numbers%20show%20that%20%E2%80%93%20at%20least,news%20for%20emissions%20reduction%20around%20the%20world."
+   },
+   {
     "source": "Cornwall Insight",
     "title": "GB Electricity - Flexibility Markets Continue to Evolve",
     "url": "https://www.cornwall-insight.com/insight-articles/gb-electricity-flexibility-markets-continue-to-evolve/",
@@ -86,19 +100,6 @@
     ],
     "tag": null,
     "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=This%20is%20particularly%20important%20in%20the%20North,enable%20power%20to%20flow%20efficiently%20across%20borders.",
-    "verified": "page text"
-   },
-   {
-    "source": "Energy UK",
-    "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
-    "url": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/",
-    "date": "2026-11-11",
-    "quote": "The UK is already a leading player in the expansion of the North Sea energy system. Five new interconnector projects have been approved, including GB’s first two hybrid projects, Nautilus (1.4GW to Belgium) and LionLink (1.8GW to the Netherlands). Together, these will increase GB’s interconnector capacity with continental Europe by more than 6GW.",
-    "pieces": [
-     "The UK is already a leading player in the expansion of the North Sea energy system. Five new interconnector projects have been approved, including GB’s first two hybrid projects, Nautilus (1.4GW to Belgium) and LionLink (1.8GW to the Netherlands). Together, these will increase GB’s interconnector capacity with continental Europe by more than 6GW."
-    ],
-    "tag": null,
-    "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=The%20UK%20is%20already%20a%20leading%20player,with%20continental%20Europe%20by%20more%20than%206GW.",
     "verified": "page text"
    },
    {
@@ -130,6 +131,34 @@
     "tag": "Unusual driver",
     "link": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use#:~:text=This%20is%20illustrated%20in%20the%20figure%20below%2C,the%20energy%20shock%20from%20the%20Iran%20war.",
     "verified": "page text"
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "And it has been, since the war in Iran, the electrification rate – the growth is being turbocharged – because many countries see electrification as an energy security strategy. As a response to that [crisis], countries are thinking – especially [the] energy-importing countries, where more than three-quarters of the global population live – that instead of importing energy, they want to build energy [domestically], and therefore this demand [for electrification] has been turbocharged. […] If I look at the numbers, in the last nine months, while the global energy demand growth was flat – more or less – global electricity demand growth was over 3%.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "And it has been, since the war in Iran, the electrification rate – the growth is being turbocharged – because many countries see electrification as an energy security strategy. As a response to that [crisis], countries are thinking – especially [the] energy-importing countries, where more than three-quarters of the global population live – that instead of importing energy, they want to build energy [domestically], and therefore this demand [for electrification] has been turbocharged.",
+     "If I look at the numbers, in the last nine months, while the global energy demand growth was flat – more or less – global electricity demand growth was over 3%."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=And%20it%20has%20been%2C%20since%20the%20war,global%20electricity%20demand%20growth%20was%20over%203%25."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly. […] For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly.",
+     "For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=The%20numbers%20show%20that%20%E2%80%93%20at%20least,news%20for%20emissions%20reduction%20around%20the%20world."
    },
    {
     "source": "Carbon Brief",
@@ -169,19 +198,6 @@
     ],
     "tag": null,
     "link": "https://www.oxfordeconomics.com/resource/cop31-failed-does-it-matter/#:~:text=Despite%20the%20failure%20of%20COP31%2C%20the%20transformation,components%20of%20the%20so%2Dcalled%20electricity%20tech%20stack.",
-    "verified": "page text"
-   },
-   {
-    "source": "Carbon Tracker",
-    "title": "Beyond COP31: The energy transition won’t wait for political consensus",
-    "url": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/",
-    "date": "2026-11-24",
-    "quote": "Fossil fuels still dominate global supply, but electricity and new technologies are increasingly driving growth. Under the IEA’s Additional Response Case, oil and gas import expenditure could be 40% lower by 2035 than under its Current Policies Scenario, with around 15% more investment in grids and batteries.",
-    "pieces": [
-     "Fossil fuels still dominate global supply, but electricity and new technologies are increasingly driving growth. Under the IEA’s Additional Response Case, oil and gas import expenditure could be 40% lower by 2035 than under its Current Policies Scenario, with around 15% more investment in grids and batteries."
-    ],
-    "tag": null,
-    "link": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/#:~:text=Fossil%20fuels%20still%20dominate%20global%20supply%2C%20but,15%25%20more%20investment%20in%20grids%20and%20batteries.",
     "verified": "page text"
    },
    {
@@ -336,6 +352,33 @@
    },
    {
     "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "Even though we couldn’t see, unfortunately, a “cover decision” [at COP31] in Antalya, over 80 countries agreed to this pledge. And even though our original target was [for electricity to make up] 35% [of global final energy consumption] by 2035, up from 23% now, these 80 countries, if you put them together, their pledges bring us to 33.2%. In my view, [this will] improv[e] energy security. And even with the current electricity mix in the world, global emissions [would] go down from 38bn [tonnes of carbon dioxide, GtCO2] to 30GtCO2 [if the 35% target is achieved globally].",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Even though we couldn’t see, unfortunately, a “cover decision” [at COP31] in Antalya, over 80 countries agreed to this pledge. And even though our original target was [for electricity to make up] 35% [of global final energy consumption] by 2035, up from 23% now, these 80 countries, if you put them together, their pledges bring us to 33.2%. In my view, [this will] improv[e] energy security. And even with the current electricity mix in the world, global emissions [would] go down from 38bn [tonnes of carbon dioxide, GtCO2] to 30GtCO2 [if the 35% target is achieved globally]."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=Even%20though%20we%20couldn%E2%80%99t%20see%2C%20unfortunately%2C%20a,%5Bif%20the%2035%25%20target%20is%20achieved%20globally%5D."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "And it has been, since the war in Iran, the electrification rate – the growth is being turbocharged – because many countries see electrification as an energy security strategy. As a response to that [crisis], countries are thinking – especially [the] energy-importing countries, where more than three-quarters of the global population live – that instead of importing energy, they want to build energy [domestically], and therefore this demand [for electrification] has been turbocharged. […] If I look at the numbers, in the last nine months, while the global energy demand growth was flat – more or less – global electricity demand growth was over 3%.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "And it has been, since the war in Iran, the electrification rate – the growth is being turbocharged – because many countries see electrification as an energy security strategy. As a response to that [crisis], countries are thinking – especially [the] energy-importing countries, where more than three-quarters of the global population live – that instead of importing energy, they want to build energy [domestically], and therefore this demand [for electrification] has been turbocharged.",
+     "If I look at the numbers, in the last nine months, while the global energy demand growth was flat – more or less – global electricity demand growth was over 3%."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=And%20it%20has%20been%2C%20since%20the%20war,global%20electricity%20demand%20growth%20was%20over%203%25."
+   },
+   {
+    "source": "Carbon Brief",
     "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
     "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
     "date": "2026-12-04",
@@ -363,32 +406,6 @@
      "In contrast, it says electricity demand from electric vehicles (EVs) would rise by about 1,600TWh by 2035 and from data centres by about 1,000TWh, with the latter concentrated in the US."
     ],
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=Even%20more%20remarkably%2C%20the%20WEO%20says%20that,with%20the%20latter%20concentrated%20in%20the%20US."
-   },
-   {
-    "source": "Oxford Economics",
-    "title": "COP31 failed, does it matter?",
-    "url": "https://www.oxfordeconomics.com/resource/cop31-failed-does-it-matter/",
-    "date": "2026-11-24",
-    "quote": "This announcement confirmed that electrification had reached the top of climate diplomacy, driven by recent technological and political momentum. The focus on electrification was a significant shift from the early days of the energy transition, when almost all attention went to decarbonising power generation. It was also an acknowledgment that, although electrification has progressed, further and faster progress was needed. Although the absence of a cover decision means that no global political endorsement of the electrification objective exists, around 90 countries and 180 business and civil society organizations have taken the voluntary 35 by 35 electrification pledge regardless of a final agreement.",
-    "pieces": [
-     "This announcement confirmed that electrification had reached the top of climate diplomacy, driven by recent technological and political momentum. The focus on electrification was a significant shift from the early days of the energy transition, when almost all attention went to decarbonising power generation. It was also an acknowledgment that, although electrification has progressed, further and faster progress was needed. Although the absence of a cover decision means that no global political endorsement of the electrification objective exists, around 90 countries and 180 business and civil society organizations have taken the voluntary 35 by 35 electrification pledge regardless of a final agreement."
-    ],
-    "tag": null,
-    "link": "https://www.oxfordeconomics.com/resource/cop31-failed-does-it-matter/#:~:text=This%20announcement%20confirmed%20that%20electrification%20had%20reached,electrification%20pledge%20regardless%20of%20a%20final%20agreement.",
-    "verified": "page text"
-   },
-   {
-    "source": "E3G",
-    "title": "Europe must maintain momentum on energy and climate cooperation at the EU-UK Summit",
-    "url": "https://www.e3g.org/news/europe-must-maintain-momentum-on-energy-and-climate-cooperation-at-the-eu-uk-summit/",
-    "date": "2026-11-18",
-    "quote": "Recent statements by both leaders at COP31 have given renewed political impetus to closer cooperation. UK Prime Minister Andy Burnham called for a new era of British climate leadership as the UK published its clean electrification roadmap, while European Commission President Ursula von der Leyen set out the EU’s ambition to accelerate electrification. Both leaders backed the COP31 35-by-35 goal. The EU’s Electrification Action Plan aims to double electricity’s share of final energy consumption to 46% by 2040. These signals create an opportunity to turn shared ambition into closer practical cooperation.",
-    "pieces": [
-     "Recent statements by both leaders at COP31 have given renewed political impetus to closer cooperation. UK Prime Minister Andy Burnham called for a new era of British climate leadership as the UK published its clean electrification roadmap, while European Commission President Ursula von der Leyen set out the EU’s ambition to accelerate electrification. Both leaders backed the COP31 35-by-35 goal. The EU’s Electrification Action Plan aims to double electricity’s share of final energy consumption to 46% by 2040. These signals create an opportunity to turn shared ambition into closer practical cooperation."
-    ],
-    "tag": null,
-    "link": "https://www.e3g.org/news/europe-must-maintain-momentum-on-energy-and-climate-cooperation-at-the-eu-uk-summit/#:~:text=Recent%20statements%20by%20both%20leaders%20at%20COP31,turn%20shared%20ambition%20into%20closer%20practical%20cooperation.",
-    "verified": "page text"
    }
   ],
   "dc": [
@@ -405,6 +422,19 @@
     "tag": "Peak forecast",
     "verified": "page text",
     "link": "https://www.oxfordeconomics.com/resource/building-the-ai-economy-what-happens-after-the-data-centre-peak/#:~:text=The%20future%20of%20data%20centre%20construction%20is,with%20Germany%20and%20the%20Netherlands%20contracting%20post%2D2027."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "So, if I can say a few things, data centres are mushrooming around the world, and they need 24/7 electricity. There’s a major race between the US and China, but also Europe, the Middle East [and] India are following. [This race] gives a big boost to electrification and, for example, in the US, in the next 10 years, we expect about half of the growth in electricity demand – if not more – will be driven by data centres.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "So, if I can say a few things, data centres are mushrooming around the world, and they need 24/7 electricity. There’s a major race between the US and China, but also Europe, the Middle East [and] India are following. [This race] gives a big boost to electrification and, for example, in the US, in the next 10 years, we expect about half of the growth in electricity demand – if not more – will be driven by data centres."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=So%2C%20if%20I%20can%20say%20a%20few,%E2%80%93%20will%20be%20driven%20by%20data%20centres."
    },
    {
     "source": "Carbon Brief",
@@ -540,6 +570,20 @@
   ],
   "prod": [
    {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "Our numbers show that [for] almost two decades, UK oil and gas production in the North Sea has been declining [by] about 5% per year. If Rosebank comes online, it will be only [down to] 4.8, 4.9%. It will bring, of course, some revenues there – and these revenues will be only 0.02% of annual government revenues. […] Today, oil prices are $93 [a barrel], the last time I looked. But [Rosebank] will not make this $93 [become] $92. It will not change anything in terms of international oil prices. There is a lot of discussion [about] whether or not [Rosebank] will have an impact on prices. It will bring about 8% of – maybe even less than 8% – of UK oil consumption. But, as I said, it will not make a major impact on oil prices.",
+    "tag": "IEA: not a game-changer",
+    "verified": "page text",
+    "pieces": [
+     "Our numbers show that [for] almost two decades, UK oil and gas production in the North Sea has been declining [by] about 5% per year. If Rosebank comes online, it will be only [down to] 4.8, 4.9%. It will bring, of course, some revenues there – and these revenues will be only 0.02% of annual government revenues.",
+     "Today, oil prices are $93 [a barrel], the last time I looked. But [Rosebank] will not make this $93 [become] $92. It will not change anything in terms of international oil prices. There is a lot of discussion [about] whether or not [Rosebank] will have an impact on prices. It will bring about 8% of – maybe even less than 8% – of UK oil consumption. But, as I said, it will not make a major impact on oil prices."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=Our%20numbers%20show%20that%20%5Bfor%5D%20almost%20two,make%20a%20major%20impact%20on%20oil%20prices."
+   },
+   {
     "source": "BBC Business",
     "title": "Decision on Rosebank oil field likely to be pushed into next year",
     "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
@@ -607,20 +651,6 @@
     "verified": "page text"
    },
    {
-    "source": "Institute for Government",
-    "title": "Quasi-judicial ministerial decision making",
-    "url": "https://www.instituteforgovernment.org.uk/explainer/quasi-judicial-ministerial-decision-making",
-    "date": "2026-12-04",
-    "quote": "Quasi-judicial decisions have been in the news because the decision on whether to grant development consent to the Rosebank oil and gas field is a quasi-judicial decision that lies with the Secretary of State for Energy Security and Net Zero, Miatta Fahnbulleh. The government confirmed it was treating it as a quasi-judicial decision on 11 November 2026 in a Commons amendment to an opposition day motion. However, different camps of Labour MPs have been campaigning both for and against the decision so it has become a very political issue. […] Fahnbulleh has already allowed the Jackdaw gasfield to go ahead. In order to give the go-ahead to Rosebank she will need to judge whether developing a significant new oilfield, with a projected life of decades, is compatible with the UK’s net zero commitments. The failure to take into account emissions from the oil and gas when they are used, as well as extracted, was the reason the original decision by the Conservatives to give a licence to develop the field was overturned in the Scottish courts.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Quasi-judicial decisions have been in the news because the decision on whether to grant development consent to the Rosebank oil and gas field is a quasi-judicial decision that lies with the Secretary of State for Energy Security and Net Zero, Miatta Fahnbulleh. The government confirmed it was treating it as a quasi-judicial decision on 11 November 2026 in a Commons amendment to an opposition day motion. However, different camps of Labour MPs have been campaigning both for and against the decision so it has become a very political issue.",
-     "Fahnbulleh has already allowed the Jackdaw gasfield to go ahead. In order to give the go-ahead to Rosebank she will need to judge whether developing a significant new oilfield, with a projected life of decades, is compatible with the UK’s net zero commitments. The failure to take into account emissions from the oil and gas when they are used, as well as extracted, was the reason the original decision by the Conservatives to give a licence to develop the field was overturned in the Scottish courts."
-    ],
-    "link": "https://www.instituteforgovernment.org.uk/explainer/quasi-judicial-ministerial-decision-making#:~:text=Quasi%2Djudicial%20decisions%20have%20been%20in%20the%20news,field%20was%20overturned%20in%20the%20Scottish%20courts."
-   },
-   {
     "source": "BBC Business",
     "title": "Decision on Rosebank oil field likely to be pushed into next year",
     "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
@@ -638,6 +668,20 @@
   ],
   "imp": [
    {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds me of Stockholm syndrome”, says Dr Fatih Birol, executive director of the International Energy Agency (IEA). […] In a wide-ranging interview with Carbon Brief, Birol says that these importing countries – which represent 75% of the world’s population – should be looking “as much as possible” towards “home-grown energy” sources and the electrification of energy demand.",
+    "tag": "IEA warning",
+    "verified": "page text",
+    "pieces": [
+     "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds me of Stockholm syndrome”, says Dr Fatih Birol, executive director of the International Energy Agency (IEA).",
+     "In a wide-ranging interview with Carbon Brief, Birol says that these importing countries – which represent 75% of the world’s population – should be looking “as much as possible” towards “home-grown energy” sources and the electrification of energy demand."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=Fossil%2Dfuel%20importing%20nations%20looking%20for%20new%20oil%2Dand%2Dgas,sources%20and%20the%20electrification%20of%20energy%20demand."
+   },
+   {
     "source": "CNBC Economy",
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
@@ -648,6 +692,21 @@
     "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "standfirst": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
     "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html#:~:text=Hormuz%20disruption%20has%20cost%20Qatar%20%27billions%20and%20billions%20of%20dollars%2C%27%20energy%20minister%20tells%20CNBC"
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "One thing which [has] happened is that the countries are changing their energy partnerships: with whom they work, with whom they don’t work anymore. Some established partnerships have been abolished in terms of trade, and some new ones [have been] established. […] Here, unlike in the past, where the economics of trade has been the key determinant, the most important determinant of the new[ly] established trade partnerships has been trust. Whether or not countries are going to use – or can use – energy as a political leverage on the others. […] So [this] is the reason, in some cases, even though the new trade partnerships might be slightly more expensive than the previous partnerships, people choose to go for maybe slightly more expensive, but much more trustworthy partners nowadays. This [change has been] much faster than the impact [of the crisis] on the energy mix, but [that] is also, I’m sure, coming.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "One thing which [has] happened is that the countries are changing their energy partnerships: with whom they work, with whom they don’t work anymore. Some established partnerships have been abolished in terms of trade, and some new ones [have been] established.",
+     "Here, unlike in the past, where the economics of trade has been the key determinant, the most important determinant of the new[ly] established trade partnerships has been trust. Whether or not countries are going to use – or can use – energy as a political leverage on the others.",
+     "So [this] is the reason, in some cases, even though the new trade partnerships might be slightly more expensive than the previous partnerships, people choose to go for maybe slightly more expensive, but much more trustworthy partners nowadays. This [change has been] much faster than the impact [of the crisis] on the energy mix, but [that] is also, I’m sure, coming."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=One%20thing%20which%20%5Bhas%5D%20happened%20is%20that,but%20%5Bthat%5D%20is%20also%2C%20I%E2%80%99m%20sure%2C%20coming."
    },
    {
     "source": "Carbon Brief",
@@ -894,15 +953,15 @@
   "brent": [
    {
     "source": "CNBC Economy",
-    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-    "date": "2026-12-08",
-    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "date": "2026-12-09",
+    "quote": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions. A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "tag": "Escalation",
     "verified": "publisher feed",
-    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "tag": "Tanker attacked",
-    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
+    "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "standfirst": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html#:~:text=Houthi%20strike%20on%20Riyadh%20tower%20injures%2013%20as%20U.S.%20doubles%20down%20on%20Iran%20oil%20sanctions"
    },
    {
     "source": "CNBC Economy",
@@ -1155,6 +1214,20 @@
     "verified": "page text"
    },
    {
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "What could be a game-changer is – looking at how electricity prices are going up in the UK, mainly driven by the natural gas price increases. Because our analysis shows that a big chunk of the time, more than 60% of the time, the UK electric[ity] price is determined by the gas price. […] In my view, it is now time for [the] UK to build a modern, nimble and clean power system – and this can be done in a relatively short period of time. Let’s not forget that the UK built the first modern railway system [some] years ago and there is no reason that [the] UK couldn’t build a modern, nimble, clean and affordable energy system.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "What could be a game-changer is – looking at how electricity prices are going up in the UK, mainly driven by the natural gas price increases. Because our analysis shows that a big chunk of the time, more than 60% of the time, the UK electric[ity] price is determined by the gas price.",
+     "In my view, it is now time for [the] UK to build a modern, nimble and clean power system – and this can be done in a relatively short period of time. Let’s not forget that the UK built the first modern railway system [some] years ago and there is no reason that [the] UK couldn’t build a modern, nimble, clean and affordable energy system."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=What%20could%20be%20a%20game%2Dchanger%20is%20%E2%80%93,modern%2C%20nimble%2C%20clean%20and%20affordable%20energy%20system."
+   },
+   {
     "source": "BBC Business",
     "title": "What will the energy cap changes mean for my bills?",
     "url": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo",
@@ -1325,6 +1398,21 @@
   ],
   "baddebt": [
    {
+    "source": "BBC Business",
+    "title": "'Oil costs are so high I boil a kettle to wash up'",
+    "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo",
+    "date": "2026-12-09",
+    "quote": "Burr said the National Energy Action support line had seen a 100% increase in calls as fuel prices rose. […] The project development co-ordinator said the charity had received more than 7,000 calls in one month and gone from answering general tariff and fixing queries to providing \"significant crisis support\". […] She added: \"That includes high debt levels, people that are self-disconnecting and people that are just sitting in cold and damp homes that cannot afford to heat them, or use basic appliances.\"",
+    "tag": "Calls doubled",
+    "verified": "page text",
+    "pieces": [
+     "Burr said the National Energy Action support line had seen a 100% increase in calls as fuel prices rose.",
+     "The project development co-ordinator said the charity had received more than 7,000 calls in one month and gone from answering general tariff and fixing queries to providing \"significant crisis support\".",
+     "She added: \"That includes high debt levels, people that are self-disconnecting and people that are just sitting in cold and damp homes that cannot afford to heat them, or use basic appliances.\""
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo#:~:text=Burr%20said%20the%20National%20Energy%20Action%20support,to%20heat%20them%2C%20or%20use%20basic%20appliances.%22"
+   },
+   {
     "source": "Energy UK",
     "title": "Vulnerability Commitment: Supplier and debt advice sector collaboration",
     "url": "https://www.energy-uk.org.uk/publications/vulnerability-commitment-supplier-and-debt-advice-sector-collaboration/",
@@ -1392,21 +1480,6 @@
     "verified": "page text"
    },
    {
-    "source": "BBC Business",
-    "title": "Energy bills to rise by 26% from January after gas prices surge",
-    "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o",
-    "date": "2026-11-25",
-    "quote": "Up to 20 million households in England will get a £100 payment from 4 January to help with their energy bills this winter, with equivalent payments in Scotland and Wales. Citizens Advice said the money will disappear quickly, particularly for those on prepayment meters, leading to a wave of requests for emergency help. Energy UK said the funding was poorly targeted and insufficient to stem rising levels of customer debt.",
-    "pieces": [
-     "Up to 20 million households in England will get a £100 payment from 4 January to help with their energy bills this winter, with equivalent payments in Scotland and Wales.",
-     "Citizens Advice said the money will disappear quickly, particularly for those on prepayment meters, leading to a wave of requests for emergency help.",
-     "Energy UK said the funding was poorly targeted and insufficient to stem rising levels of customer debt."
-    ],
-    "tag": null,
-    "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o#:~:text=Up%20to%2020%20million%20households%20in%20England,to%20stem%20rising%20levels%20of%20customer%20debt.",
-    "verified": "page text"
-   },
-   {
     "source": "Resolution Foundation",
     "title": "Worried about next week’s price cap? Here’s what it means for January",
     "url": "https://www.resolutionfoundation.org/comment/worried-about-next-weeks-price-cap-heres-what-it-means-for-january/",
@@ -1449,6 +1522,20 @@
    }
   ],
   "suppliers": [
+   {
+    "source": "Energy UK",
+    "title": "Energy UK responds to Government comment on Second Reading of the Energy Independence Bill",
+    "url": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-government-comment-on-second-reading-of-the-energy-independence-bill/",
+    "date": "2026-12-03",
+    "quote": "“The Energy Independence Bill brings forward some welcome measures which the sector has long been calling for. […] “In particular, in a highly regulated industry it’s only right that all those operating in the sector, such as energy brokers and price comparison services, meet the same standards that have long applied to suppliers.",
+    "tag": "Policy decision",
+    "verified": "page text",
+    "pieces": [
+     "“The Energy Independence Bill brings forward some welcome measures which the sector has long been calling for.",
+     "“In particular, in a highly regulated industry it’s only right that all those operating in the sector, such as energy brokers and price comparison services, meet the same standards that have long applied to suppliers."
+    ],
+    "link": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-government-comment-on-second-reading-of-the-energy-independence-bill/#:~:text=%E2%80%9CThe%20Energy%20Independence%20Bill%20brings%20forward%20some,standards%20that%20have%20long%20applied%20to%20suppliers."
+   },
    {
     "source": "BBC Business",
     "title": "Energy bills to rise by 26% from January after gas prices surge",
@@ -1587,35 +1674,21 @@
     "tag": null,
     "verified": "page text",
     "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#:~:text=Consumer%20group%20Which%3F%20recommends%20paying%20close%20attention,just%20what%20your%20own%20supplier%20is%20offering."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Energy bills will soar - here's how you can ease the pain",
-    "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-    "date": "2026-11-25",
-    "quote": "Paying by direct debit costs significantly less than by so-called standard credit - typically £138 cheaper a year.",
-    "pieces": [
-     "Paying by direct debit costs significantly less than by so-called standard credit - typically £138 cheaper a year."
-    ],
-    "tag": null,
-    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#:~:text=Paying%20by%20direct%20debit%20costs%20significantly%20less%20than%20by%20so%2Dcalled%20standard%20credit%20%2D%20typically%20%C2%A3138%20cheaper%20a%20year.",
-    "verified": "page text"
-   },
-   {
-    "source": "BBC Business",
-    "title": "What will the energy cap changes mean for my bills?",
-    "url": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo",
-    "date": "2026-11-25",
-    "quote": "The roughly 11 million households on fixed tariffs will not see their prices change until the end of their fixed term.",
-    "pieces": [
-     "The roughly 11 million households on fixed tariffs will not see their prices change until the end of their fixed term."
-    ],
-    "tag": null,
-    "link": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo#:~:text=The%20roughly%2011%20million%20households%20on%20fixed%20tariffs%20will%20not%20see%20their%20prices%20change%20until%20the%20end%20of%20their%20fixed%20term.",
-    "verified": "page text"
    }
   ],
   "gulf": [
+   {
+    "source": "CNBC Economy",
+    "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "date": "2026-12-09",
+    "quote": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions. A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "standfirst": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html#:~:text=Houthi%20strike%20on%20Riyadh%20tower%20injures%2013%20as%20U.S.%20doubles%20down%20on%20Iran%20oil%20sanctions"
+   },
    {
     "source": "CNBC Economy",
     "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
@@ -1679,18 +1752,6 @@
     "headline": "Iran threatens to retaliate regionwide if its energy sites are hit",
     "standfirst": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
     "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html#:~:text=Iran%20threatens%20to%20retaliate%20regionwide%20if%20its%20energy%20sites%20are%20hit"
-   },
-   {
-    "source": "The Economist",
-    "title": "Is OPEC about to implode?",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-    "date": "2026-12-03",
-    "quote": "Is OPEC about to implode?. Months after the Emirati exit, Iraq is questioning the value of the cartel",
-    "tag": "OPEC cohesion",
-    "verified": "publisher feed",
-    "headline": "Is OPEC about to implode?",
-    "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
    },
    {
     "source": "Oxford Economics",
