@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:21Z",
+ "generated_at": "2026-12-10T11:50Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -22,6 +22,22 @@
  ],
  "quotes": {
   "cap": [
+   {
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Allocation Round 8 and Contracts for Difference",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/",
+    "date": "2026-12-01",
+    "quote": "With around 16GW of eligible offshore wind capacity available for AR8 – enough to power around 16 million homes – there is a substantial pipeline from which to secure new investment. A successful auction will provide greater certainty for renewable developers, investors and supply chains at a time when inflation and wider market pressures are creating a challenging investment environment. The application window for AR8 was open from 20 July to 7 August, allowing eligible projects to apply to participate in the auction. On 19 November, NESO’s Notice of Auction confirmed the sealed bid window would take place between 3 and 9 December 2026, with auction results expected between 15 and 17 February 2027. The Contract Budget Notice from DESNZ was also published which set a notional £1 budget for Pots 1-4 and £0 for Pot 5.",
+    "tag": "Bids closed 9 December",
+    "verified": "page text",
+    "pieces": [
+     "With around 16GW of eligible offshore wind capacity available for AR8 – enough to power around 16 million homes – there is a substantial pipeline from which to secure new investment.",
+     "A successful auction will provide greater certainty for renewable developers, investors and supply chains at a time when inflation and wider market pressures are creating a challenging investment environment.",
+     "The application window for AR8 was open from 20 July to 7 August, allowing eligible projects to apply to participate in the auction.",
+     "On 19 November, NESO’s Notice of Auction confirmed the sealed bid window would take place between 3 and 9 December 2026, with auction results expected between 15 and 17 February 2027. The Contract Budget Notice from DESNZ was also published which set a notional £1 budget for Pots 1-4 and £0 for Pot 5."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/#:~:text=With%20around%2016GW%20of%20eligible%20offshore%20wind,Pots%201%2D4%20and%20%C2%A30%20for%20Pot%205."
+   },
    {
     "source": "Energy UK",
     "title": "Energy UK responds to the Government’s announcement on the budget for AR8",
@@ -76,18 +92,18 @@
     "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=The%20numbers%20show%20that%20%E2%80%93%20at%20least,news%20for%20emissions%20reduction%20around%20the%20world."
    },
    {
-    "source": "Cornwall Insight",
-    "title": "GB Electricity - Flexibility Markets Continue to Evolve",
-    "url": "https://www.cornwall-insight.com/insight-articles/gb-electricity-flexibility-markets-continue-to-evolve/",
-    "date": "2026-11-25",
-    "quote": "The mix of technologies on the system has changed dramatically. Coal-fired power stations have closed, renewables have grown, and battery storage has expanded rapidly. As a result, older services are being phased out and replaced with new ones designed for today’s system. […] The scale of change is striking. Total flexibility capacity, excluding customer demand-side response, has almost quadrupled in the last decade, and it is expected to keep growing to meet future needs.",
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Allocation Round 8 and Contracts for Difference",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/",
+    "date": "2026-12-01",
+    "quote": "On 19 November, the Government announced notional budgets of £1 for Pots 1-4. This is not a £1 spending cap or an indication that the Government intends to exclude projects. Instead, it allows DESNZ to review anonymised bids before deciding whether to increase the budget to procure new generation capacity at the right value for customers. In contrast, Pot 5, covering other established and emerging technologies such as geothermal, tidal, wave and hydro, has been allocated a final budget of £0, which will not be revised upwards. Consequently, no Pot 5 projects are expected to receive CfD contracts in AR8.",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "The mix of technologies on the system has changed dramatically. Coal-fired power stations have closed, renewables have grown, and battery storage has expanded rapidly. As a result, older services are being phased out and replaced with new ones designed for today’s system.",
-     "The scale of change is striking. Total flexibility capacity, excluding customer demand-side response, has almost quadrupled in the last decade, and it is expected to keep growing to meet future needs."
+     "On 19 November, the Government announced notional budgets of £1 for Pots 1-4. This is not a £1 spending cap or an indication that the Government intends to exclude projects. Instead, it allows DESNZ to review anonymised bids before deciding whether to increase the budget to procure new generation capacity at the right value for customers.",
+     "In contrast, Pot 5, covering other established and emerging technologies such as geothermal, tidal, wave and hydro, has been allocated a final budget of £0, which will not be revised upwards. Consequently, no Pot 5 projects are expected to receive CfD contracts in AR8."
     ],
-    "link": "https://www.cornwall-insight.com/insight-articles/gb-electricity-flexibility-markets-continue-to-evolve/#:~:text=The%20mix%20of%20technologies%20on%20the%20system,to%20keep%20growing%20to%20meet%20future%20needs."
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/#:~:text=On%2019%20November%2C%20the%20Government%20announced%20notional,expected%20to%20receive%20CfD%20contracts%20in%20AR8."
    },
    {
     "source": "Energy UK",
@@ -101,19 +117,6 @@
     "tag": null,
     "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=This%20is%20particularly%20important%20in%20the%20North,enable%20power%20to%20flow%20efficiently%20across%20borders.",
     "verified": "page text"
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Response to the Autumn Budget",
-    "url": "https://www.cornwall-insight.com/press-releases/response-to-the-autumn-budget/",
-    "date": "2026-10-28",
-    "quote": "“There is a message here for investors as well. Stronger controls on what bill payers fund, and a closer look at the value for money of existing commitments, suggest government will be tougher on the terms it offers in future. That will be welcome news for many, but it could worry investors at a time when the country still needs significant new generation, so they will be looking for more information on what the framework means in practice.",
-    "pieces": [
-     "“There is a message here for investors as well. Stronger controls on what bill payers fund, and a closer look at the value for money of existing commitments, suggest government will be tougher on the terms it offers in future. That will be welcome news for many, but it could worry investors at a time when the country still needs significant new generation, so they will be looking for more information on what the framework means in practice."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/response-to-the-autumn-budget/#:~:text=%E2%80%9CThere%20is%20a%20message%20here%20for%20investors,on%20what%20the%20framework%20means%20in%20practice."
    }
   ],
   "gen": [
@@ -188,6 +191,21 @@
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20IEA%20sees%20global%20coal%20demand%20peaking,Nuclear%20is%20also%20set%20for%20rapid%20growth."
    },
    {
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Allocation Round 8 and Contracts for Difference",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/",
+    "date": "2026-12-01",
+    "quote": "Since its introduction, the CfD scheme has contracted more than 39GW of renewable electricity. As of November 2025, more than 10GW is operational, generating enough clean electricity to power around 15 million homes – roughly half of all UK homes. The CfD scheme has played a central role in the growth of the UK’s renewable energy sector and has been copied around the world. As more wind power has come online, it has also helped reduce wholesale electricity prices by displacing more expensive gas-fired generation. Recent analysis suggests that wind reduced wholesale electricity prices by around 30% in 2025.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Since its introduction, the CfD scheme has contracted more than 39GW of renewable electricity. As of November 2025, more than 10GW is operational, generating enough clean electricity to power around 15 million homes – roughly half of all UK homes.",
+     "The CfD scheme has played a central role in the growth of the UK’s renewable energy sector and has been copied around the world.",
+     "As more wind power has come online, it has also helped reduce wholesale electricity prices by displacing more expensive gas-fired generation. Recent analysis suggests that wind reduced wholesale electricity prices by around 30% in 2025."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/#:~:text=Since%20its%20introduction%2C%20the%20CfD%20scheme%20has,electricity%20prices%20by%20around%2030%25%20in%202025."
+   },
+   {
     "source": "Oxford Economics",
     "title": "COP31 failed, does it matter?",
     "url": "https://www.oxfordeconomics.com/resource/cop31-failed-does-it-matter/",
@@ -198,20 +216,6 @@
     ],
     "tag": null,
     "link": "https://www.oxfordeconomics.com/resource/cop31-failed-does-it-matter/#:~:text=Despite%20the%20failure%20of%20COP31%2C%20the%20transformation,components%20of%20the%20so%2Dcalled%20electricity%20tech%20stack.",
-    "verified": "page text"
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "Analysis: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use",
-    "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use",
-    "date": "2026-11-10",
-    "quote": "The scale of avoided emissions is nonetheless large and growing quickly. The authors estimate that solar and wind avoided around 4.1GtCO2 in 2025 and project that they could avoid 4.6GtCO2 in 2026, up from 0.28GtCO2 in 2010. China accounts for around half of this. Most of these avoided emissions are attributable to solar and wind. EVs avoided 0.19GtCO2 in 2025. The existing vehicle stock takes time to turn over. Currently, just 10% of the global car fleet has been electrified – a figure that drops to 6% if non-plug-in hybrid cars are excluded.",
-    "pieces": [
-     "The scale of avoided emissions is nonetheless large and growing quickly. The authors estimate that solar and wind avoided around 4.1GtCO2 in 2025 and project that they could avoid 4.6GtCO2 in 2026, up from 0.28GtCO2 in 2010. China accounts for around half of this.",
-     "Most of these avoided emissions are attributable to solar and wind. EVs avoided 0.19GtCO2 in 2025. The existing vehicle stock takes time to turn over. Currently, just 10% of the global car fleet has been electrified – a figure that drops to 6% if non-plug-in hybrid cars are excluded."
-    ],
-    "tag": null,
-    "link": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use#:~:text=The%20scale%20of%20avoided%20emissions%20is%20nonetheless,6%25%20if%20non%2Dplug%2Din%20hybrid%20cars%20are%20excluded.",
     "verified": "page text"
    }
   ],
@@ -1004,6 +1008,18 @@
     "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Petrol%20prices%20saw%20their%20biggest%20monthly%20fall,out%20earlier%20this%20year%2C%20sending%20prices%20spiralling."
    },
    {
+    "source": "The Economist",
+    "title": "Is OPEC about to implode?",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+    "date": "2026-12-03",
+    "quote": "Is OPEC about to implode?. Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "tag": "OPEC cohesion",
+    "verified": "publisher feed",
+    "headline": "Is OPEC about to implode?",
+    "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
+   },
+   {
     "source": "CNBC Economy",
     "title": "U.S. crude oil posts biggest monthly loss since March 2020",
     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
@@ -1028,22 +1044,6 @@
      "However, it notes that any resolution to the ongoing conflict is “highly uncertain” and that “high [oil and gas] prices are likely to return”."
     ],
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20WEO%20also%20notes%20that%20a%20resolution,and%20gas%5D%20prices%20are%20likely%20to%20return%E2%80%9D."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-    "date": "2026-12-04",
-    "quote": "For oil, the WEO sees demand under the STEPS recovering from this year’s dip in 2027, but remaining around 2025 levels to 2030, before declining very slowly. […] Similar to last year’s outlook, gas demand is seen increasing by around 10% out to 2035 before hitting a plateau until mid-century. […] Confirming the apparent lack of change in the STEPS, IEA chief economist Tim Gould said on the Columbia Energy Exchange podcast that global oil and gas demand under “stated policies” are “not a million miles away” from last year’s outlook. However, he explained that this was the result of “compensating” trends, which cancelled each other out. […] For example, the Hormuz shock means oil and gas demand will be “up to 15% lower” in India and south-east Asia than expected last year, whereas it is higher in some energy exporting countries.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "For oil, the WEO sees demand under the STEPS recovering from this year’s dip in 2027, but remaining around 2025 levels to 2030, before declining very slowly.",
-     "Similar to last year’s outlook, gas demand is seen increasing by around 10% out to 2035 before hitting a plateau until mid-century.",
-     "Confirming the apparent lack of change in the STEPS, IEA chief economist Tim Gould said on the Columbia Energy Exchange podcast that global oil and gas demand under “stated policies” are “not a million miles away” from last year’s outlook. However, he explained that this was the result of “compensating” trends, which cancelled each other out.",
-     "For example, the Hormuz shock means oil and gas demand will be “up to 15% lower” in India and south-east Asia than expected last year, whereas it is higher in some energy exporting countries."
-    ],
-    "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=For%20oil%2C%20the%20WEO%20sees%20demand%20under,is%20higher%20in%20some%20energy%20exporting%20countries."
    }
   ],
   "nbp": [
@@ -1114,20 +1114,6 @@
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20WEO%20also%20notes%20that%20a%20resolution,and%20gas%5D%20prices%20are%20likely%20to%20return%E2%80%9D."
    },
    {
-    "source": "BBC Business",
-    "title": "Energy bills to rise by 26% from January after gas prices surge",
-    "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o",
-    "date": "2026-11-25",
-    "quote": "The cap is set every three months, based on the costs faced by suppliers as well as the cost of running the energy system. It is based on a three-month period that ends about six weeks before the new cap comes into force. A fall in international wholesale prices in recent days will not be reflected in January's cap, but it will be in April's.",
-    "pieces": [
-     "The cap is set every three months, based on the costs faced by suppliers as well as the cost of running the energy system.",
-     "It is based on a three-month period that ends about six weeks before the new cap comes into force. A fall in international wholesale prices in recent days will not be reflected in January's cap, but it will be in April's."
-    ],
-    "tag": null,
-    "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o#:~:text=The%20cap%20is%20set%20every%20three%20months%2C,cap%2C%20but%20it%20will%20be%20in%20April%27s.",
-    "verified": "page text"
-   },
-   {
     "source": "Cornwall Insight",
     "title": "Energy Bills Rise in January with Little Relief in Sight for Spring",
     "url": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/",
@@ -1160,17 +1146,20 @@
     "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#:~:text=On%20four%20days%20last%20week%2C%20Neso%20issued,up%20at%20short%20notice%20to%20meet%20demand."
    },
    {
-    "source": "BBC Business",
-    "title": "What will the energy cap changes mean for my bills?",
-    "url": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo",
-    "date": "2026-11-25",
-    "quote": "Since 1 April, energy bill charges related to the low-income household insulation scheme - called the Energy Company Obligation - have been scrapped, and for three years, renewable energy projects will be 75%-funded by general taxation instead of a levy on energy bills.",
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Allocation Round 8 and Contracts for Difference",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/",
+    "date": "2026-12-01",
+    "quote": "As more wind power has come online, it has also helped reduce wholesale electricity prices by displacing more expensive gas-fired generation. Recent analysis suggests that wind reduced wholesale electricity prices by around 30% in 2025. The overall cost of the scheme depends on future wholesale electricity prices. If the wholesale electricity price falls below the agreed strike price, the LCCC pays the generator the difference. If the wholesale price rises above the strike price, the generator pays the difference back to the LCCC, which passes it on to electricity suppliers. This can reduce energy bills for customers, as shown in Figure 1 below. So far in 2026, CfD costs have contributed £32 to a typical annual household electricity bill, although the scheme can also reduce bills indirectly by lowering wholesale electricity prices and by returning money when wholesale prices exceed strike prices. In Q2 2026, gas prices were higher than CfD strike prices, meaning generators had to pay back some of their revenue, reducing the CfD allowance by £12.",
+    "tag": "CfD paybacks in Q2",
+    "verified": "page text",
     "pieces": [
-     "Since 1 April, energy bill charges related to the low-income household insulation scheme - called the Energy Company Obligation - have been scrapped, and for three years, renewable energy projects will be 75%-funded by general taxation instead of a levy on energy bills."
+     "As more wind power has come online, it has also helped reduce wholesale electricity prices by displacing more expensive gas-fired generation. Recent analysis suggests that wind reduced wholesale electricity prices by around 30% in 2025.",
+     "The overall cost of the scheme depends on future wholesale electricity prices. If the wholesale electricity price falls below the agreed strike price, the LCCC pays the generator the difference. If the wholesale price rises above the strike price, the generator pays the difference back to the LCCC, which passes it on to electricity suppliers. This can reduce energy bills for customers, as shown in Figure 1 below.",
+     "So far in 2026, CfD costs have contributed £32 to a typical annual household electricity bill, although the scheme can also reduce bills indirectly by lowering wholesale electricity prices and by returning money when wholesale prices exceed strike prices.",
+     "In Q2 2026, gas prices were higher than CfD strike prices, meaning generators had to pay back some of their revenue, reducing the CfD allowance by £12."
     ],
-    "tag": "Policy decision",
-    "link": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo#:~:text=Since%201%20April%2C%20energy%20bill%20charges%20related,instead%20of%20a%20levy%20on%20energy%20bills.",
-    "verified": "page text"
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/#:~:text=As%20more%20wind%20power%20has%20come%20online%2C,revenue%2C%20reducing%20the%20CfD%20allowance%20by%20%C2%A312."
    },
    {
     "source": "Cornwall Insight",
@@ -1226,19 +1215,6 @@
      "In my view, it is now time for [the] UK to build a modern, nimble and clean power system – and this can be done in a relatively short period of time. Let’s not forget that the UK built the first modern railway system [some] years ago and there is no reason that [the] UK couldn’t build a modern, nimble, clean and affordable energy system."
     ],
     "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=What%20could%20be%20a%20game%2Dchanger%20is%20%E2%80%93,modern%2C%20nimble%2C%20clean%20and%20affordable%20energy%20system."
-   },
-   {
-    "source": "BBC Business",
-    "title": "What will the energy cap changes mean for my bills?",
-    "url": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo",
-    "date": "2026-11-25",
-    "quote": "In December 2025, Ofgem approved a £28bn investment to improve the electricity and gas grids in Great Britain to strengthen energy supplies and protect customers against volatile energy prices. It will also reduce Britain's dependence on gas.",
-    "pieces": [
-     "In December 2025, Ofgem approved a £28bn investment to improve the electricity and gas grids in Great Britain to strengthen energy supplies and protect customers against volatile energy prices. It will also reduce Britain's dependence on gas."
-    ],
-    "tag": null,
-    "link": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo#:~:text=In%20December%202025%2C%20Ofgem%20approved%20a%20%C2%A328bn,will%20also%20reduce%20Britain%27s%20dependence%20on%20gas.",
-    "verified": "page text"
    }
   ],
   "carbon": [
@@ -1314,21 +1290,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o#:~:text=The%20chancellor%20is%20expected%20for%20the%20first,household%20would%20rise%20from%20%C2%A31%2C723%20to%20%C2%A32%2C166."
    },
    {
-    "source": "BBC Business",
-    "title": "Energy bills to rise by 26% from January after gas prices surge",
-    "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o",
-    "date": "2026-11-25",
-    "quote": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war. A typical bill will increase by about £37 a month in the first three months of the new year, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter. A household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from £1,723 to £2,166 if the increase was sustained for a year, said regulator Ofgem.",
-    "pieces": [
-     "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-     "A typical bill will increase by about £37 a month in the first three months of the new year, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter.",
-     "A household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from £1,723 to £2,166 if the increase was sustained for a year, said regulator Ofgem."
-    ],
-    "tag": "Biggest rise since 2022",
-    "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o#:~:text=Energy%20bills%20will%20soar%20by%2026%25%20for,sustained%20for%20a%20year%2C%20said%20regulator%20Ofgem.",
-    "verified": "page text"
-   },
-   {
     "source": "Cornwall Insight",
     "title": "Energy Bills Rise in January with Little Relief in Sight for Spring",
     "url": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/",
@@ -1340,6 +1301,20 @@
     "tag": "April: only 1% fall",
     "verified": "page text",
     "link": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/#:~:text=Households%20hoping%20for%20some%20relief%20in%20the,shown%20how%20quickly%20the%20outlook%20can%20change."
+   },
+   {
+    "source": "Energy UK",
+    "title": "Energy UK responds to Ofgem’s latest price cap",
+    "url": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-ofgems-latest-price-cap/",
+    "date": "2026-11-25",
+    "quote": "“This is the biggest increase in the price cap since following Russia’s invasion of Ukraine – and it could not come at a worse time as cold temperatures start to bite and with household energy debt already at record levels. “Despite welcome support from Government with the VAT cut on electricity and the £100 household payment, customers will in effect be paying more for their energy than they did during the height of the 2022/23 crisis. Energy suppliers continue to do all they can to help customers, providing a range of support to those in need, but this scale of price rise requires a stronger Government response.",
+    "tag": "Biggest rise since 2022",
+    "verified": "page text",
+    "pieces": [
+     "“This is the biggest increase in the price cap since following Russia’s invasion of Ukraine – and it could not come at a worse time as cold temperatures start to bite and with household energy debt already at record levels.",
+     "“Despite welcome support from Government with the VAT cut on electricity and the £100 household payment, customers will in effect be paying more for their energy than they did during the height of the 2022/23 crisis. Energy suppliers continue to do all they can to help customers, providing a range of support to those in need, but this scale of price rise requires a stronger Government response."
+    ],
+    "link": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-ofgems-latest-price-cap/#:~:text=%E2%80%9CThis%20is%20the%20biggest%20increase%20in%20the,price%20rise%20requires%20a%20stronger%20Government%20response."
    },
    {
     "source": "Resolution Foundation",
@@ -1466,20 +1441,6 @@
     "verified": "page text"
    },
    {
-    "source": "BBC Business",
-    "title": "'I use a bowl to wash myself and I'm £400 in debt - energy price rise scares me'",
-    "url": "https://www.bbc.co.uk/news/articles/cmly7q7zk77po",
-    "date": "2026-11-25",
-    "quote": "Saltmarsh is also calling for help with energy debt, which Energy UK estimates will hit £7bn across Britain by the end of 2026. \"Energy debt is at record levels,\" he said. \"Without intervention, many have no realistic way out and are likely to remain trapped in crisis.\"",
-    "pieces": [
-     "Saltmarsh is also calling for help with energy debt, which Energy UK estimates will hit £7bn across Britain by the end of 2026.",
-     "\"Energy debt is at record levels,\" he said. \"Without intervention, many have no realistic way out and are likely to remain trapped in crisis.\""
-    ],
-    "tag": null,
-    "link": "https://www.bbc.co.uk/news/articles/cmly7q7zk77po#:~:text=Saltmarsh%20is%20also%20calling%20for%20help%20with,are%20likely%20to%20remain%20trapped%20in%20crisis.%22",
-    "verified": "page text"
-   },
-   {
     "source": "Resolution Foundation",
     "title": "Worried about next week’s price cap? Here’s what it means for January",
     "url": "https://www.resolutionfoundation.org/comment/worried-about-next-weeks-price-cap-heres-what-it-means-for-january/",
@@ -1494,6 +1455,21 @@
    }
   ],
   "margin": [
+   {
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Market Stabilisation Charge (MSC)",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/",
+    "date": "2026-12-03",
+    "quote": "Ofgem’s June 2026 Supplier Financial Resilience Report makes it clear that suppliers are better capitalised and more resilient to manage market losses than they were during the last energy crisis. Yet it also sets out that supplier profits were only £26 per customer in 2024 and just £5 in 2025. Running a resilient energy supply business requires considerable capital and investors understandably expect to generate a return on that capital. This is why the price cap allowance includes a modest profit margin. The price cap allowance assumes an efficient supplier generating a normal rate of return would make an EBIT margin of around 2.5%, which amounts to £52 per typical dual-fuel direct debit customer. Suppliers’ failure to meet this low margin on average over a protracted period is damaging for investability.",
+    "tag": "£5 profit per customer",
+    "verified": "page text",
+    "pieces": [
+     "Ofgem’s June 2026 Supplier Financial Resilience Report makes it clear that suppliers are better capitalised and more resilient to manage market losses than they were during the last energy crisis. Yet it also sets out that supplier profits were only £26 per customer in 2024 and just £5 in 2025.",
+     "Running a resilient energy supply business requires considerable capital and investors understandably expect to generate a return on that capital. This is why the price cap allowance includes a modest profit margin.",
+     "The price cap allowance assumes an efficient supplier generating a normal rate of return would make an EBIT margin of around 2.5%, which amounts to £52 per typical dual-fuel direct debit customer. Suppliers’ failure to meet this low margin on average over a protracted period is damaging for investability."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=Ofgem%E2%80%99s%20June%202026%20Supplier%20Financial%20Resilience%20Report,a%20protracted%20period%20is%20damaging%20for%20investability."
+   },
    {
     "source": "E3G",
     "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
@@ -1537,17 +1513,18 @@
     "link": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-government-comment-on-second-reading-of-the-energy-independence-bill/#:~:text=%E2%80%9CThe%20Energy%20Independence%20Bill%20brings%20forward%20some,standards%20that%20have%20long%20applied%20to%20suppliers."
    },
    {
-    "source": "BBC Business",
-    "title": "Energy bills to rise by 26% from January after gas prices surge",
-    "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o",
-    "date": "2026-11-25",
-    "quote": "Neil Kenward, Ofgem's director general for markets, said it wrote to energy suppliers \"reminding them of their responsibilities\" to customers this winter. They have been told to identify people who need help early, make support easy to access and ensure repayment plans are affordable and sustainable.",
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Market Stabilisation Charge (MSC)",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/",
+    "date": "2026-12-03",
+    "quote": "The Market Stabilisation Charge (MSC) is a tool used by Ofgem to protect suppliers’ financial resilience when wholesale energy prices fall sharply below allowances in the price cap. This intervention, if triggered, would require a supplier gaining a customer who switches to pay a fee to the losing supplier. […] Ofgem decided to reactivate the MSC from 25 November 2026 so, if necessary, it will be used again. While now active, the MSC is only triggered if there is a 10% fall in wholesale costs relative to the price cap wholesale element.",
+    "tag": "MSC reactivated",
+    "verified": "page text",
     "pieces": [
-     "Neil Kenward, Ofgem's director general for markets, said it wrote to energy suppliers \"reminding them of their responsibilities\" to customers this winter. They have been told to identify people who need help early, make support easy to access and ensure repayment plans are affordable and sustainable."
+     "The Market Stabilisation Charge (MSC) is a tool used by Ofgem to protect suppliers’ financial resilience when wholesale energy prices fall sharply below allowances in the price cap. This intervention, if triggered, would require a supplier gaining a customer who switches to pay a fee to the losing supplier.",
+     "Ofgem decided to reactivate the MSC from 25 November 2026 so, if necessary, it will be used again. While now active, the MSC is only triggered if there is a 10% fall in wholesale costs relative to the price cap wholesale element."
     ],
-    "tag": "Regulatory action",
-    "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o#:~:text=Neil%20Kenward%2C%20Ofgem%27s%20director%20general%20for%20markets%2C,ensure%20repayment%20plans%20are%20affordable%20and%20sustainable.",
-    "verified": "page text"
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=The%20Market%20Stabilisation%20Charge%20%28MSC%29%20is%20a,relative%20to%20the%20price%20cap%20wholesale%20element."
    },
    {
     "source": "Cornwall Insight",
@@ -1561,6 +1538,19 @@
     "tag": "Consolidation",
     "verified": "page text",
     "link": "https://www.cornwall-insight.com/insight-articles/edf-utilita-acquisition-consolidation-continues-in-the-domestic-energy-market/#:~:text=EDF%E2%80%99s%20proposed%20acquisition%20of%20Utilita%2C%20announced%2019,energy%20supply%20market%20is%20continuing%20to%20consolidate."
+   },
+   {
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Market Stabilisation Charge (MSC)",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/",
+    "date": "2026-12-03",
+    "quote": "When wholesale energy prices rose sharply during 2021-22, it led to around 30 supplier failures, affecting millions of households and at a cost to customers that was estimated at £2.7 billion.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "When wholesale energy prices rose sharply during 2021-22, it led to around 30 supplier failures, affecting millions of households and at a cost to customers that was estimated at £2.7 billion."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=When%20wholesale%20energy%20prices%20rose%20sharply%20during,customers%20that%20was%20estimated%20at%20%C2%A32.7%20billion."
    },
    {
     "source": "Energy UK",
@@ -1619,6 +1609,20 @@
   ],
   "switching": [
    {
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Market Stabilisation Charge (MSC)",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/",
+    "date": "2026-12-03",
+    "quote": "The Market Stabilisation Charge (MSC) is a tool used by Ofgem to protect suppliers’ financial resilience when wholesale energy prices fall sharply below allowances in the price cap. This intervention, if triggered, would require a supplier gaining a customer who switches to pay a fee to the losing supplier. […] Ofgem decided to reactivate the MSC from 25 November 2026 so, if necessary, it will be used again. While now active, the MSC is only triggered if there is a 10% fall in wholesale costs relative to the price cap wholesale element.",
+    "tag": "MSC reactivated",
+    "verified": "page text",
+    "pieces": [
+     "The Market Stabilisation Charge (MSC) is a tool used by Ofgem to protect suppliers’ financial resilience when wholesale energy prices fall sharply below allowances in the price cap. This intervention, if triggered, would require a supplier gaining a customer who switches to pay a fee to the losing supplier.",
+     "Ofgem decided to reactivate the MSC from 25 November 2026 so, if necessary, it will be used again. While now active, the MSC is only triggered if there is a 10% fall in wholesale costs relative to the price cap wholesale element."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=The%20Market%20Stabilisation%20Charge%20%28MSC%29%20is%20a,relative%20to%20the%20price%20cap%20wholesale%20element."
+   },
+   {
     "source": "BBC Business",
     "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
@@ -1644,6 +1648,21 @@
      "Not to be outdone in the competition to replace Martin Lewis, the Chancellor will urge households to fix their energy bills before January’s price cap rise. Easier said than done for the 3 million families on a prepayment meter or the growing numbers already behind on their energy bills."
     ],
     "link": "https://www.resolutionfoundation.org/comment/stocking-up-backing-up-and-slimming-down/#:~:text=Not%20to%20be%20outdone%20in%20the%20competition,numbers%20already%20behind%20on%20their%20energy%20bills."
+   },
+   {
+    "source": "Energy UK",
+    "title": "Energy UK Explains: Market Stabilisation Charge (MSC)",
+    "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/",
+    "date": "2026-12-03",
+    "quote": "The MSC was previously active from 14 April 2022 to 31 March 2024. When wholesale prices fell rapidly during the first half of 2023, switching rates increased considerably (from very low levels in 2022). Customers that switched still received significant savings despite the MSC and no large suppliers failed. Customers on average could save £150 by switching from the default tariff level to the cheapest tariff in the market during this period. Savings available from switching peaked in June 2023 at around £500. There were no large supplier failures during this period compared to around 60 that failed between 2018 and 2022, which resulted in £2.5 billion of cost that was ultimately footed by all billpayers. This suggests the MSC operated as intended.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The MSC was previously active from 14 April 2022 to 31 March 2024. When wholesale prices fell rapidly during the first half of 2023, switching rates increased considerably (from very low levels in 2022). Customers that switched still received significant savings despite the MSC and no large suppliers failed.",
+     "Customers on average could save £150 by switching from the default tariff level to the cheapest tariff in the market during this period. Savings available from switching peaked in June 2023 at around £500.",
+     "There were no large supplier failures during this period compared to around 60 that failed between 2018 and 2022, which resulted in £2.5 billion of cost that was ultimately footed by all billpayers. This suggests the MSC operated as intended."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=The%20MSC%20was%20previously%20active%20from%2014,This%20suggests%20the%20MSC%20operated%20as%20intended."
    },
    {
     "source": "BBC Business",
