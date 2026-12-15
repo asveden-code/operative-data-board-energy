@@ -22,9 +22,9 @@
 "snapshot": {
 "gas": 29.8,
 "windoff": 18.73,
-"windon": 7.57,
+"windon": 7.64,
 "hydro": 1.0,
-"storage": 8.52,
+"storage": 8.45,
 "solar": 0.1,
 "thermal": 0.23,
 "biomass": 4.78,
@@ -35,6 +35,6 @@
 "disp": 31.03,
 "nonren": 36.07
 },
-"register": "2026-12-08"
+"register": "2026-12-11"
 }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:50Z",
+ "generated_at": "2026-12-15T10:39Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -78,18 +78,18 @@
     "verified": "page text"
    },
    {
-    "source": "Carbon Brief",
-    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-    "date": "2026-12-09",
-    "quote": "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly. […] For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world.",
+    "source": "Energy UK",
+    "title": "The economics of energy security",
+    "url": "https://www.energy-uk.org.uk/publications/the-economics-of-energy-security/",
+    "date": "2026-12-14",
+    "quote": "Much of the investment needed to achieve this outcome will come from the private sector, which has already committed more than £100 billion to clean power in the last 18 months – with some companies investing equivalent to £1 million a day. […] This investment relies on long-term certainty and stability across all technologies, from building new wind and solar farms, upgrading gas power stations or boosting the country’s networks, storage, flexibility and resilience.",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly.",
-     "For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world."
+     "Much of the investment needed to achieve this outcome will come from the private sector, which has already committed more than £100 billion to clean power in the last 18 months – with some companies investing equivalent to £1 million a day.",
+     "This investment relies on long-term certainty and stability across all technologies, from building new wind and solar farms, upgrading gas power stations or boosting the country’s networks, storage, flexibility and resilience."
     ],
-    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=The%20numbers%20show%20that%20%E2%80%93%20at%20least,news%20for%20emissions%20reduction%20around%20the%20world."
+    "link": "https://www.energy-uk.org.uk/publications/the-economics-of-energy-security/#:~:text=Much%20of%20the%20investment%20needed%20to%20achieve,the%20country%E2%80%99s%20networks%2C%20storage%2C%20flexibility%20and%20resilience."
    },
    {
     "source": "Energy UK",
@@ -316,6 +316,21 @@
   ],
   "dem": [
    {
+    "source": "BBC Business",
+    "title": "UK electric vehicle sales target to be cut by government",
+    "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+    "date": "2026-12-15",
+    "quote": "The government is preparing to significantly reduce the target for the number of electric vehicles sold in the UK to as little as 53%, the BBC has been told. […] Under the current rules, 80% of new cars sold must be electric vehicles (EV) by 2030. […] Ministers have been discussing reducing that target under pressure from some in the car industry who say the mandate is too ambitious.",
+    "tag": "EV target cut",
+    "verified": "page text",
+    "pieces": [
+     "The government is preparing to significantly reduce the target for the number of electric vehicles sold in the UK to as little as 53%, the BBC has been told.",
+     "Under the current rules, 80% of new cars sold must be electric vehicles (EV) by 2030.",
+     "Ministers have been discussing reducing that target under pressure from some in the car industry who say the mandate is too ambitious."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o#:~:text=The%20government%20is%20preparing%20to%20significantly%20reduce,who%20say%20the%20mandate%20is%20too%20ambitious."
+   },
+   {
     "source": "Climate Change Committee",
     "title": "Energy bill increases since the start of the Iran war have been three times higher for a typical fossil fuel household than for a modern electric household",
     "url": "https://www.theccc.org.uk/2026/11/25/assessing-typical-household-energy-bills/",
@@ -339,19 +354,6 @@
     ],
     "tag": "Structural shift",
     "link": "https://www.resolutionfoundation.org/comment/worried-about-next-weeks-price-cap-heres-what-it-means-for-january/#:~:text=Families%20also%20have%20less%20room%20for%20manoeuvre,back%20further%20than%20they%20had%20in%202022%2D23.",
-    "verified": "page text"
-   },
-   {
-    "source": "Carbon Tracker",
-    "title": "Beyond COP31: The energy transition won’t wait for political consensus",
-    "url": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/",
-    "date": "2026-11-24",
-    "quote": "Although COP31 failed to formally adopt the proposed 35-by-35 electrification goal – increasing electricity’s share of final energy consumption to 35% by 2035 – a coalition of countries, including the UK and EU, endorsed it through a voluntary pledge. This demonstrates how countries can cooperate without universal consensus.",
-    "pieces": [
-     "Although COP31 failed to formally adopt the proposed 35-by-35 electrification goal – increasing electricity’s share of final energy consumption to 35% by 2035 – a coalition of countries, including the UK and EU, endorsed it through a voluntary pledge. This demonstrates how countries can cooperate without universal consensus."
-    ],
-    "tag": "Policy decision",
-    "link": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/#:~:text=Although%20COP31%20failed%20to%20formally%20adopt%20the,how%20countries%20can%20cooperate%20without%20universal%20consensus.",
     "verified": "page text"
    },
    {
@@ -413,6 +415,18 @@
    }
   ],
   "dc": [
+   {
+    "source": "CNBC Economy",
+    "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+    "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+    "date": "2026-12-14",
+    "quote": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin. The audit was ordered by outgoing Republican Gov. Greg Abbott.",
+    "tag": "Demand could triple",
+    "verified": "publisher feed",
+    "headline": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+    "standfirst": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
+    "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html#:~:text=Texas%20data%20centers%20could%20triple%20state%20electric%20grid%20demand%20and%20take%20up%20land%20nearly%20the%20size%20of%20Austin"
+   },
    {
     "source": "Oxford Economics",
     "title": "Building the AI Economy: What Happens After the Data Centre Peak",
@@ -574,6 +588,21 @@
   ],
   "prod": [
    {
+    "source": "BBC Business",
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+    "date": "2026-12-14",
+    "quote": "British oil giant BP has announced it will sell its remaining assets in the North Sea for $3.6bn (£2.8bn), ending more than 60 years of operations in UK waters. […] The company said it expected to complete the deal with UK-based Serica Energy by the end of next year. […] The historic decision to exit the North Sea is likely to trigger fresh debate about the UK's energy strategy and the future of its oil and gas industry. Last month, oil and gas firm EnQuest pulled out of the region.",
+    "tag": "BP exits North Sea",
+    "verified": "page text",
+    "pieces": [
+     "British oil giant BP has announced it will sell its remaining assets in the North Sea for $3.6bn (£2.8bn), ending more than 60 years of operations in UK waters.",
+     "The company said it expected to complete the deal with UK-based Serica Energy by the end of next year.",
+     "The historic decision to exit the North Sea is likely to trigger fresh debate about the UK's energy strategy and the future of its oil and gas industry. Last month, oil and gas firm EnQuest pulled out of the region."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o#:~:text=British%20oil%20giant%20BP%20has%20announced%20it,firm%20EnQuest%20pulled%20out%20of%20the%20region."
+   },
+   {
     "source": "Carbon Brief",
     "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
     "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
@@ -628,20 +657,6 @@
     "verified": "page text"
    },
    {
-    "source": "Carbon Brief",
-    "title": "Analysis: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use",
-    "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use",
-    "date": "2026-11-10",
-    "quote": "Oil is the main driver of the decline in global fossil emissions in 2026. Oil emissions are projected to fall by 1.9% (with a range of -2.6% to -1.2%), or 243m tonnes of CO2 (MtCO2). The left panel of the figure below shows that this is one of the largest annual falls in the record, with the exception of 2020 during the Covid-19 pandemic. Other large declines occurred during the global financial crisis in 2009 and in the dissolution of the Soviet Union in 1992.",
-    "pieces": [
-     "Oil is the main driver of the decline in global fossil emissions in 2026. Oil emissions are projected to fall by 1.9% (with a range of -2.6% to -1.2%), or 243m tonnes of CO2 (MtCO2).",
-     "The left panel of the figure below shows that this is one of the largest annual falls in the record, with the exception of 2020 during the Covid-19 pandemic. Other large declines occurred during the global financial crisis in 2009 and in the dissolution of the Soviet Union in 1992."
-    ],
-    "tag": "Record fall",
-    "link": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use#:~:text=Oil%20is%20the%20main%20driver%20of%20the,dissolution%20of%20the%20Soviet%20Union%20in%201992.",
-    "verified": "page text"
-   },
-   {
     "source": "E3G",
     "title": "Why the UK needs a fossil fuel transition roadmap",
     "url": "https://www.e3g.org/news/uk-taff-fossilfuel-transition-roadmap-cop31/",
@@ -656,21 +671,34 @@
    },
    {
     "source": "BBC Business",
-    "title": "Decision on Rosebank oil field likely to be pushed into next year",
-    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
-    "date": "2026-12-02",
-    "quote": "The prime minister said he wanted a more \"pragmatic\" approach to the North Sea, which was interpreted as him being more open to approving Rosebank and Jackdaw. The government approved the Jackdaw gas field in October and gas started flowing from the site in November. But Rosebank is seen as more controversial, because of its impact on the climate and the fact that oil is traded internationally.",
-    "pieces": [
-     "The prime minister said he wanted a more \"pragmatic\" approach to the North Sea, which was interpreted as him being more open to approving Rosebank and Jackdaw.",
-     "The government approved the Jackdaw gas field in October and gas started flowing from the site in November.",
-     "But Rosebank is seen as more controversial, because of its impact on the climate and the fact that oil is traded internationally."
-    ],
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+    "date": "2026-12-14",
+    "quote": "Nick Butler, former group vice president for strategy and policy development at BP, said the North Sea is \"a hostile environment\" for oil and gas businesses because of high taxes. […] The Conservative government implemented a windfall tax on North Sea operations in 2022 after oil prices soared following Russia's full-scale invasion of Ukraine. […] Subsequently, the Iran war has pushed up global energy prices and the UK government has come under increased pressure over energy security and household bills. […] Butler, now a visiting professor at King's College London, told BBC's Today programme: \"Very heavy taxation is being applied even though the North Sea is a late life province and the amount of oil and gas in each pool is much smaller than they used to be.\"",
     "tag": null,
     "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o#:~:text=The%20prime%20minister%20said%20he%20wanted%20a,the%20fact%20that%20oil%20is%20traded%20internationally."
+    "pieces": [
+     "Nick Butler, former group vice president for strategy and policy development at BP, said the North Sea is \"a hostile environment\" for oil and gas businesses because of high taxes.",
+     "The Conservative government implemented a windfall tax on North Sea operations in 2022 after oil prices soared following Russia's full-scale invasion of Ukraine.",
+     "Subsequently, the Iran war has pushed up global energy prices and the UK government has come under increased pressure over energy security and household bills.",
+     "Butler, now a visiting professor at King's College London, told BBC's Today programme: \"Very heavy taxation is being applied even though the North Sea is a late life province and the amount of oil and gas in each pool is much smaller than they used to be.\""
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o#:~:text=Nick%20Butler%2C%20former%20group%20vice%20president%20for,much%20smaller%20than%20they%20used%20to%20be.%22"
    }
   ],
   "imp": [
+   {
+    "source": "CNBC Economy",
+    "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "date": "2026-12-11",
+    "quote": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery. The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+    "tag": "Supply forecast cut",
+    "verified": "publisher feed",
+    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "standfirst": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html#:~:text=IEA%20dims%20hopes%20for%20a%202027%20oil%20supply%20rebound%20as%20tanker%20attacks%20threaten%20recovery"
+   },
    {
     "source": "Carbon Brief",
     "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
@@ -737,19 +765,6 @@
     ],
     "tag": null,
     "link": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/#:~:text=The%20longer%2Dterm%20outlook%20is%20less%20favourable%20for,importing%20countries%20accelerate%20their%20shift%20towards%20alternatives.",
-    "verified": "page text"
-   },
-   {
-    "source": "E3G",
-    "title": "Why the UK needs a fossil fuel transition roadmap",
-    "url": "https://www.e3g.org/news/uk-taff-fossilfuel-transition-roadmap-cop31/",
-    "date": "2026-10-27",
-    "quote": "Policies and plans for managing UK oil and gas production do exist, but lack the equivalent quantitative targets and detailed implementation plans to those in CB7. The UK’s North Sea field is entering a period of sharp structural decline, with around 90% of the basin having already been drained, production falling, and oil and gas revenues projected to drop by 98% in the next five years. The challenge is therefore no longer how to maximise dependence on fossil fuels, but how to manage a successful transition beyond them, and crucially, how to maximise and fairly distribute the benefits of the transition.",
-    "pieces": [
-     "Policies and plans for managing UK oil and gas production do exist, but lack the equivalent quantitative targets and detailed implementation plans to those in CB7. The UK’s North Sea field is entering a period of sharp structural decline, with around 90% of the basin having already been drained, production falling, and oil and gas revenues projected to drop by 98% in the next five years. The challenge is therefore no longer how to maximise dependence on fossil fuels, but how to manage a successful transition beyond them, and crucially, how to maximise and fairly distribute the benefits of the transition."
-    ],
-    "tag": null,
-    "link": "https://www.e3g.org/news/uk-taff-fossilfuel-transition-roadmap-cop31/#:~:text=Policies%20and%20plans%20for%20managing%20UK%20oil,fairly%20distribute%20the%20benefits%20of%20the%20transition.",
     "verified": "page text"
    },
    {
@@ -956,16 +971,31 @@
   ],
   "brent": [
    {
+    "source": "BBC Business",
+    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+    "date": "2026-12-11",
+    "quote": "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies. […] The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister. […] Despite the fall, oil still remains above the level of about $72 it stood at before the war began.",
+    "tag": "Lowest since August",
+    "verified": "page text",
+    "pieces": [
+     "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies.",
+     "The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister.",
+     "Despite the fall, oil still remains above the level of about $72 it stood at before the war began."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#:~:text=Oil%20prices%20have%20fallen%20sharply%20to%20their,it%20stood%20at%20before%20the%20war%20began."
+   },
+   {
     "source": "CNBC Economy",
-    "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-    "date": "2026-12-09",
-    "quote": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions. A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
-    "tag": "Escalation",
+    "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "date": "2026-12-11",
+    "quote": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery. The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+    "tag": "Supply forecast cut",
     "verified": "publisher feed",
-    "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-    "standfirst": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
-    "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html#:~:text=Houthi%20strike%20on%20Riyadh%20tower%20injures%2013%20as%20U.S.%20doubles%20down%20on%20Iran%20oil%20sanctions"
+    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "standfirst": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html#:~:text=IEA%20dims%20hopes%20for%20a%202027%20oil%20supply%20rebound%20as%20tanker%20attacks%20threaten%20recovery"
    },
    {
     "source": "CNBC Economy",
@@ -1020,18 +1050,6 @@
     "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
    },
    {
-    "source": "CNBC Economy",
-    "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-    "date": "2026-11-30",
-    "quote": "U.S. crude oil posts biggest monthly loss since March 2020. Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
-    "tag": "Biggest fall since 2020",
-    "verified": "publisher feed",
-    "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
-    "standfirst": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
-    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=U.S.%20crude%20oil%20posts%20biggest%20monthly%20loss%20since%20March%202020"
-   },
-   {
     "source": "Carbon Brief",
     "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
     "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
@@ -1070,21 +1088,6 @@
     "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "standfirst": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
     "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html#:~:text=Hormuz%20disruption%20has%20cost%20Qatar%20%27billions%20and%20billions%20of%20dollars%2C%27%20energy%20minister%20tells%20CNBC"
-   },
-   {
-    "source": "BBC Business",
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-    "date": "2026-11-29",
-    "quote": "Ofgem, the energy regulator for Great Britain, has said forthcoming energy price rises in January have been driven entirely by higher wholesale costs faced by suppliers owing, primarily, to the Iran war. Ofgem's energy price cap, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise in one go. Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025.",
-    "pieces": [
-     "Ofgem, the energy regulator for Great Britain, has said forthcoming energy price rises in January have been driven entirely by higher wholesale costs faced by suppliers owing, primarily, to the Iran war.",
-     "Ofgem's energy price cap, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise in one go.",
-     "Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025."
-    ],
-    "tag": "Doubled since 2025",
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=Ofgem%2C%20the%20energy%20regulator%20for%20Great%20Britain%2C,have%20more%20than%20doubled%20since%20late%202025."
    },
    {
     "source": "NIESR",
@@ -1276,20 +1279,6 @@
   ],
   "pricecap": [
    {
-    "source": "BBC Business",
-    "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
-    "date": "2026-11-30",
-    "quote": "The chancellor is expected for the first time to advise households to consider fixing their energy bills ahead of a substantial increase in the price cap in January. Energy regulator Ofgem has said bills will rise by 26% in January after a surge in gas prices sparked by the Iran war. If that increase is sustained for a year, the annual energy bill for a typical household would rise from £1,723 to £2,166.",
-    "pieces": [
-     "The chancellor is expected for the first time to advise households to consider fixing their energy bills ahead of a substantial increase in the price cap in January.",
-     "Energy regulator Ofgem has said bills will rise by 26% in January after a surge in gas prices sparked by the Iran war. If that increase is sustained for a year, the annual energy bill for a typical household would rise from £1,723 to £2,166."
-    ],
-    "tag": "Rare intervention",
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o#:~:text=The%20chancellor%20is%20expected%20for%20the%20first,household%20would%20rise%20from%20%C2%A31%2C723%20to%20%C2%A32%2C166."
-   },
-   {
     "source": "Cornwall Insight",
     "title": "Energy Bills Rise in January with Little Relief in Sight for Spring",
     "url": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/",
@@ -1344,18 +1333,17 @@
     "link": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/#:~:text=The%20conflict%20in%20Iran%20has%20driven%20up,impacts%20on%20inflation%20and%20the%20UK%E2%80%99s%20economy."
    },
    {
-    "source": "BBC Business",
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-    "date": "2026-11-29",
-    "quote": "Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025. A typical energy bill, combining gas and electricity, for households will increase by about £37 a month in the first three months of 2027, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter.",
-    "pieces": [
-     "Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025.",
-     "A typical energy bill, combining gas and electricity, for households will increase by about £37 a month in the first three months of 2027, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter."
-    ],
+    "source": "E3G",
+    "title": "English constituencies will suffer Britain’s surging energy costs in January 2027, with Labour MPs hardest hit",
+    "url": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/",
+    "date": "2026-12-04",
+    "quote": "In the first quarter of January 2027, UK energy prices will be over a quarter higher than they were in January 2026. This follows five years of high and volatile fossil fuel costs which are slowing economic growth and hurting households. E3G’s analysis ranks English parliamentary constituencies by their exposure to the coming price shock. It demonstrates that Labour parliamentary seats are by far the most highly exposed to the January 2027 energy price spike.",
     "tag": null,
     "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=Wholesale%20gas%20prices%2C%20paid%20by%20suppliers%2C%20were,to%20%C2%A360%20extra%20a%20month%20in%20winter."
+    "pieces": [
+     "In the first quarter of January 2027, UK energy prices will be over a quarter higher than they were in January 2026. This follows five years of high and volatile fossil fuel costs which are slowing economic growth and hurting households. E3G’s analysis ranks English parliamentary constituencies by their exposure to the coming price shock. It demonstrates that Labour parliamentary seats are by far the most highly exposed to the January 2027 energy price spike."
+    ],
+    "link": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/#:~:text=In%20the%20first%20quarter%20of%20January%202027%2C,to%20the%20January%202027%20energy%20price%20spike."
    },
    {
     "source": "Cornwall Insight",
@@ -1623,20 +1611,6 @@
     "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=The%20Market%20Stabilisation%20Charge%20%28MSC%29%20is%20a,relative%20to%20the%20price%20cap%20wholesale%20element."
    },
    {
-    "source": "BBC Business",
-    "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
-    "date": "2026-11-30",
-    "quote": "The chancellor is expected for the first time to advise households to consider fixing their energy bills ahead of a substantial increase in the price cap in January. Energy regulator Ofgem has said bills will rise by 26% in January after a surge in gas prices sparked by the Iran war. If that increase is sustained for a year, the annual energy bill for a typical household would rise from £1,723 to £2,166.",
-    "pieces": [
-     "The chancellor is expected for the first time to advise households to consider fixing their energy bills ahead of a substantial increase in the price cap in January.",
-     "Energy regulator Ofgem has said bills will rise by 26% in January after a surge in gas prices sparked by the Iran war. If that increase is sustained for a year, the annual energy bill for a typical household would rise from £1,723 to £2,166."
-    ],
-    "tag": "Rare intervention",
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o#:~:text=The%20chancellor%20is%20expected%20for%20the%20first,household%20would%20rise%20from%20%C2%A31%2C723%20to%20%C2%A32%2C166."
-   },
-   {
     "source": "Resolution Foundation",
     "title": "Stocking up, backing up and slimming down",
     "url": "https://www.resolutionfoundation.org/comment/stocking-up-backing-up-and-slimming-down/",
@@ -1663,39 +1637,48 @@
      "There were no large supplier failures during this period compared to around 60 that failed between 2018 and 2022, which resulted in £2.5 billion of cost that was ultimately footed by all billpayers. This suggests the MSC operated as intended."
     ],
     "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=The%20MSC%20was%20previously%20active%20from%2014,This%20suggests%20the%20MSC%20operated%20as%20intended."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Should I fix my energy bill? Four things to consider as prices soar",
-    "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-    "date": "2026-11-30",
-    "quote": "Moving to a fixed energy tariff means the price you are charged per unit of gas or electricity is set for a year or two, and so does not change every three months. The total bill will still vary depending on how much energy you use. The trouble is that it is very difficult to work out whether a fixed deal is a good deal at the moment, for those renewing fixed deals or looking for one for the first time. Some fixed deals have been available at unit prices below the next forecast price cap level. But should energy prices fall sharply then a longer-term fix might not seem such good value compared with the price cap.",
-    "pieces": [
-     "Moving to a fixed energy tariff means the price you are charged per unit of gas or electricity is set for a year or two, and so does not change every three months.",
-     "The total bill will still vary depending on how much energy you use.",
-     "The trouble is that it is very difficult to work out whether a fixed deal is a good deal at the moment, for those renewing fixed deals or looking for one for the first time.",
-     "Some fixed deals have been available at unit prices below the next forecast price cap level. But should energy prices fall sharply then a longer-term fix might not seem such good value compared with the price cap."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#:~:text=Moving%20to%20a%20fixed%20energy%20tariff%20means,good%20value%20compared%20with%20the%20price%20cap."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Should I fix my energy bill? Four things to consider as prices soar",
-    "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-    "date": "2026-11-30",
-    "quote": "Consumer group Which? recommends paying close attention to any exit fees when picking a fixed deal. If variable prices fall below your fixed rate and you want to get out of it before the end of your agreement period, you may have to pay a hefty sum. Before you fix, consumer website MoneySavingExpert advises you look at all the deals available, not just what your own supplier is offering.",
-    "pieces": [
-     "Consumer group Which? recommends paying close attention to any exit fees when picking a fixed deal. If variable prices fall below your fixed rate and you want to get out of it before the end of your agreement period, you may have to pay a hefty sum.",
-     "Before you fix, consumer website MoneySavingExpert advises you look at all the deals available, not just what your own supplier is offering."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#:~:text=Consumer%20group%20Which%3F%20recommends%20paying%20close%20attention,just%20what%20your%20own%20supplier%20is%20offering."
    }
   ],
   "gulf": [
+   {
+    "source": "CNBC Economy",
+    "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+    "date": "2026-12-14",
+    "quote": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran. Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+    "tag": "Escalation risk",
+    "verified": "publisher feed",
+    "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "standfirst": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+    "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html#:~:text=%27Finish%20it%20all%20up%27%3A%20Trump%20says%20U.S.%20could%20go%20on%20the%20%27offensive%27%20against%20Iran"
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    "date": "2026-12-13",
+    "quote": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz. Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+    "tag": "Tanker incidents",
+    "verified": "publisher feed",
+    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "standfirst": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html#:~:text=U.S.%20disputes%20Iran%27s%20claim%20that%20five%20oil%20tankers%20hit%20mines%20and%20caught%20fire%20in%20the%20Strait%20of%20Hormuz"
+   },
+   {
+    "source": "BBC Business",
+    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+    "date": "2026-12-11",
+    "quote": "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies. […] The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister. […] Despite the fall, oil still remains above the level of about $72 it stood at before the war began.",
+    "tag": "De-escalation hopes",
+    "verified": "page text",
+    "pieces": [
+     "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies.",
+     "The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister.",
+     "Despite the fall, oil still remains above the level of about $72 it stood at before the war began."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#:~:text=Oil%20prices%20have%20fallen%20sharply%20to%20their,it%20stood%20at%20before%20the%20war%20began."
+   },
    {
     "source": "CNBC Economy",
     "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
@@ -1721,30 +1704,6 @@
     "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
    },
    {
-    "source": "CNBC Economy",
-    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-    "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-    "date": "2026-12-07",
-    "quote": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall. The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-    "tag": "Talks stall",
-    "verified": "publisher feed",
-    "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-    "standfirst": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-    "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html#:~:text=U.S.%20says%20it%20disabled%20tanker%20trying%20to%20run%20Iran%20blockade%20as%20Hormuz%20talks%20stall"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-    "date": "2026-12-05",
-    "quote": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC. The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-    "tag": "LNG expansion delayed",
-    "verified": "publisher feed",
-    "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "standfirst": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-    "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html#:~:text=Hormuz%20disruption%20has%20cost%20Qatar%20%27billions%20and%20billions%20of%20dollars%2C%27%20energy%20minister%20tells%20CNBC"
-   },
-   {
     "source": "Carbon Brief",
     "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
     "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
@@ -1759,18 +1718,6 @@
      "But it says many nations are now embracing electrification as an energy security strategy, alongside a stronger focus on domestic energy sources and supply chain resilience."
     ],
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20ongoing%20Hormuz%20crisis%20has%20triggered%20the,domestic%20energy%20sources%20and%20supply%20chain%20resilience."
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-    "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-    "date": "2026-12-03",
-    "quote": "Iran threatens to retaliate regionwide if its energy sites are hit. Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Iran threatens to retaliate regionwide if its energy sites are hit",
-    "standfirst": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
-    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html#:~:text=Iran%20threatens%20to%20retaliate%20regionwide%20if%20its%20energy%20sites%20are%20hit"
    },
    {
     "source": "Oxford Economics",
@@ -1813,20 +1760,6 @@
     "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html#:~:text=Hormuz%20disruption%20has%20cost%20Qatar%20%27billions%20and%20billions%20of%20dollars%2C%27%20energy%20minister%20tells%20CNBC"
    },
    {
-    "source": "BBC Business",
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-    "date": "2026-11-29",
-    "quote": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe. Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
-    "pieces": [
-     "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
-     "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war."
-    ],
-    "tag": "Winter price warning",
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=The%20head%20of%20the%20International%20Energy%20Agency,how%20it%20was%20before%20the%20Iran%20war."
-   },
-   {
     "source": "NIESR",
     "title": "The Return of the Energy Shock",
     "url": "https://niesr.ac.uk/blog/return-energy-shock",
@@ -1852,20 +1785,6 @@
      "However, it notes that any resolution to the ongoing conflict is “highly uncertain” and that “high [oil and gas] prices are likely to return”."
     ],
     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20WEO%20also%20notes%20that%20a%20resolution,and%20gas%5D%20prices%20are%20likely%20to%20return%E2%80%9D."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-    "date": "2026-11-29",
-    "quote": "Birol told the BBC that \"everything will depend on, first of all, if the Strait of Hormuz is going to be opened, and in a convincing way for all the market\". \"If we have a harsh winter in Europe, we may have difficulties. I don't think that we will have shortages, but we may see even higher prices than we have now,\" he added.",
-    "pieces": [
-     "Birol told the BBC that \"everything will depend on, first of all, if the Strait of Hormuz is going to be opened, and in a convincing way for all the market\".",
-     "\"If we have a harsh winter in Europe, we may have difficulties. I don't think that we will have shortages, but we may see even higher prices than we have now,\" he added."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=Birol%20told%20the%20BBC%20that%20%22everything%20will,prices%20than%20we%20have%20now%2C%22%20he%20added."
    },
    {
     "source": "Carbon Tracker",
