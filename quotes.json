@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:39Z",
+ "generated_at": "2026-12-16T11:31Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -823,6 +823,19 @@
    },
    {
     "source": "Energy UK",
+    "title": "Standing charges on gas should go – but electricity is a different story",
+    "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
+    "date": "2026-12-15",
+    "quote": "Based on average prices during 2025 and 2026, moving gas standing charge costs to the unit rate would reduce the ‘spark gap’ (electricity unit price to gas unit price ratio) from around 3.7 to 3.2. The analysis assumes a 75% Renewables Obligation discount, discontinuation of the Energy Company Obligation, Warm Home Discount costs included in the unit rate, and 5% VAT on electricity throughout. This makes a considerable dent in lowering the spark gap below 3.0, the point at which heat pump running costs are lower than gas boilers for most households, and therefore key to accelerating electrification over the coming years.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Based on average prices during 2025 and 2026, moving gas standing charge costs to the unit rate would reduce the ‘spark gap’ (electricity unit price to gas unit price ratio) from around 3.7 to 3.2. The analysis assumes a 75% Renewables Obligation discount, discontinuation of the Energy Company Obligation, Warm Home Discount costs included in the unit rate, and 5% VAT on electricity throughout. This makes a considerable dent in lowering the spark gap below 3.0, the point at which heat pump running costs are lower than gas boilers for most households, and therefore key to accelerating electrification over the coming years."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=Based%20on%20average%20prices%20during%202025%20and,to%20accelerating%20electrification%20over%20the%20coming%20years."
+   },
+   {
+    "source": "Energy UK",
     "title": "Heat networks: a landmark year, but a hard road ahead",
     "url": "https://www.energy-uk.org.uk/publications/heat-networks-a-landmark-year-but-a-hard-road-ahead/",
     "date": "2026-11-09",
@@ -859,22 +872,22 @@
     "tag": null,
     "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=These%20cuts%20weaken%20national%20and%20economic%20security.,which%20have%20cost%20the%20UK%20%C2%A3183%20billion.",
     "verified": "page text"
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Response to the Government’s Announcement on Gas Standing Charges",
-    "url": "https://www.cornwall-insight.com/press-releases/response-to-the-governments-announcement-on-gas-standing-charges/",
-    "date": "2026-10-28",
-    "quote": "“Scrapping the gas standing charge from as early as 2027 is a broadly progressive move that may help lower-income households who tend to use less energy. Given the timeline, it is unlikely to ease the high costs this winter, and the savings will be small compared with recent bill rises, but with the cost of living still hitting budgets, any reduction will be welcome when it comes. Shifting more of the cost onto each unit of gas could also give the energy transition a boost, making heat pumps a more attractive option against a gas boiler for higher-use households.",
-    "pieces": [
-     "“Scrapping the gas standing charge from as early as 2027 is a broadly progressive move that may help lower-income households who tend to use less energy. Given the timeline, it is unlikely to ease the high costs this winter, and the savings will be small compared with recent bill rises, but with the cost of living still hitting budgets, any reduction will be welcome when it comes. Shifting more of the cost onto each unit of gas could also give the energy transition a boost, making heat pumps a more attractive option against a gas boiler for higher-use households."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/response-to-the-governments-announcement-on-gas-standing-charges/#:~:text=%E2%80%9CScrapping%20the%20gas%20standing%20charge%20from%20as,against%20a%20gas%20boiler%20for%20higher%2Duse%20households."
    }
   ],
   "hp": [
+   {
+    "source": "Energy UK",
+    "title": "Standing charges on gas should go – but electricity is a different story",
+    "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
+    "date": "2026-12-15",
+    "quote": "To drive electrification, the Government also needs to devise a coherent strategy for wider standing charge policy development. In this context, the Chancellor’s offhand comments on removing rather than reforming electricity standing charges are deeply concerning. Doing this would not just reverse the electrification incentive derived from removing gas standing charges, but materially worsen the situation, increasing the spark gap from around 3.2 to 4.2. This estimate uses the same assumptions as the gas standing charge analysis. This could considerably slow down the adoption of electrified heating, inflicting enormous damage on a nascent growth industry. And it would be a bitter blow for households that have already heeded the Government’s call to convert to a heat pump.",
+    "tag": "Policy risk",
+    "verified": "page text",
+    "pieces": [
+     "To drive electrification, the Government also needs to devise a coherent strategy for wider standing charge policy development. In this context, the Chancellor’s offhand comments on removing rather than reforming electricity standing charges are deeply concerning. Doing this would not just reverse the electrification incentive derived from removing gas standing charges, but materially worsen the situation, increasing the spark gap from around 3.2 to 4.2. This estimate uses the same assumptions as the gas standing charge analysis. This could considerably slow down the adoption of electrified heating, inflicting enormous damage on a nascent growth industry. And it would be a bitter blow for households that have already heeded the Government’s call to convert to a heat pump."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=To%20drive%20electrification%2C%20the%20Government%20also%20needs,call%20to%20convert%20to%20a%20heat%20pump."
+   },
    {
     "source": "E3G",
     "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
@@ -887,6 +900,19 @@
     "tag": "Budget cut",
     "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=To%20help%20fund%20the%20Defence%20Investment%20Plan%2C,social%20housing%2C%20innovative%20businesses%20and%20community%20energy.",
     "verified": "page text"
+   },
+   {
+    "source": "Energy UK",
+    "title": "Standing charges on gas should go – but electricity is a different story",
+    "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
+    "date": "2026-12-15",
+    "quote": "Based on average prices during 2025 and 2026, moving gas standing charge costs to the unit rate would reduce the ‘spark gap’ (electricity unit price to gas unit price ratio) from around 3.7 to 3.2. The analysis assumes a 75% Renewables Obligation discount, discontinuation of the Energy Company Obligation, Warm Home Discount costs included in the unit rate, and 5% VAT on electricity throughout. This makes a considerable dent in lowering the spark gap below 3.0, the point at which heat pump running costs are lower than gas boilers for most households, and therefore key to accelerating electrification over the coming years.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Based on average prices during 2025 and 2026, moving gas standing charge costs to the unit rate would reduce the ‘spark gap’ (electricity unit price to gas unit price ratio) from around 3.7 to 3.2. The analysis assumes a 75% Renewables Obligation discount, discontinuation of the Energy Company Obligation, Warm Home Discount costs included in the unit rate, and 5% VAT on electricity throughout. This makes a considerable dent in lowering the spark gap below 3.0, the point at which heat pump running costs are lower than gas boilers for most households, and therefore key to accelerating electrification over the coming years."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=Based%20on%20average%20prices%20during%202025%20and,to%20accelerating%20electrification%20over%20the%20coming%20years."
    },
    {
     "source": "Energy UK",
@@ -903,19 +929,6 @@
     "verified": "page text"
    },
    {
-    "source": "Energy UK",
-    "title": "Heat networks: a landmark year, but a hard road ahead",
-    "url": "https://www.energy-uk.org.uk/publications/heat-networks-a-landmark-year-but-a-hard-road-ahead/",
-    "date": "2026-11-09",
-    "quote": "There is a case for factoring in the benefits heat networks provide to the wider energy system. The Government’s Warm Homes Plan estimates that the flexible capacity provided by heat networks with large thermal stores could avoid between £5 billion and £7 billion of electricity distribution network upgrades by 2035.",
-    "pieces": [
-     "There is a case for factoring in the benefits heat networks provide to the wider energy system. The Government’s Warm Homes Plan estimates that the flexible capacity provided by heat networks with large thermal stores could avoid between £5 billion and £7 billion of electricity distribution network upgrades by 2035."
-    ],
-    "tag": null,
-    "link": "https://www.energy-uk.org.uk/publications/heat-networks-a-landmark-year-but-a-hard-road-ahead/#:~:text=There%20is%20a%20case%20for%20factoring%20in,of%20electricity%20distribution%20network%20upgrades%20by%202035.",
-    "verified": "page text"
-   },
-   {
     "source": "E3G",
     "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
     "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
@@ -928,19 +941,6 @@
     "tag": null,
     "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=UK%20household%20energy%20bills%20could%20increase%20by,vulnerable%20to%20economic%20shocks%20and%20military%20threats.",
     "verified": "page text"
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Response to the Government’s Announcement on Gas Standing Charges",
-    "url": "https://www.cornwall-insight.com/press-releases/response-to-the-governments-announcement-on-gas-standing-charges/",
-    "date": "2026-10-28",
-    "quote": "“Scrapping the gas standing charge from as early as 2027 is a broadly progressive move that may help lower-income households who tend to use less energy. Given the timeline, it is unlikely to ease the high costs this winter, and the savings will be small compared with recent bill rises, but with the cost of living still hitting budgets, any reduction will be welcome when it comes. Shifting more of the cost onto each unit of gas could also give the energy transition a boost, making heat pumps a more attractive option against a gas boiler for higher-use households.",
-    "pieces": [
-     "“Scrapping the gas standing charge from as early as 2027 is a broadly progressive move that may help lower-income households who tend to use less energy. Given the timeline, it is unlikely to ease the high costs this winter, and the savings will be small compared with recent bill rises, but with the cost of living still hitting budgets, any reduction will be welcome when it comes. Shifting more of the cost onto each unit of gas could also give the energy transition a boost, making heat pumps a more attractive option against a gas boiler for higher-use households."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/response-to-the-governments-announcement-on-gas-standing-charges/#:~:text=%E2%80%9CScrapping%20the%20gas%20standing%20charge%20from%20as,against%20a%20gas%20boiler%20for%20higher%2Duse%20households."
    },
    {
     "source": "Bruegel",
@@ -999,15 +999,15 @@
    },
    {
     "source": "CNBC Economy",
-    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-    "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-    "date": "2026-12-07",
-    "quote": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall. The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-    "tag": "Talks stall",
+    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+    "date": "2026-12-11",
+    "quote": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue. A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+    "tag": "Escalation risk",
     "verified": "publisher feed",
-    "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-    "standfirst": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-    "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html#:~:text=U.S.%20says%20it%20disabled%20tanker%20trying%20to%20run%20Iran%20blockade%20as%20Hormuz%20talks%20stall"
+    "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+    "standfirst": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+    "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html#:~:text=U.S.%20naval%20blockade%20against%20Iran%20could%20trigger%20escalation%20as%20Tehran%20runs%20out%20of%20oil%20revenue"
    },
    {
     "source": "CNBC Economy",
@@ -1279,6 +1279,20 @@
   ],
   "pricecap": [
    {
+    "source": "BBC Business",
+    "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+    "date": "2026-12-16",
+    "quote": "Suren Thiru, chief economist at ICAEW said if policymakers did get cold feet over a rate rise it would only be a \"temporary reprieve\". […] \"January's eye-watering increase in Ofgem's energy price cap [is] likely to propel inflation above 4%, despite the recent easing in oil and gas prices,\" he said.",
+    "tag": "CPI above 4%",
+    "verified": "page text",
+    "pieces": [
+     "Suren Thiru, chief economist at ICAEW said if policymakers did get cold feet over a rate rise it would only be a \"temporary reprieve\".",
+     "\"January's eye-watering increase in Ofgem's energy price cap [is] likely to propel inflation above 4%, despite the recent easing in oil and gas prices,\" he said."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo#:~:text=Suren%20Thiru%2C%20chief%20economist%20at%20ICAEW%20said,in%20oil%20and%20gas%20prices%2C%22%20he%20said."
+   },
+   {
     "source": "Cornwall Insight",
     "title": "Energy Bills Rise in January with Little Relief in Sight for Spring",
     "url": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/",
@@ -1320,17 +1334,18 @@
     "verified": "page text"
    },
    {
-    "source": "E3G",
-    "title": "English constituencies will suffer Britain’s surging energy costs in January 2027, with Labour MPs hardest hit",
-    "url": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/",
-    "date": "2026-12-04",
-    "quote": "The conflict in Iran has driven up gas prices, causing UK energy bills to rise by a quarter in 2026. UK households are among the most exposed in Europe to fossil fuel price spikes due to dependence on gas for home heating and because wholesale electricity prices are driven by the cost of gas. January’s price cap increase will subject households to a painful increase in their energy bills and have damaging impacts on inflation and the UK’s economy.",
+    "source": "Energy UK",
+    "title": "Standing charges on gas should go – but electricity is a different story",
+    "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
+    "date": "2026-12-15",
+    "quote": "As the Government has been keen to point out, moving gas standing charge costs to the unit rate will (all else equal) result in lower bills for around 60% of gas-using households, with an average saving of £45. But that means 40% of those households will face an average increase of around £60. Hardly a slam dunk affordability measure. […] The customers whose bills will increase are those who use more gas, so already face higher costs. They include around three million lower-income households, who are among the most fuel-stressed customers in the country. And nearly three-fifths of families with three or more children will be worse off. So, far from clear that it improves fairness either.",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "The conflict in Iran has driven up gas prices, causing UK energy bills to rise by a quarter in 2026. UK households are among the most exposed in Europe to fossil fuel price spikes due to dependence on gas for home heating and because wholesale electricity prices are driven by the cost of gas. January’s price cap increase will subject households to a painful increase in their energy bills and have damaging impacts on inflation and the UK’s economy."
+     "As the Government has been keen to point out, moving gas standing charge costs to the unit rate will (all else equal) result in lower bills for around 60% of gas-using households, with an average saving of £45. But that means 40% of those households will face an average increase of around £60. Hardly a slam dunk affordability measure.",
+     "The customers whose bills will increase are those who use more gas, so already face higher costs. They include around three million lower-income households, who are among the most fuel-stressed customers in the country. And nearly three-fifths of families with three or more children will be worse off. So, far from clear that it improves fairness either."
     ],
-    "link": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/#:~:text=The%20conflict%20in%20Iran%20has%20driven%20up,impacts%20on%20inflation%20and%20the%20UK%E2%80%99s%20economy."
+    "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=As%20the%20Government%20has%20been%20keen%20to,from%20clear%20that%20it%20improves%20fairness%20either."
    },
    {
     "source": "E3G",
@@ -1470,6 +1485,19 @@
     "tag": "Policy proposal",
     "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=The%20Budget%20makes%20a%20start.%20A%20new,worth%20a%20quarter%20of%20their%20current%20costs.",
     "verified": "page text"
+   },
+   {
+    "source": "Energy UK",
+    "title": "Standing charges on gas should go – but electricity is a different story",
+    "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
+    "date": "2026-12-15",
+    "quote": "Removing gas standing charges also materially increases financial risk for suppliers. Fortunately, through some regulatory fixes, such as changing how suppliers pay for gas network charges, these risks can be adequately mitigated. But if regulations are not updated, suppliers will face a major shortfall if households use less gas than expected, which could affect their financial viability. Without protections to manage this impact, unit rates would have to rise even further to not just compensate for the loss of the standing charge but also cover the heightened uncertainty. This would eat away at the very savings the policy is advertised to deliver to some customers.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Removing gas standing charges also materially increases financial risk for suppliers. Fortunately, through some regulatory fixes, such as changing how suppliers pay for gas network charges, these risks can be adequately mitigated. But if regulations are not updated, suppliers will face a major shortfall if households use less gas than expected, which could affect their financial viability. Without protections to manage this impact, unit rates would have to rise even further to not just compensate for the loss of the standing charge but also cover the heightened uncertainty. This would eat away at the very savings the policy is advertised to deliver to some customers."
+    ],
+    "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=Removing%20gas%20standing%20charges%20also%20materially%20increases,is%20advertised%20to%20deliver%20to%20some%20customers."
    },
    {
     "source": "Energy UK",
