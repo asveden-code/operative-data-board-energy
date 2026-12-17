@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:31Z",
+ "generated_at": "2026-12-17T09:08Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -1280,7 +1280,7 @@
   "pricecap": [
    {
     "source": "BBC Business",
-    "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
     "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
     "date": "2026-12-16",
     "quote": "Suren Thiru, chief economist at ICAEW said if policymakers did get cold feet over a rate rise it would only be a \"temporary reprieve\". […] \"January's eye-watering increase in Ofgem's energy price cap [is] likely to propel inflation above 4%, despite the recent easing in oil and gas prices,\" he said.",
@@ -1334,6 +1334,21 @@
     "verified": "page text"
    },
    {
+    "source": "BBC Business",
+    "title": "What is happening to UK prices?",
+    "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
+    "date": "2026-12-16",
+    "quote": "Before the war in the Middle East broke out, UK inflation had been expected to be at or around the target level of 2% over the next five years, according to the official forecasts published in March 2026. […] But the conflict has sent global oil and gas prices higher, hitting drivers at the petrol pumps. Energy bills are also set to rise by 26% for millions of households in January. […] A typical bill will increase by about £37 a month in the first three months of the new year, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Before the war in the Middle East broke out, UK inflation had been expected to be at or around the target level of 2% over the next five years, according to the official forecasts published in March 2026.",
+     "But the conflict has sent global oil and gas prices higher, hitting drivers at the petrol pumps. Energy bills are also set to rise by 26% for millions of households in January.",
+     "A typical bill will increase by about £37 a month in the first three months of the new year, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo#:~:text=Before%20the%20war%20in%20the%20Middle%20East,to%20%C2%A360%20extra%20a%20month%20in%20winter."
+   },
+   {
     "source": "Energy UK",
     "title": "Standing charges on gas should go – but electricity is a different story",
     "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
@@ -1346,19 +1361,6 @@
      "The customers whose bills will increase are those who use more gas, so already face higher costs. They include around three million lower-income households, who are among the most fuel-stressed customers in the country. And nearly three-fifths of families with three or more children will be worse off. So, far from clear that it improves fairness either."
     ],
     "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=As%20the%20Government%20has%20been%20keen%20to,from%20clear%20that%20it%20improves%20fairness%20either."
-   },
-   {
-    "source": "E3G",
-    "title": "English constituencies will suffer Britain’s surging energy costs in January 2027, with Labour MPs hardest hit",
-    "url": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/",
-    "date": "2026-12-04",
-    "quote": "In the first quarter of January 2027, UK energy prices will be over a quarter higher than they were in January 2026. This follows five years of high and volatile fossil fuel costs which are slowing economic growth and hurting households. E3G’s analysis ranks English parliamentary constituencies by their exposure to the coming price shock. It demonstrates that Labour parliamentary seats are by far the most highly exposed to the January 2027 energy price spike.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "In the first quarter of January 2027, UK energy prices will be over a quarter higher than they were in January 2026. This follows five years of high and volatile fossil fuel costs which are slowing economic growth and hurting households. E3G’s analysis ranks English parliamentary constituencies by their exposure to the coming price shock. It demonstrates that Labour parliamentary seats are by far the most highly exposed to the January 2027 energy price spike."
-    ],
-    "link": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/#:~:text=In%20the%20first%20quarter%20of%20January%202027%2C,to%20the%20January%202027%20energy%20price%20spike."
    },
    {
     "source": "Cornwall Insight",
