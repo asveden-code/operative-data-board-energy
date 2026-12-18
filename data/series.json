@@ -1,12 +1,8 @@
 {
- "generated_at": "2026-12-17T08:57Z",
+ "generated_at": "2026-12-18T09:21Z",
  "series": {
   "crude": {
    "rows": [
-    [
-     "2024 Q1",
-     7.3686
-    ],
     [
      "2024 Q2",
      6.9607
@@ -42,26 +38,26 @@
     [
      "2026 Q2",
      6.4278
+    ],
+    [
+     "2026 Q3",
+     5.8745
     ]
    ],
    "src": "DESNZ, Energy Trends table 3.1 (quarterly)",
    "edition": {
     "title": "Supply and use of crude oil, natural gas liquids and feedstocks (ET 3.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/oil-and-oil-products-section-3-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Crude oil production",
    "unit": "Mt",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "ngl": {
    "rows": [
-    [
-     "2024 Q1",
-     0.6032
-    ],
     [
      "2024 Q2",
      0.6116
@@ -97,26 +93,26 @@
     [
      "2026 Q2",
      0.5015
+    ],
+    [
+     "2026 Q3",
+     0.4259
     ]
    ],
    "src": "DESNZ, Energy Trends table 3.1 (quarterly)",
    "edition": {
     "title": "Supply and use of crude oil, natural gas liquids and feedstocks (ET 3.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/oil-and-oil-products-section-3-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "NGLs production",
    "unit": "Mt",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gasprod": {
    "rows": [
-    [
-     "2024 Q1",
-     96.5591
-    ],
     [
      "2024 Q2",
      80.2139
@@ -147,31 +143,31 @@
     ],
     [
      "2026 Q1",
-     82.2928
+     83.7014
     ],
     [
      "2026 Q2",
-     77.6792
+     79.2841
+    ],
+    [
+     "2026 Q3",
+     72.7061
     ]
    ],
    "src": "DESNZ, Energy Trends table 4.1",
    "edition": {
     "title": "Natural gas supply and consumption (ET 4.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Natural gas production",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "oilimp": {
    "rows": [
-    [
-     "2024 Q1",
-     7.549
-    ],
     [
      "2024 Q2",
      9.309
@@ -202,31 +198,31 @@
     ],
     [
      "2026 Q1",
-     7.515
+     7.475
     ],
     [
      "2026 Q2",
-     9.288
+     9.223
+    ],
+    [
+     "2026 Q3",
+     10.083
     ]
    ],
    "src": "DESNZ, Energy Trends table 1.3 (primary oil and petroleum products, imports less exports)",
    "edition": {
     "title": "Supply and use of fuels (ET 1.3 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/total-energy-section-1-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Net imports of oil",
    "unit": "mtoe",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gasimp": {
    "rows": [
-    [
-     "2024 Q1",
-     11.006
-    ],
     [
      "2024 Q2",
      4.379
@@ -257,23 +253,27 @@
     ],
     [
      "2026 Q1",
-     12.839
+     12.588
     ],
     [
      "2026 Q2",
-     2.877
+     2.873
+    ],
+    [
+     "2026 Q3",
+     1.687
     ]
    ],
    "src": "DESNZ, Energy Trends table 1.3 (imports less exports)",
    "edition": {
     "title": "Supply and use of fuels (ET 1.3 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/total-energy-section-1-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Net imports of natural gas",
    "unit": "mtoe",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gasdem": {
@@ -308,22 +308,18 @@
     ],
     [
      "2026 Q1",
-     235.8791
+     237.9705
     ],
     [
      "2026 Q2",
-     121.3827
+     122.5692
     ],
     [
      "2026 Q3",
-     93.1901
+     91.8182
     ]
    ],
    "monthly": [
-    [
-     "2024-10",
-     55.1919
-    ],
     [
      "2024-11",
      78.2549
@@ -382,51 +378,55 @@
     ],
     [
      "2026-01",
-     93.1813
+     95.4573
     ],
     [
      "2026-02",
-     75.7829
+     76.357
     ],
     [
      "2026-03",
-     66.9148
+     66.1562
     ],
     [
      "2026-04",
-     46.0966
+     46.8358
     ],
     [
      "2026-05",
-     41.0128
+     40.9812
     ],
     [
      "2026-06",
-     34.2733
+     34.7522
     ],
     [
      "2026-07",
-     30.7076
+     30.4325
     ],
     [
      "2026-08",
-     30.0517
+     29.9137
     ],
     [
      "2026-09",
-     32.4308
+     31.472
+    ],
+    [
+     "2026-10",
+     46.8061
     ]
    ],
    "src": "DESNZ, Energy Trends table 4.2",
    "edition": {
     "title": "Official Statistics in Development: Natural gas supply and demand (ET 4.2 - monthly)",
     "page": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Natural gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gasdom": {
@@ -461,22 +461,18 @@
     ],
     [
      "2026 Q1",
-     109.1258
+     109.9218
     ],
     [
      "2026 Q2",
-     34.0168
+     32.2985
     ],
     [
      "2026 Q3",
-     14.1435
+     12.6049
     ]
    ],
    "monthly": [
-    [
-     "2024-10",
-     18.2613
-    ],
     [
      "2024-11",
      30.5413
@@ -535,51 +531,55 @@
     ],
     [
      "2026-01",
-     45.5858
+     46.7145
     ],
     [
      "2026-02",
-     34.1999
+     34.3801
     ],
     [
      "2026-03",
-     29.3401
+     28.8271
     ],
     [
      "2026-04",
-     17.2769
+     17.3341
     ],
     [
      "2026-05",
-     10.8813
+     10.1124
     ],
     [
      "2026-06",
-     5.8585
+     4.852
     ],
     [
      "2026-07",
-     3.9274
+     3.5308
     ],
     [
      "2026-08",
-     4.1292
+     3.8336
     ],
     [
      "2026-09",
-     6.0869
+     5.2405
+    ],
+    [
+     "2026-10",
+     17.9775
     ]
    ],
    "src": "DESNZ, Energy Trends table 4.2",
    "edition": {
     "title": "Official Statistics in Development: Natural gas supply and demand (ET 4.2 - monthly)",
     "page": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Domestic gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gasgen": {
@@ -614,22 +614,18 @@
     ],
     [
      "2026 Q1",
-     53.7288
+     53.7009
     ],
     [
      "2026 Q2",
-     37.7266
+     37.6831
     ],
     [
      "2026 Q3",
-     37.1843
+     37.017
     ]
    ],
    "monthly": [
-    [
-     "2024-10",
-     16.757
-    ],
     [
      "2024-11",
      22.1203
@@ -688,51 +684,55 @@
     ],
     [
      "2026-01",
-     21.425
+     21.7752
     ],
     [
      "2026-02",
-     17.7316
+     17.858
     ],
     [
      "2026-03",
-     14.5722
+     14.0677
     ],
     [
      "2026-04",
-     10.1388
+     9.754
     ],
     [
      "2026-05",
-     13.1994
+     13.2469
     ],
     [
      "2026-06",
-     14.3884
+     14.6822
     ],
     [
      "2026-07",
-     12.6804
+     12.69
     ],
     [
      "2026-08",
-     12.6719
+     12.6207
     ],
     [
      "2026-09",
-     11.832
+     11.7063
+    ],
+    [
+     "2026-10",
+     13.4667
     ]
    ],
    "src": "DESNZ, Energy Trends table 4.2",
    "edition": {
     "title": "Official Statistics in Development: Natural gas supply and demand (ET 4.2 - monthly)",
     "page": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Gas for electricity generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gascom": {
@@ -767,22 +767,18 @@
     ],
     [
      "2026 Q1",
-     31.9246
+     32.0746
     ],
     [
      "2026 Q2",
-     19.8244
+     19.7397
     ],
     [
      "2026 Q3",
-     13.0088
+     13.0509
     ]
    ],
    "monthly": [
-    [
-     "2024-10",
-     8.5922
-    ],
     [
      "2024-11",
      12.1318
@@ -841,51 +837,55 @@
     ],
     [
      "2026-01",
-     12.5876
+     12.6478
     ],
     [
      "2026-02",
-     9.8785
+     9.9185
     ],
     [
      "2026-03",
-     9.4585
+     9.5084
     ],
     [
      "2026-04",
-     7.6993
+     7.7931
     ],
     [
      "2026-05",
-     6.652
+     6.6495
     ],
     [
      "2026-06",
-     5.4731
+     5.2971
     ],
     [
      "2026-07",
-     4.3889
+     4.3902
     ],
     [
      "2026-08",
-     4.0131
+     4.0293
     ],
     [
      "2026-09",
-     4.6068
+     4.6314
+    ],
+    [
+     "2026-10",
+     5.9674
     ]
    ],
    "src": "DESNZ, Energy Trends table 4.2",
    "edition": {
     "title": "Official Statistics in Development: Natural gas supply and demand (ET 4.2 - monthly)",
     "page": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Commercial and services gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gasind": {
@@ -920,22 +920,18 @@
     ],
     [
      "2026 Q1",
-     19.5963
+     19.437
     ],
     [
      "2026 Q2",
-     15.1134
+     16.5833
     ],
     [
      "2026 Q3",
-     13.8543
+     13.8444
     ]
    ],
    "monthly": [
-    [
-     "2024-10",
-     5.1355
-    ],
     [
      "2024-11",
      5.7609
@@ -994,51 +990,55 @@
     ],
     [
      "2026-01",
-     5.5825
+     5.9051
     ],
     [
      "2026-02",
-     6.9787
+     6.7891
     ],
     [
      "2026-03",
-     7.035
+     6.7429
     ],
     [
      "2026-04",
-     5.5281
+     5.9733
     ],
     [
      "2026-05",
-     5.4227
+     5.6211
     ],
     [
      "2026-06",
-     4.1626
+     4.989
     ],
     [
      "2026-07",
-     4.6528
+     4.6567
     ],
     [
      "2026-08",
-     4.5782
+     4.583
     ],
     [
      "2026-09",
-     4.6233
+     4.6046
+    ],
+    [
+     "2026-10",
+     4.987
     ]
    ],
    "src": "DESNZ, Energy Trends table 4.2",
    "edition": {
     "title": "Official Statistics in Development: Natural gas supply and demand (ET 4.2 - monthly)",
     "page": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Industrial gas demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gasnet": {
@@ -1073,22 +1073,18 @@
     ],
     [
      "2026 Q1",
-     149.32
+     146.4024
     ],
     [
      "2026 Q2",
-     33.4638
+     33.4117
     ],
     [
      "2026 Q3",
-     19.649
+     19.6154
     ]
    ],
    "monthly": [
-    [
-     "2024-10",
-     27.7291
-    ],
     [
      "2024-11",
      43.5753
@@ -1147,51 +1143,55 @@
     ],
     [
      "2026-01",
-     58.856
+     58.8284
     ],
     [
      "2026-02",
-     47.9965
+     48.0066
     ],
     [
      "2026-03",
-     42.4674
+     39.5674
     ],
     [
      "2026-04",
-     17.1427
+     17.133
     ],
     [
      "2026-05",
-     9.9026
+     9.8814
     ],
     [
      "2026-06",
-     6.4185
+     6.3973
     ],
     [
      "2026-07",
-     6.7722
+     6.7571
     ],
     [
      "2026-08",
-     5.077
+     5.0655
     ],
     [
      "2026-09",
-     7.7999
+     7.7928
+    ],
+    [
+     "2026-10",
+     24.6655
     ]
    ],
    "src": "DESNZ, Energy Trends table 4.2",
    "edition": {
     "title": "Official Statistics in Development: Natural gas supply and demand (ET 4.2 - monthly)",
     "page": "https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Net imports of natural gas (ET 4.2)",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "hp": {
@@ -1358,7 +1358,7 @@
    "name": "Wholesale electricity price (GB)",
    "unit": "£/MWh",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "nbp": {
@@ -1469,7 +1469,7 @@
    "name": "NBP gas price (GB)",
    "unit": "p/therm",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "cap": {
@@ -1560,7 +1560,7 @@
    "name": "Ofgem price cap, typical dual-fuel direct debit",
    "unit": "£/year",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "capparams": {
@@ -1614,7 +1614,7 @@
    "name": "Price cap EBIT allowance parameters",
    "unit": "",
    "cad": "A",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "debt": {
@@ -1694,7 +1694,7 @@
    "name": "Domestic customer debt and arrears",
    "unit": "£bn",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "suppliers": {
@@ -1749,7 +1749,7 @@
    "name": "Active domestic suppliers (GB)",
    "unit": "suppliers",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "shares_e": {
@@ -1900,7 +1900,7 @@
    "unit": "%",
    "cad": "Q",
    "kind": "shares",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "shares_g": {
@@ -2051,7 +2051,7 @@
    "unit": "%",
    "cad": "Q",
    "kind": "shares",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "switch": {
@@ -2190,29 +2190,11 @@
    "name": "Domestic customers switching supplier",
    "unit": "thousand",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "switchrate": {
    "rows": [
-    [
-     "2024-07",
-     0.75,
-     0.7,
-     29.7
-    ],
-    [
-     "2024-08",
-     0.87,
-     0.83,
-     29.72
-    ],
-    [
-     "2024-09",
-     0.97,
-     0.93,
-     29.74
-    ],
     [
      "2024-10",
      1.17,
@@ -2338,6 +2320,24 @@
      1.0,
      0.99,
      30.63
+    ],
+    [
+     "2026-07",
+     1.0,
+     0.98,
+     30.67
+    ],
+    [
+     "2026-08",
+     0.98,
+     0.95,
+     30.72
+    ],
+    [
+     "2026-09",
+     1.17,
+     1.17,
+     30.75
     ]
    ],
    "cols": [
@@ -2349,12 +2349,12 @@
    "edition": {
     "title": "Quarterly domestic energy switching statistics (QEP 2.7.1)",
     "page": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-switching-statistics",
-    "published": "2026-09-29"
+    "published": "2026-12-17"
    },
    "name": "Switching rate, domestic electricity",
    "unit": "% per month",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "uka": {
@@ -2479,7 +2479,7 @@
    "name": "UK ETS allowance price (UKA)",
    "unit": "£/tCO2",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "brent": {
@@ -2589,7 +2589,7 @@
    "name": "Brent crude",
    "unit": "$/bbl",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "ttf": {
@@ -2699,25 +2699,25 @@
    "name": "TTF gas (EU)",
    "unit": "$/MMBtu",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "captotal": {
    "rows": [
     [
      "2026-11",
-     110.78
+     112.23
     ],
     [
      "2026-12",
-     110.78
+     112.23
     ]
    ],
    "parts": {
     "Nuclear (TEC register)": 6.04,
     "Gas-fired (TEC register)": 29.8,
     "Other thermal (TEC register)": 0.23,
-    "Renewables incl. hydro and bioenergy (Energy Trends 6.1, 2026 Q2)": 66.29,
+    "Renewables incl. hydro and bioenergy (Energy Trends 6.1, 2026 Q3)": 67.74,
     "Storage (REPD, 2026 Q3)": 8.42
    },
    "src": "Composed: NESO TEC register (nuclear, gas, other thermal; monthly) + DESNZ Energy Trends 6.1 (renewables, quarterly) + DESNZ Renewable Energy Planning Database (storage, quarterly)",
@@ -2729,7 +2729,7 @@
    "name": "Total installed capacity (composed)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "capbase": {
@@ -2757,7 +2757,7 @@
    "name": "Baseload capacity (nuclear, biomass, waste)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "capnuc": {
@@ -2781,7 +2781,7 @@
    "name": "Nuclear capacity",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "capdisp": {
@@ -2809,7 +2809,7 @@
    "name": "Dispatchable capacity (gas, hydro, thermal)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "capgas": {
@@ -2833,7 +2833,7 @@
    "name": "Gas-fired capacity",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "capstor": {
@@ -2913,15 +2913,11 @@
    "name": "Electricity storage capacity",
    "unit": "GW",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "capren": {
    "rows": [
-    [
-     "2024 Q1",
-     58.58
-    ],
     [
      "2024 Q2",
      60.01
@@ -2952,31 +2948,31 @@
     ],
     [
      "2026 Q1",
-     65.85
+     66.44
     ],
     [
      "2026 Q2",
-     66.29
+     67.27
+    ],
+    [
+     "2026 Q3",
+     67.74
     ]
    ],
    "src": "DESNZ, Energy Trends table 6.1 (quarterly, cumulative installed capacity)",
    "edition": {
     "title": "Renewable electricity capacity and generation (ET 6.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
-    "published": "2026-12-10"
+    "published": "2026-12-17"
    },
    "name": "Renewable capacity",
    "unit": "GW",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gentotal": {
    "rows": [
-    [
-     "2024 Q1",
-     78.41
-    ],
     [
      "2024 Q2",
      65.02
@@ -3007,31 +3003,31 @@
     ],
     [
      "2026 Q1",
-     82.71
+     82.82
     ],
     [
      "2026 Q2",
-     68.56
+     68.72
+    ],
+    [
+     "2026 Q3",
+     67.88
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.1 (quarterly), all generating companies",
    "edition": {
     "title": "Fuel used in electricity generation and electricity supplied (ET 5.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Total electricity generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "genbase": {
    "rows": [
-    [
-     "2024 Q1",
-     18.29
-    ],
     [
      "2024 Q2",
      21.06
@@ -3066,27 +3062,27 @@
     ],
     [
      "2026 Q2",
-     18.2
+     18.24
+    ],
+    [
+     "2026 Q3",
+     19.01
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.1: nuclear plus bioenergy (thermal renewables)",
    "edition": {
     "title": "Fuel used in electricity generation and electricity supplied (ET 5.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Baseload generation (nuclear and bioenergy)",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gennuc": {
    "rows": [
-    [
-     "2024 Q1",
-     8.27
-    ],
     [
      "2024 Q2",
      11.36
@@ -3122,26 +3118,26 @@
     [
      "2026 Q2",
      8.74
+    ],
+    [
+     "2026 Q3",
+     8.65
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.1",
    "edition": {
     "title": "Fuel used in electricity generation and electricity supplied (ET 5.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Nuclear generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gendisp": {
    "rows": [
-    [
-     "2024 Q1",
-     50.54
-    ],
     [
      "2024 Q2",
      41.95
@@ -3172,31 +3168,31 @@
     ],
     [
      "2026 Q1",
-     50.67
+     50.75
     ],
     [
      "2026 Q2",
-     40.97
+     40.98
+    ],
+    [
+     "2026 Q3",
+     41.09
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.1: gas, oil, coal, nuclear, hydro, bioenergy, other fuels and storage",
    "edition": {
     "title": "Fuel used in electricity generation and electricity supplied (ET 5.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Dispatchable generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "gengas": {
    "rows": [
-    [
-     "2024 Q1",
-     25.89
-    ],
     [
      "2024 Q2",
      16.56
@@ -3231,27 +3227,27 @@
     ],
     [
      "2026 Q2",
-     18.37
+     18.36
+    ],
+    [
+     "2026 Q3",
+     17.76
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.1",
    "edition": {
     "title": "Fuel used in electricity generation and electricity supplied (ET 5.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Gas-fired generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "genren": {
    "rows": [
-    [
-     "2024 Q1",
-     39.93
-    ],
     [
      "2024 Q2",
      33.84
@@ -3282,31 +3278,31 @@
     ],
     [
      "2026 Q1",
-     44.05
+     44.09
     ],
     [
      "2026 Q2",
-     38.26
+     38.45
+    ],
+    [
+     "2026 Q3",
+     38.21
     ]
    ],
    "src": "DESNZ, Energy Trends table 6.1 (quarterly)",
    "edition": {
     "title": "Renewable electricity capacity and generation (ET 6.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
-    "published": "2026-12-10"
+    "published": "2026-12-17"
    },
    "name": "Renewable generation",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "genstor": {
    "rows": [
-    [
-     "2024 Q1",
-     0.97
-    ],
     [
      "2024 Q2",
      0.82
@@ -3342,26 +3338,26 @@
     [
      "2026 Q2",
      1.37
+    ],
+    [
+     "2026 Q3",
+     1.4
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.1: pumped storage and grid batteries",
    "edition": {
     "title": "Fuel used in electricity generation and electricity supplied (ET 5.1 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Electricity storage output",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "imports": {
    "rows": [
-    [
-     "2024 Q1",
-     11.19
-    ],
     [
      "2024 Q2",
      12.14
@@ -3397,26 +3393,26 @@
     [
      "2026 Q2",
      11.24
+    ],
+    [
+     "2026 Q3",
+     10.5
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.6 (quarterly)",
    "edition": {
     "title": "Imports, exports and transfers of electricity (ET 5.6 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Electricity imports",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "exports": {
    "rows": [
-    [
-     "2024 Q1",
-     2.17
-    ],
     [
      "2024 Q2",
      2.92
@@ -3452,26 +3448,26 @@
     [
      "2026 Q2",
      3.63
+    ],
+    [
+     "2026 Q3",
+     3.68
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.6 (quarterly)",
    "edition": {
     "title": "Imports, exports and transfers of electricity (ET 5.6 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Electricity exports",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "demtotal": {
    "rows": [
-    [
-     "2024 Q1",
-     87.43
-    ],
     [
      "2024 Q2",
      74.18
@@ -3502,31 +3498,31 @@
     ],
     [
      "2026 Q1",
-     89.09
+     88.99
     ],
     [
      "2026 Q2",
-     76.33
+     76.31
+    ],
+    [
+     "2026 Q3",
+     74.8
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.2: total demand (final consumption plus energy-industry use and losses)",
    "edition": {
     "title": "Supply and consumption of electricity (ET 5.2 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Total electricity demand",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "demdom": {
    "rows": [
-    [
-     "2024 Q1",
-     25.95
-    ],
     [
      "2024 Q2",
      20.98
@@ -3562,26 +3558,26 @@
     [
      "2026 Q2",
      21.43
+    ],
+    [
+     "2026 Q3",
+     20.07
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.2 (domestic, excluding home charging of electric vehicles)",
    "edition": {
     "title": "Supply and consumption of electricity (ET 5.2 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Domestic electricity consumption",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "demind": {
    "rows": [
-    [
-     "2024 Q1",
-     21.11
-    ],
     [
      "2024 Q2",
      18.89
@@ -3616,27 +3612,27 @@
     ],
     [
      "2026 Q2",
-     18.32
+     18.22
+    ],
+    [
+     "2026 Q3",
+     18.99
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.2: iron and steel plus other industries",
    "edition": {
     "title": "Supply and consumption of electricity (ET 5.2 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Industrial electricity consumption",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "demcom": {
    "rows": [
-    [
-     "2024 Q1",
-     23.65
-    ],
     [
      "2024 Q2",
      20.23
@@ -3667,31 +3663,31 @@
     ],
     [
      "2026 Q1",
-     23.73
+     23.74
     ],
     [
      "2026 Q2",
-     20.62
+     21.12
+    ],
+    [
+     "2026 Q3",
+     20.34
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.2: other final users (commercial, public administration, agriculture; excluding electric vehicles and transport)",
    "edition": {
     "title": "Supply and consumption of electricity (ET 5.2 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Commercial and other final users",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "losses": {
    "rows": [
-    [
-     "2024 Q1",
-     8.23
-    ],
     [
      "2024 Q2",
      5.98
@@ -3722,23 +3718,27 @@
     ],
     [
      "2026 Q1",
-     8.71
+     8.58
     ],
     [
      "2026 Q2",
-     6.1
+     5.72
+    ],
+    [
+     "2026 Q3",
+     5.34
     ]
    ],
    "src": "DESNZ, Energy Trends table 5.2",
    "edition": {
     "title": "Supply and consumption of electricity (ET 5.2 - quarterly)",
     "page": "https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
-    "published": "2026-11-26"
+    "published": "2026-12-17"
    },
    "name": "Transmission and distribution losses",
    "unit": "TWh",
    "cad": "Q",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "dc": {
@@ -3804,7 +3804,7 @@
    "name": "Data-centre electricity consumption (GB)",
    "unit": "TWh",
    "cad": "A",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "peak": {
@@ -3952,21 +3952,16 @@
    "edition": {
     "title": "NESO historic demand data",
     "page": "https://www.neso.energy/data-portal/historic-demand-data",
-    "published": "2026-12-17"
+    "published": "2026-12-18"
    },
    "name": "Peak transmission demand (GB)",
    "unit": "GW",
    "cad": "M",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "mid": {
    "rows": [
-    [
-     "2024-12-07",
-     73.32,
-     132.8
-    ],
     [
      "2024-12-08",
      70.09,
@@ -7661,6 +7656,11 @@
      "2026-12-16",
      144.93,
      148.2
+    ],
+    [
+     "2026-12-17",
+     145.99,
+     155.0
     ]
    ],
    "cols": [
@@ -7671,22 +7671,16 @@
    "edition": {
     "title": "Elexon MID, APXMIDP",
     "page": "https://bmrs.elexon.co.uk/market-index-price",
-    "published": "2026-12-17"
+    "published": "2026-12-18"
    },
    "name": "Wholesale electricity price, daily (APX market index)",
    "unit": "£/MWh",
    "cad": "D",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "sap": {
    "rows": [
-    [
-     "2024-12-07",
-     115.95,
-     117.52,
-     114.39
-    ],
     [
      "2024-12-08",
      116.28,
@@ -12114,6 +12108,12 @@
      169.64,
      171.9,
      167.38
+    ],
+    [
+     "2026-12-16",
+     165.32,
+     167.58,
+     163.06
     ]
    ],
    "cols": [
@@ -12125,20 +12125,16 @@
    "edition": {
     "title": "National Gas data items PUBOB603–605",
     "page": "https://data.nationalgas.com/",
-    "published": "2026-12-17"
+    "published": "2026-12-18"
    },
    "name": "NBP gas price, daily (System Average Price)",
    "unit": "p/therm",
    "cad": "D",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "dayahead": {
    "rows": [
-    [
-     "2024-12-07",
-     78.21
-    ],
     [
      "2024-12-08",
      83.8
@@ -15102,18 +15098,26 @@
     [
      "2026-12-14",
      186.16
+    ],
+    [
+     "2026-12-15",
+     171.99
+    ],
+    [
+     "2026-12-16",
+     172.17
     ]
    ],
    "src": "Ember, European wholesale electricity price data (daily): Great Britain day-ahead baseload average, euros per MWh",
    "edition": {
     "title": "Ember European wholesale electricity price data",
     "page": "https://ember-energy.org/data/european-wholesale-electricity-price-data/",
-    "published": "2026-12-17"
+    "published": "2026-12-18"
    },
    "name": "Day-ahead baseload electricity price (GB)",
    "unit": "€/MWh",
    "cad": "D",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "brentd": {
@@ -17167,12 +17171,12 @@
    "edition": {
     "title": "EIA RBRTED",
     "page": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-    "published": "2026-12-17"
+    "published": "2026-12-18"
    },
    "name": "Brent crude, daily spot (EIA)",
    "unit": "$/bbl",
    "cad": "D",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "nbpfwd": {
@@ -17603,7 +17607,7 @@
    "name": "NBP gas forward contracts, weekly",
    "unit": "p/therm",
    "cad": "W",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   },
   "powerfwd": {
@@ -18034,7 +18038,7 @@
    "name": "Electricity forward contracts, weekly",
    "unit": "£/MWh",
    "cad": "W",
-   "fetched": "2026-12-17T08:57Z",
+   "fetched": "2026-12-18T09:21Z",
    "stale": false
   }
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:08Z",
+ "generated_at": "2026-12-18T09:33Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -22,6 +22,21 @@
  ],
  "quotes": {
   "cap": [
+   {
+    "source": "Carbon Brief",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "date": "2026-12-17",
+    "quote": "This includes reforming contracts for difference auctions so that renewable-energy companies are incentivised “to produce clean power when we can use it”. […] This is specifically meant to address the billions of pounds spent switching off windfarms – and firing up gas plants – when the clean electricity cannot be transmitted to where it needs to be. […] (New grid infrastructure is already being built to ease these constraints. Moreover, windfarms still reduce bills, despite constraint costs, because they also cut wholesale prices.)",
+    "tag": "CfD reform",
+    "verified": "page text",
+    "pieces": [
+     "This includes reforming contracts for difference auctions so that renewable-energy companies are incentivised “to produce clean power when we can use it”.",
+     "This is specifically meant to address the billions of pounds spent switching off windfarms – and firing up gas plants – when the clean electricity cannot be transmitted to where it needs to be.",
+     "(New grid infrastructure is already being built to ease these constraints. Moreover, windfarms still reduce bills, despite constraint costs, because they also cut wholesale prices.)"
+    ],
+    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=This%20includes%20reforming%20contracts%20for%20difference%20auctions,costs%2C%20because%20they%20also%20cut%20wholesale%20prices.%29"
+   },
    {
     "source": "Energy UK",
     "title": "Energy UK Explains: Allocation Round 8 and Contracts for Difference",
@@ -104,19 +119,6 @@
      "In contrast, Pot 5, covering other established and emerging technologies such as geothermal, tidal, wave and hydro, has been allocated a final budget of £0, which will not be revised upwards. Consequently, no Pot 5 projects are expected to receive CfD contracts in AR8."
     ],
     "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/#:~:text=On%2019%20November%2C%20the%20Government%20announced%20notional,expected%20to%20receive%20CfD%20contracts%20in%20AR8."
-   },
-   {
-    "source": "Energy UK",
-    "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
-    "url": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/",
-    "date": "2026-11-11",
-    "quote": "This is particularly important in the North Sea, where the nine countries involved in the North Sea Energy Cooperation (NSEC), including the UK, have committed to 120GW of offshore wind by 2030 and 300GW by 2050. GB alone could account for more than 40% of North Sea offshore wind capacity by 2030. Realising this potential will require countries to plan and deliver infrastructure together, supported by electricity markets that enable power to flow efficiently across borders.",
-    "pieces": [
-     "This is particularly important in the North Sea, where the nine countries involved in the North Sea Energy Cooperation (NSEC), including the UK, have committed to 120GW of offshore wind by 2030 and 300GW by 2050. GB alone could account for more than 40% of North Sea offshore wind capacity by 2030. Realising this potential will require countries to plan and deliver infrastructure together, supported by electricity markets that enable power to flow efficiently across borders."
-    ],
-    "tag": null,
-    "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=This%20is%20particularly%20important%20in%20the%20North,enable%20power%20to%20flow%20efficiently%20across%20borders.",
-    "verified": "page text"
    }
   ],
   "gen": [
@@ -134,6 +136,21 @@
     "tag": "Unusual driver",
     "link": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use#:~:text=This%20is%20illustrated%20in%20the%20figure%20below%2C,the%20energy%20shock%20from%20the%20Iran%20war.",
     "verified": "page text"
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "date": "2026-12-17",
+    "quote": "This includes reforming contracts for difference auctions so that renewable-energy companies are incentivised “to produce clean power when we can use it”. […] This is specifically meant to address the billions of pounds spent switching off windfarms – and firing up gas plants – when the clean electricity cannot be transmitted to where it needs to be. […] (New grid infrastructure is already being built to ease these constraints. Moreover, windfarms still reduce bills, despite constraint costs, because they also cut wholesale prices.)",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "This includes reforming contracts for difference auctions so that renewable-energy companies are incentivised “to produce clean power when we can use it”.",
+     "This is specifically meant to address the billions of pounds spent switching off windfarms – and firing up gas plants – when the clean electricity cannot be transmitted to where it needs to be.",
+     "(New grid infrastructure is already being built to ease these constraints. Moreover, windfarms still reduce bills, despite constraint costs, because they also cut wholesale prices.)"
+    ],
+    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=This%20includes%20reforming%20contracts%20for%20difference%20auctions,costs%2C%20because%20they%20also%20cut%20wholesale%20prices.%29"
    },
    {
     "source": "Carbon Brief",
@@ -204,19 +221,6 @@
      "As more wind power has come online, it has also helped reduce wholesale electricity prices by displacing more expensive gas-fired generation. Recent analysis suggests that wind reduced wholesale electricity prices by around 30% in 2025."
     ],
     "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/#:~:text=Since%20its%20introduction%2C%20the%20CfD%20scheme%20has,electricity%20prices%20by%20around%2030%25%20in%202025."
-   },
-   {
-    "source": "Oxford Economics",
-    "title": "COP31 failed, does it matter?",
-    "url": "https://www.oxfordeconomics.com/resource/cop31-failed-does-it-matter/",
-    "date": "2026-11-24",
-    "quote": "Despite the failure of COP31, the transformation of energy systems will continue. Economics will drive the deployment of renewables in power generation around the world as well as, with some support in the early stages, the electrification of end uses. In that sense, a failure of COP is less consequential than it might once have been. Indeed, this process has failed before–think 2006 (Nairobi) and 2009 (Copenhagen), but the wheels of decarbonisation kept turning. COP21 brought the Paris Agreement, and policy-supported technological development led to a very substantial fall in the price of the components of the so-called electricity tech stack.",
-    "pieces": [
-     "Despite the failure of COP31, the transformation of energy systems will continue. Economics will drive the deployment of renewables in power generation around the world as well as, with some support in the early stages, the electrification of end uses. In that sense, a failure of COP is less consequential than it might once have been. Indeed, this process has failed before–think 2006 (Nairobi) and 2009 (Copenhagen), but the wheels of decarbonisation kept turning. COP21 brought the Paris Agreement, and policy-supported technological development led to a very substantial fall in the price of the components of the so-called electricity tech stack."
-    ],
-    "tag": null,
-    "link": "https://www.oxfordeconomics.com/resource/cop31-failed-does-it-matter/#:~:text=Despite%20the%20failure%20of%20COP31%2C%20the%20transformation,components%20of%20the%20so%2Dcalled%20electricity%20tech%20stack.",
-    "verified": "page text"
    }
   ],
   "trade": [
@@ -358,6 +362,20 @@
    },
    {
     "source": "Carbon Brief",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "date": "2026-12-17",
+    "quote": "The government is reported to be planning to cut its electric vehicle mandate for 2035, despite criticism from MPs, campaigners, parts of industry and the devolved administrations in Scotland, Northern Ireland and Wales. […] The zero-emission vehicle (ZEV) mandate is the single largest carbon-cutting policy in the UK’s net-zero strategy, making it key for meeting legally binding carbon budgets through to 2037 and beyond, according to the UK’s climate advisers.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The government is reported to be planning to cut its electric vehicle mandate for 2035, despite criticism from MPs, campaigners, parts of industry and the devolved administrations in Scotland, Northern Ireland and Wales.",
+     "The zero-emission vehicle (ZEV) mandate is the single largest carbon-cutting policy in the UK’s net-zero strategy, making it key for meeting legally binding carbon budgets through to 2037 and beyond, according to the UK’s climate advisers."
+    ],
+    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=The%20government%20is%20reported%20to%20be%20planning,beyond%2C%20according%20to%20the%20UK%E2%80%99s%20climate%20advisers."
+   },
+   {
+    "source": "Carbon Brief",
     "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
     "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
     "date": "2026-12-09",
@@ -382,19 +400,6 @@
      "If I look at the numbers, in the last nine months, while the global energy demand growth was flat – more or less – global electricity demand growth was over 3%."
     ],
     "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=And%20it%20has%20been%2C%20since%20the%20war,global%20electricity%20demand%20growth%20was%20over%203%25."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-    "date": "2026-12-04",
-    "quote": "Now, electrification is being “turbocharged” by the Hormuz crisis, Birol tells Carbon Brief. The WEO adds that global electricity generation is set to increase by around a third over the decade to 2035 under all scenarios, adding demand equivalent to all “advanced economies” today.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Now, electrification is being “turbocharged” by the Hormuz crisis, Birol tells Carbon Brief. The WEO adds that global electricity generation is set to increase by around a third over the decade to 2035 under all scenarios, adding demand equivalent to all “advanced economies” today."
-    ],
-    "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=Now%2C%20electrification%20is%20being%20%E2%80%9Cturbocharged%E2%80%9D%20by%20the,demand%20equivalent%20to%20all%20%E2%80%9Cadvanced%20economies%E2%80%9D%20today."
    },
    {
     "source": "Carbon Brief",
@@ -514,38 +519,6 @@
   ],
   "peak": [
    {
-    "source": "BBC Business",
-    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-    "date": "2026-12-03",
-    "quote": "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand. […] This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated. […] The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off. […] This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance. […] Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand.",
-    "tag": "Margin notices",
-    "verified": "page text",
-    "pieces": [
-     "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand.",
-     "This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated.",
-     "The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off.",
-     "This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance.",
-     "Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#:~:text=On%20four%20days%20last%20week%2C%20Neso%20issued,up%20at%20short%20notice%20to%20meet%20demand."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-    "date": "2026-12-03",
-    "quote": "Fintan Slye resigned as chief executive of the National Energy System Operator (Neso) on Thursday, saying he believed it was \"the right moment to step down\". […] Concerns have been raised about operational issues at Neso in recent months, while an independent investigation found engineers at the body had \"high levels of stress and concern\" about their ability to ensure adequate supply to the grid. […] It comes as it emerged that Britain may have come closer to blackouts during the summer heatwave than Parliament had previously been told.",
-    "tag": "NESO chief resigns",
-    "verified": "page text",
-    "pieces": [
-     "Fintan Slye resigned as chief executive of the National Energy System Operator (Neso) on Thursday, saying he believed it was \"the right moment to step down\".",
-     "Concerns have been raised about operational issues at Neso in recent months, while an independent investigation found engineers at the body had \"high levels of stress and concern\" about their ability to ensure adequate supply to the grid.",
-     "It comes as it emerged that Britain may have come closer to blackouts during the summer heatwave than Parliament had previously been told."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#:~:text=Fintan%20Slye%20resigned%20as%20chief%20executive%20of,heatwave%20than%20Parliament%20had%20previously%20been%20told."
-   },
-   {
     "source": "Energy UK",
     "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
     "url": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/",
@@ -558,6 +531,18 @@
     "tag": "Price mechanism",
     "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=Scenario%20A%3A%20Consider%20a%20winter%20day%20when,may%20well%20have%20dampened%20the%20price%20spikes.",
     "verified": "page text"
+   },
+   {
+    "source": "The Economist",
+    "title": "Will there be blackouts in Britain this winter?",
+    "url": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter",
+    "date": "2026-12-17",
+    "quote": "Will there be blackouts in Britain this winter?. Probably not, but the electricity grid is becoming increasingly dysfunctional",
+    "tag": null,
+    "verified": "publisher feed",
+    "headline": "Will there be blackouts in Britain this winter?",
+    "standfirst": "Probably not, but the electricity grid is becoming increasingly dysfunctional",
+    "link": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter#:~:text=Will%20there%20be%20blackouts%20in%20Britain%20this%20winter%3F"
    },
    {
     "source": "Energy UK",
@@ -615,20 +600,6 @@
      "Today, oil prices are $93 [a barrel], the last time I looked. But [Rosebank] will not make this $93 [become] $92. It will not change anything in terms of international oil prices. There is a lot of discussion [about] whether or not [Rosebank] will have an impact on prices. It will bring about 8% of – maybe even less than 8% – of UK oil consumption. But, as I said, it will not make a major impact on oil prices."
     ],
     "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=Our%20numbers%20show%20that%20%5Bfor%5D%20almost%20two,make%20a%20major%20impact%20on%20oil%20prices."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Decision on Rosebank oil field likely to be pushed into next year",
-    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
-    "date": "2026-12-02",
-    "quote": "A decision on the controversial Rosebank oil field is likely to be pushed into next year, MPs believe. The BBC has spoken to politicians from both sides of the debate who believe Energy Secretary Miatta Fahnbulleh will wait until 2027 to officially decide whether to approve the project.",
-    "pieces": [
-     "A decision on the controversial Rosebank oil field is likely to be pushed into next year, MPs believe.",
-     "The BBC has spoken to politicians from both sides of the debate who believe Energy Secretary Miatta Fahnbulleh will wait until 2027 to officially decide whether to approve the project."
-    ],
-    "tag": "Decision delayed",
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o#:~:text=A%20decision%20on%20the%20controversial%20Rosebank%20oil,officially%20decide%20whether%20to%20approve%20the%20project."
    },
    {
     "source": "Carbon Tracker",
@@ -971,6 +942,18 @@
   ],
   "brent": [
    {
+    "source": "CNBC Economy",
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "date": "2026-12-17",
+    "quote": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html#:~:text=Oil%20prices%20surge%204%25%20as%20Iran%20escalates%20attacks%20on%20Middle%20East%20tankers"
+   },
+   {
     "source": "BBC Business",
     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
@@ -1022,32 +1005,16 @@
     "link": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html#:~:text=Brian%20Sullivan%3A%20Why%20oil%20could%20fall%20to%20%2460%20a%20barrel%20next%20year"
    },
    {
-    "source": "BBC Business",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-    "date": "2026-12-03",
-    "quote": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC. The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas. It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation. Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
-    "pieces": [
-     "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
-     "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
-     "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
-     "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling."
-    ],
-    "tag": "Record monthly fall",
-    "verified": "page text",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Petrol%20prices%20saw%20their%20biggest%20monthly%20fall,out%20earlier%20this%20year%2C%20sending%20prices%20spiralling."
-   },
-   {
-    "source": "The Economist",
-    "title": "Is OPEC about to implode?",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-    "date": "2026-12-03",
-    "quote": "Is OPEC about to implode?. Months after the Emirati exit, Iraq is questioning the value of the cartel",
-    "tag": "OPEC cohesion",
+    "source": "CNBC Economy",
+    "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+    "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+    "date": "2026-12-15",
+    "quote": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December. Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+    "tag": null,
     "verified": "publisher feed",
-    "headline": "Is OPEC about to implode?",
-    "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
+    "headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+    "standfirst": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+    "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html#:~:text=Gas%20prices%20fall%20to%20the%20lowest%20since%20early%20March%20but%20are%20stubbornly%20high%20for%20mid%2DDecember"
    },
    {
     "source": "Carbon Brief",
@@ -1132,21 +1099,19 @@
   ],
   "power": [
    {
-    "source": "BBC Business",
-    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-    "date": "2026-12-03",
-    "quote": "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand. […] This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated. […] The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off. […] This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance. […] Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand.",
-    "tag": "Margin notices",
+    "source": "Carbon Brief",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "date": "2026-12-17",
+    "quote": "In order to “break the link” between energy prices and the “exorbitant price of gas”, the plan reiterates some previous plans and promises “major market reforms” by the end of this parliament. These include “an end to excessive profits for gas power”. […] This follows a pledge in the budget to consult on the market arrangements for gas power. A policy paper accompanying the new plan sets out six potential models for how this might change, subject to consultation in 2027. The paper explains the need for change: […] “Future market arrangements for gas generators must prevent them exploiting market power while also ensuring they have sufficient revenue certainty to support the level of capacity needed to meet future demand and are incentivised to respond when the system needs them.”",
+    "tag": "Policy turn",
     "verified": "page text",
     "pieces": [
-     "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there was enough of a cushion above expected demand.",
-     "This cost of balancing the grid made up 4.3% of a typical household electricity bill - or £3.32 a month - in 2025-26, Neso has estimated.",
-     "The costs have generally been rising, partly due to constraints in the electricity network, meaning the grid cannot transport all of the electricity that could be generated around the country. This can result in wind farms being asked to turn off.",
-     "This has been exacerbated recently because one of the major electricity network boundaries in Scotland has been operating at reduced capacity due to maintenance.",
-     "Alongside grid constraints, high gas prices also raise the cost of balancing the grid, as gas-fired power stations often have to start up at short notice to meet demand."
+     "In order to “break the link” between energy prices and the “exorbitant price of gas”, the plan reiterates some previous plans and promises “major market reforms” by the end of this parliament. These include “an end to excessive profits for gas power”.",
+     "This follows a pledge in the budget to consult on the market arrangements for gas power. A policy paper accompanying the new plan sets out six potential models for how this might change, subject to consultation in 2027. The paper explains the need for change:",
+     "“Future market arrangements for gas generators must prevent them exploiting market power while also ensuring they have sufficient revenue certainty to support the level of capacity needed to meet future demand and are incentivised to respond when the system needs them.”"
     ],
-    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o#:~:text=On%20four%20days%20last%20week%2C%20Neso%20issued,up%20at%20short%20notice%20to%20meet%20demand."
+    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=In%20order%20to%20%E2%80%9Cbreak%20the%20link%E2%80%9D%20between,to%20respond%20when%20the%20system%20needs%20them.%E2%80%9D"
    },
    {
     "source": "Energy UK",
@@ -1204,6 +1169,20 @@
     "tag": "Policy decision",
     "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=The%20measures%20announced%20at%20the%20budget%20accept,the%20remaining%20levies%20off%20all%20electricity%20bills.",
     "verified": "page text"
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "date": "2026-12-17",
+    "quote": "Adam Bell, an energy analyst at PF Global and former official, welcomed the government’s actions on LinkedIn, writing that “some of the prices charged by particular plants…have been egregious”. […] He tells Carbon Brief that some of the proposed measures could save “about £5-6bn” on the UK’s annual bills when combined with a “central dispatch” system – where power plants are told when to switch on and off.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Adam Bell, an energy analyst at PF Global and former official, welcomed the government’s actions on LinkedIn, writing that “some of the prices charged by particular plants…have been egregious”.",
+     "He tells Carbon Brief that some of the proposed measures could save “about £5-6bn” on the UK’s annual bills when combined with a “central dispatch” system – where power plants are told when to switch on and off."
+    ],
+    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=Adam%20Bell%2C%20an%20energy%20analyst%20at%20PF,told%20when%20to%20switch%20on%20and%20off."
    },
    {
     "source": "Carbon Brief",
@@ -1278,6 +1257,22 @@
    }
   ],
   "pricecap": [
+   {
+    "source": "Carbon Brief",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "date": "2026-12-17",
+    "quote": "The 10-year plan specifically sets out a headline goal of “bring[ing] energy costs down in line with our European counterparts” by the end of 2036. […] UK energy prices are among the most expensive in Europe, primarily because the nation is more exposed to spiralling gas prices, linked to conflicts in Ukraine and the Middle East. […] (Under the “marginal pricing” system, gas power plants still set the price of electricity most of the time in the UK, though the plan notes the share of hours when this is the case is falling.) […] The plan acknowledges this situation, calling it “absurd” that “we are still hooked on the price of gas” and stressing that the current system is “only fit for a world of cheap gas”.",
+    "tag": "New target",
+    "verified": "page text",
+    "pieces": [
+     "The 10-year plan specifically sets out a headline goal of “bring[ing] energy costs down in line with our European counterparts” by the end of 2036.",
+     "UK energy prices are among the most expensive in Europe, primarily because the nation is more exposed to spiralling gas prices, linked to conflicts in Ukraine and the Middle East.",
+     "(Under the “marginal pricing” system, gas power plants still set the price of electricity most of the time in the UK, though the plan notes the share of hours when this is the case is falling.)",
+     "The plan acknowledges this situation, calling it “absurd” that “we are still hooked on the price of gas” and stressing that the current system is “only fit for a world of cheap gas”."
+    ],
+    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=The%2010%2Dyear%20plan%20specifically%20sets%20out%20a,fit%20for%20a%20world%20of%20cheap%20gas%E2%80%9D."
+   },
    {
     "source": "BBC Business",
     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -1361,19 +1356,6 @@
      "The customers whose bills will increase are those who use more gas, so already face higher costs. They include around three million lower-income households, who are among the most fuel-stressed customers in the country. And nearly three-fifths of families with three or more children will be worse off. So, far from clear that it improves fairness either."
     ],
     "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=As%20the%20Government%20has%20been%20keen%20to,from%20clear%20that%20it%20improves%20fairness%20either."
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Energy Bills Rise in January with Little Relief in Sight for Spring",
-    "url": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/",
-    "date": "2026-11-25",
-    "quote": "The rises in October and January, and the high April forecast, largely come down to wholesale prices, particularly gas, which have stayed well above 2025 levels since February 2026, when strikes on Iran disrupted shipping through the Strait of Hormuz. With peace talks making little progress, there is no sign yet of those prices coming down, although – given damage to gas infrastructure in the region – a resolution would not necessarily result in a return to pre-conflict price levels.",
-    "pieces": [
-     "The rises in October and January, and the high April forecast, largely come down to wholesale prices, particularly gas, which have stayed well above 2025 levels since February 2026, when strikes on Iran disrupted shipping through the Strait of Hormuz. With peace talks making little progress, there is no sign yet of those prices coming down, although – given damage to gas infrastructure in the region – a resolution would not necessarily result in a return to pre-conflict price levels."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/#:~:text=The%20rises%20in%20October%20and%20January%2C%20and,in%20a%20return%20to%20pre%2Dconflict%20price%20levels."
    }
   ],
   "baddebt": [
@@ -1672,6 +1654,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "date": "2026-12-17",
+    "quote": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html#:~:text=Oil%20prices%20surge%204%25%20as%20Iran%20escalates%20attacks%20on%20Middle%20East%20tankers"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
     "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
     "date": "2026-12-14",
@@ -1681,18 +1675,6 @@
     "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
     "standfirst": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
     "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html#:~:text=%27Finish%20it%20all%20up%27%3A%20Trump%20says%20U.S.%20could%20go%20on%20the%20%27offensive%27%20against%20Iran"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    "date": "2026-12-13",
-    "quote": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz. Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-    "tag": "Tanker incidents",
-    "verified": "publisher feed",
-    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "standfirst": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html#:~:text=U.S.%20disputes%20Iran%27s%20claim%20that%20five%20oil%20tankers%20hit%20mines%20and%20caught%20fire%20in%20the%20Strait%20of%20Hormuz"
    },
    {
     "source": "BBC Business",
