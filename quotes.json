@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:13Z",
+ "generated_at": "2026-12-25T16:43Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -1034,16 +1034,18 @@
   ],
   "nbp": [
    {
-    "source": "CNBC Economy",
-    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-    "date": "2026-12-08",
-    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "verified": "publisher feed",
-    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "tag": "LNG tanker attacked",
-    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
+    "source": "Carbon Brief",
+    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "date": "2026-12-09",
+    "quote": "What could be a game-changer is – looking at how electricity prices are going up in the UK, mainly driven by the natural gas price increases. Because our analysis shows that a big chunk of the time, more than 60% of the time, the UK electric[ity] price is determined by the gas price. […] In my view, it is now time for [the] UK to build a modern, nimble and clean power system – and this can be done in a relatively short period of time. Let’s not forget that the UK built the first modern railway system [some] years ago and there is no reason that [the] UK couldn’t build a modern, nimble, clean and affordable energy system.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "What could be a game-changer is – looking at how electricity prices are going up in the UK, mainly driven by the natural gas price increases. Because our analysis shows that a big chunk of the time, more than 60% of the time, the UK electric[ity] price is determined by the gas price.",
+     "In my view, it is now time for [the] UK to build a modern, nimble and clean power system – and this can be done in a relatively short period of time. Let’s not forget that the UK built the first modern railway system [some] years ago and there is no reason that [the] UK couldn’t build a modern, nimble, clean and affordable energy system."
+    ],
+    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=What%20could%20be%20a%20game%2Dchanger%20is%20%E2%80%93,modern%2C%20nimble%2C%20clean%20and%20affordable%20energy%20system."
    },
    {
     "source": "Carbon Brief",
@@ -1379,21 +1381,6 @@
   ],
   "baddebt": [
    {
-    "source": "BBC Business",
-    "title": "'Oil costs are so high I boil a kettle to wash up'",
-    "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo",
-    "date": "2026-12-09",
-    "quote": "Burr said the National Energy Action support line had seen a 100% increase in calls as fuel prices rose. […] The project development co-ordinator said the charity had received more than 7,000 calls in one month and gone from answering general tariff and fixing queries to providing \"significant crisis support\". […] She added: \"That includes high debt levels, people that are self-disconnecting and people that are just sitting in cold and damp homes that cannot afford to heat them, or use basic appliances.\"",
-    "tag": "Calls doubled",
-    "verified": "page text",
-    "pieces": [
-     "Burr said the National Energy Action support line had seen a 100% increase in calls as fuel prices rose.",
-     "The project development co-ordinator said the charity had received more than 7,000 calls in one month and gone from answering general tariff and fixing queries to providing \"significant crisis support\".",
-     "She added: \"That includes high debt levels, people that are self-disconnecting and people that are just sitting in cold and damp homes that cannot afford to heat them, or use basic appliances.\""
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo#:~:text=Burr%20said%20the%20National%20Energy%20Action%20support,to%20heat%20them%2C%20or%20use%20basic%20appliances.%22"
-   },
-   {
     "source": "Energy UK",
     "title": "Vulnerability Commitment: Supplier and debt advice sector collaboration",
     "url": "https://www.energy-uk.org.uk/publications/vulnerability-commitment-supplier-and-debt-advice-sector-collaboration/",
@@ -1687,6 +1674,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Trump says 'no immediate plan' for new military action against Iran",
+    "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    "date": "2026-12-23",
+    "quote": "Trump says 'no immediate plan' for new military action against Iran. Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+    "tag": "De-escalation signal",
+    "verified": "publisher feed",
+    "headline": "Trump says 'no immediate plan' for new military action against Iran",
+    "standfirst": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html#:~:text=Trump%20says%20%27no%20immediate%20plan%27%20for%20new%20military%20action%20against%20Iran"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
     "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
     "date": "2026-12-21",
@@ -1737,18 +1736,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#:~:text=Oil%20prices%20have%20fallen%20sharply%20to%20their,it%20stood%20at%20before%20the%20war%20began."
    },
    {
-    "source": "CNBC Economy",
-    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-    "date": "2026-12-08",
-    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "verified": "publisher feed",
-    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "tag": "Tanker attacked",
-    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
-   },
-   {
     "source": "Carbon Brief",
     "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
     "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
@@ -1781,16 +1768,17 @@
   ],
   "ttf": [
    {
-    "source": "CNBC Economy",
-    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-    "date": "2026-12-08",
-    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "verified": "publisher feed",
-    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "tag": "LNG tanker attacked",
-    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
+    "source": "Carbon Brief",
+    "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+    "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+    "date": "2026-12-11",
+    "quote": "Finally, gas transport has become an important part of the Panama canal’s revenue. This year was its most lucrative ever, as LNG tankers from the US were re-routed following the strait of Hormuz closure.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Finally, gas transport has become an important part of the Panama canal’s revenue. This year was its most lucrative ever, as LNG tankers from the US were re-routed following the strait of Hormuz closure."
+    ],
+    "link": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks#:~:text=Finally%2C%20gas%20transport%20has%20become%20an%20important,re%2Drouted%20following%20the%20strait%20of%20Hormuz%20closure."
    },
    {
     "source": "Carbon Brief",
