@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:43Z",
+ "generated_at": "2026-12-27T08:59Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -629,19 +629,6 @@
     "verified": "page text"
    },
    {
-    "source": "E3G",
-    "title": "Why the UK needs a fossil fuel transition roadmap",
-    "url": "https://www.e3g.org/news/uk-taff-fossilfuel-transition-roadmap-cop31/",
-    "date": "2026-10-27",
-    "quote": "Policies and plans for managing UK oil and gas production do exist, but lack the equivalent quantitative targets and detailed implementation plans to those in CB7. The UK’s North Sea field is entering a period of sharp structural decline, with around 90% of the basin having already been drained, production falling, and oil and gas revenues projected to drop by 98% in the next five years. The challenge is therefore no longer how to maximise dependence on fossil fuels, but how to manage a successful transition beyond them, and crucially, how to maximise and fairly distribute the benefits of the transition.",
-    "pieces": [
-     "Policies and plans for managing UK oil and gas production do exist, but lack the equivalent quantitative targets and detailed implementation plans to those in CB7. The UK’s North Sea field is entering a period of sharp structural decline, with around 90% of the basin having already been drained, production falling, and oil and gas revenues projected to drop by 98% in the next five years. The challenge is therefore no longer how to maximise dependence on fossil fuels, but how to manage a successful transition beyond them, and crucially, how to maximise and fairly distribute the benefits of the transition."
-    ],
-    "tag": "Structural decline",
-    "link": "https://www.e3g.org/news/uk-taff-fossilfuel-transition-roadmap-cop31/#:~:text=Policies%20and%20plans%20for%20managing%20UK%20oil,fairly%20distribute%20the%20benefits%20of%20the%20transition.",
-    "verified": "page text"
-   },
-   {
     "source": "BBC Business",
     "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
     "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
@@ -659,18 +646,6 @@
    }
   ],
   "imp": [
-   {
-    "source": "CNBC Economy",
-    "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-    "date": "2026-12-11",
-    "quote": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery. The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-    "tag": "Supply forecast cut",
-    "verified": "publisher feed",
-    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-    "standfirst": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html#:~:text=IEA%20dims%20hopes%20for%20a%202027%20oil%20supply%20rebound%20as%20tanker%20attacks%20threaten%20recovery"
-   },
    {
     "source": "Carbon Brief",
     "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
@@ -737,19 +712,6 @@
     ],
     "tag": null,
     "link": "https://carbontracker.org/beyond-cop31-the-energy-transition-wont-wait-for-political-consensus/#:~:text=The%20longer%2Dterm%20outlook%20is%20less%20favourable%20for,importing%20countries%20accelerate%20their%20shift%20towards%20alternatives.",
-    "verified": "page text"
-   },
-   {
-    "source": "E3G",
-    "title": "Why the UK needs a fossil fuel transition roadmap",
-    "url": "https://www.e3g.org/news/uk-taff-fossilfuel-transition-roadmap-cop31/",
-    "date": "2026-10-27",
-    "quote": "E3G-commissioned research has shown that the Russian invasion of Ukraine cost the UK economy £183 billion – triple the UK’s annual defence budget. Energy bills are surging again following the war in Iran. Long-term energy security requires clean power, electrification and energy efficiency to reduce that exposure.",
-    "pieces": [
-     "E3G-commissioned research has shown that the Russian invasion of Ukraine cost the UK economy £183 billion – triple the UK’s annual defence budget. Energy bills are surging again following the war in Iran. Long-term energy security requires clean power, electrification and energy efficiency to reduce that exposure."
-    ],
-    "tag": null,
-    "link": "https://www.e3g.org/news/uk-taff-fossilfuel-transition-roadmap-cop31/#:~:text=E3G%2Dcommissioned%20research%20has%20shown%20that%20the%20Russian,and%20energy%20efficiency%20to%20reduce%20that%20exposure.",
     "verified": "page text"
    }
   ],
@@ -913,32 +875,6 @@
     "tag": null,
     "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=UK%20household%20energy%20bills%20could%20increase%20by,vulnerable%20to%20economic%20shocks%20and%20military%20threats.",
     "verified": "page text"
-   },
-   {
-    "source": "Bruegel",
-    "title": "Proposing heating efficiency standards for Europe",
-    "url": "https://www.bruegel.org/analysis/proposing-heating-efficiency-standards-europe",
-    "date": "2026-10-26",
-    "quote": "In April 2025, the UK launched a Clean Heat Market Mechanism, which requires manufacturers to sell specified numbers of heat pumps relative to gas boilers, with a £500 fine for each unit below the target. Early evidence suggests that manufacturers that sell both technologies have responded by discounting heat pumps to meet the target, rather than by purchasing credits from other manufacturers (Agora Energiewende, 2025). This suggests that an EU scheme must set ambitious targets and sufficiently high fines. If the target is not ambitious enough, demand does not increase, and the result is to shift sales away from heat-pump-only manufacturers to those that also sell boilers.",
-    "pieces": [
-     "In April 2025, the UK launched a Clean Heat Market Mechanism, which requires manufacturers to sell specified numbers of heat pumps relative to gas boilers, with a £500 fine for each unit below the target8. Early evidence suggests that manufacturers that sell both technologies have responded by discounting heat pumps to meet the target, rather than by purchasing credits from other manufacturers (Agora Energiewende, 2025). This suggests that an EU scheme must set ambitious targets and sufficiently high fines. If the target is not ambitious enough, demand does not increase, and the result is to shift sales away from heat-pump-only manufacturers to those that also sell boilers."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bruegel.org/analysis/proposing-heating-efficiency-standards-europe#:~:text=In%20April%202025%2C%20the%20UK%20launched%20a,manufacturers%20to%20those%20that%20also%20sell%20boilers."
-   },
-   {
-    "source": "Bruegel",
-    "title": "Proposing heating efficiency standards for Europe",
-    "url": "https://www.bruegel.org/analysis/proposing-heating-efficiency-standards-europe",
-    "date": "2026-10-26",
-    "quote": "However, heat pumps cost more to buy and install than gas boilers: up to five times more, depending on the country (Toleikyte et al, 2024). Because a heat pump is about three times as efficient as a boiler, it is cheaper to run only if electricity costs less than about three times as much as gas. In 2025, this cost ratio was 1.9 in France but 3.2 in Germany, meaning the extra cost of a heat pump is recouped in about three years in France but 13 years in Germany (LCP Delta, 2025).",
-    "pieces": [
-     "However, heat pumps cost more to buy and install than gas boilers: up to five times more, depending on the country (Toleikyte et al, 2024). Because a heat pump is about three times as efficient as a boiler, it is cheaper to run only if electricity costs less than about three times as much as gas. In 2025, this cost ratio was 1.9 in France but 3.2 in Germany2, meaning the extra cost of a heat pump is recouped in about three years in France but 13 years in Germany (LCP Delta, 2025)."
-    ],
-    "tag": null,
-    "verified": "page text",
-    "link": "https://www.bruegel.org/analysis/proposing-heating-efficiency-standards-europe#:~:text=However%2C%20heat%20pumps%20cost%20more%20to%20buy,13%20years%20in%20Germany%20%28LCP%20Delta%2C%202025%29."
    }
   ],
   "brent": [
@@ -955,43 +891,16 @@
     "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html#:~:text=Oil%20gains%20more%20than%205%25%20this%20week%20as%20Iranian%20tanker%20attacks%20spread%20beyond%20Strait%20of%20Hormuz"
    },
    {
-    "source": "BBC Business",
-    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-    "date": "2026-12-11",
-    "quote": "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies. […] The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister. […] Despite the fall, oil still remains above the level of about $72 it stood at before the war began.",
-    "tag": "Lowest since August",
-    "verified": "page text",
-    "pieces": [
-     "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies.",
-     "The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister.",
-     "Despite the fall, oil still remains above the level of about $72 it stood at before the war began."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#:~:text=Oil%20prices%20have%20fallen%20sharply%20to%20their,it%20stood%20at%20before%20the%20war%20began."
-   },
-   {
     "source": "CNBC Economy",
-    "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-    "date": "2026-12-11",
-    "quote": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery. The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-    "tag": "Supply forecast cut",
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "date": "2026-12-17",
+    "quote": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "tag": "Escalation",
     "verified": "publisher feed",
-    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-    "standfirst": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html#:~:text=IEA%20dims%20hopes%20for%20a%202027%20oil%20supply%20rebound%20as%20tanker%20attacks%20threaten%20recovery"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-    "date": "2026-12-11",
-    "quote": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue. A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-    "tag": "Escalation risk",
-    "verified": "publisher feed",
-    "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "standfirst": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-    "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html#:~:text=U.S.%20naval%20blockade%20against%20Iran%20could%20trigger%20escalation%20as%20Tehran%20runs%20out%20of%20oil%20revenue"
+    "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html#:~:text=Oil%20prices%20surge%204%25%20as%20Iran%20escalates%20attacks%20on%20Middle%20East%20tankers"
    },
    {
     "source": "CNBC Economy",
@@ -1721,19 +1630,16 @@
     "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html#:~:text=Oil%20gains%20more%20than%205%25%20this%20week%20as%20Iranian%20tanker%20attacks%20spread%20beyond%20Strait%20of%20Hormuz"
    },
    {
-    "source": "BBC Business",
-    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-    "date": "2026-12-11",
-    "quote": "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies. […] The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister. […] Despite the fall, oil still remains above the level of about $72 it stood at before the war began.",
-    "tag": "De-escalation hopes",
-    "verified": "page text",
-    "pieces": [
-     "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies.",
-     "The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister.",
-     "Despite the fall, oil still remains above the level of about $72 it stood at before the war began."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#:~:text=Oil%20prices%20have%20fallen%20sharply%20to%20their,it%20stood%20at%20before%20the%20war%20began."
+    "source": "CNBC Economy",
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "date": "2026-12-17",
+    "quote": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html#:~:text=Oil%20prices%20surge%204%25%20as%20Iran%20escalates%20attacks%20on%20Middle%20East%20tankers"
    },
    {
     "source": "Carbon Brief",

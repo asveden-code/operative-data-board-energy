@@ -1,10 +1,19 @@
 {
- "generated_at": "2026-12-25T16:33Z",
+ "generated_at": "2026-12-27T08:49Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
  },
  "articles": [
+  {
+   "source": "The Economist",
+   "title": "Kenya joins a burgeoning club of African oil producers",
+   "url": "https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers",
+   "date": "2026-12-26",
+   "standfirst": "The move could help its economy in the long term",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only (site refuses automated readers)"
+  },
   {
    "source": "BBC Business",
    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
@@ -20,7 +29,7 @@
     "But at least they will be able to relax in their wood-fired hot tub as they enjoy the festive period.",
     "They describe a turkey dinner with all the trimmings as too energy and labour-intensive, so have their favourite steak pie for lunch, while children Elsa, 12, and Billy, nine, opt for a prawn ring.",
     "One of the first jobs of Christmas morning is making a fire to heat the hot tub for the children",
-    "\"All the presents are second hand, from Vinted and charity shops,\" said Matthew, 49.",
+    "\"All the presents are second-hand, from Vinted and charity shops,\" said Matthew, 49.",
     "\"There's so much out there, I can't believe charity shops turn away books and DVDs because nobody wants them.",
     "\"We are trying to inspire a fascination with books, It's better than being obsessed with their phones.\"",
     "Matthew said there would be \"very little tradition\" at their home near Newport, Pembrokeshire.",
@@ -56,7 +65,7 @@
     "The children have grown up in beautiful countryside",
     "Charis admitted they're always keeping an eye on the forecast: \"When we've got really sunny days coming up we can put the washing machine on.",
     "\"It's quite simple to work around those types of challenges.\"",
-    "She said they had had moments of thinking \"are we doing the right thing?\" but added that the thought of moving back to a conventional way of living would be \"stressful\" given the current energy crisis.",
+    "She said they had had moments of thinking \"are we doing the right thing?\", but added that the thought of moving back to a conventional way of living would be \"stressful\" given the current energy crisis.",
     "Despite those fleeting moments of doubt, the family seem set to have many more Christmases in their dream off-grid home.",
     "\"The cost of all of those bills we'd have to deal with all of that,\" Charis said.",
     "\"And I mean, it's stressful thinking about it just for other people and you don't know what your bills are going to do from year to year.",
@@ -107,6 +116,15 @@
    "text_access": "full article text"
   },
   {
+   "source": "CNBC Economy",
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "date": "2026-12-24",
+   "standfirst": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
    "source": "The Economist",
    "title": "How Iraq’s new strongman is gaining from America’s war with Iran",
    "url": "https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran",
@@ -135,6 +153,24 @@
     "The IfG will bring together influential speakers and experts to explore the key questions for government in 2027."
    ],
    "text_access": "full article text"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+   "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+   "date": "2026-12-23",
+   "standfirst": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "date": "2026-12-23",
+   "standfirst": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
   },
   {
    "source": "BBC Business",
@@ -250,6 +286,15 @@
    "text_access": "full article text"
   },
   {
+   "source": "CNBC Economy",
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "date": "2026-12-22",
+   "standfirst": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
    "source": "Energy UK",
    "title": "How customers can get additional energy support this winter",
    "url": "https://www.energy-uk.org.uk/news/how-customers-can-get-additional-energy-support-this-winter/",
@@ -280,6 +325,51 @@
     "You can find more information in our Privacy and cookies and Privacy and cookies."
    ],
    "text_access": "full article text"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "date": "2026-12-21",
+   "standfirst": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "date": "2026-12-21",
+   "standfirst": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "date": "2026-12-20",
+   "standfirst": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "date": "2026-12-20",
+   "standfirst": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "date": "2026-12-19",
+   "standfirst": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
   },
   {
    "source": "Carbon Brief",
@@ -503,6 +593,33 @@
    "text_access": "full article text"
   },
   {
+   "source": "CNBC Economy",
+   "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "date": "2026-12-18",
+   "standfirst": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "date": "2026-12-18",
+   "standfirst": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "date": "2026-12-18",
+   "standfirst": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
    "source": "The Economist",
    "title": "Will there be blackouts in Britain this winter?",
    "url": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter",
@@ -697,6 +814,15 @@
    "text_access": "full article text"
   },
   {
+   "source": "CNBC Economy",
+   "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "date": "2026-12-17",
+   "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
    "source": "The Economist",
    "title": "Britain, inventor of the licence fee, abandons it to fund the BBC",
    "url": "https://www.economist.com/britain/2026/12/16/britain-inventor-of-the-licence-fee-abandons-it-to-fund-the-bbc",
@@ -845,6 +971,15 @@
     "Top of the Charts weekend-reading email Event invitations Resolution Foundation Substack New publication emails Resolution Ventures newsletter"
    ],
    "text_access": "full article text"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "date": "2026-12-16",
+   "standfirst": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
   },
   {
    "source": "Carbon Brief",
@@ -1007,6 +1142,33 @@
    "text_access": "full article text"
   },
   {
+   "source": "CNBC Economy",
+   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "date": "2026-12-15",
+   "standfirst": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "date": "2026-12-15",
+   "standfirst": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "date": "2026-12-15",
+   "standfirst": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
    "source": "The Economist",
    "title": "Why Muhammad bin Salman is keeping his head down",
    "url": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-keeping-his-head-down",
@@ -1165,6 +1327,78 @@
     "Learn more about this report or how our team could support you:"
    ],
    "text_access": "full article text"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "date": "2026-12-14",
+   "standfirst": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+   "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+   "date": "2026-12-14",
+   "standfirst": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+   "date": "2026-12-14",
+   "standfirst": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "date": "2026-12-14",
+   "standfirst": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "date": "2026-12-14",
+   "standfirst": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "date": "2026-12-13",
+   "standfirst": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "date": "2026-12-13",
+   "standfirst": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "date": "2026-12-13",
+   "standfirst": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
   },
   {
    "source": "Carbon Brief",
@@ -2284,6 +2518,75 @@
    "text_access": "full article text"
   },
   {
+   "source": "Bruegel",
+   "title": "Meeting the growing global demand for sustainable aviation fuels",
+   "url": "https://www.bruegel.org/analysis/meeting-growing-global-demand-sustainable-aviation-fuels",
+   "date": "2026-11-26",
+   "standfirst": "",
+   "paragraphs": [
+    "This is the second of a series of Bruegel-Rhodium Group briefings to compare clean tech deployment and manufacturing trends across Europe, the United States and China. Find the first part of the series here.",
+    "Click here to access the European clean tech tracker dataset.",
+    "Financial support from the European Climate Foundation is gratefully acknowledged. Responsibility for the information and views set out in this briefing lies with the authors.",
+    "Conflict in the Middle East and the disruption it is causing to oil shipments and refining have, among other things, pushed up jet fuel prices, renewing interest in alternatives, particularly sustainable aviation fuels (SAF). These fuels could in principle reduce aviation’s dependence on oil and its associated emissions. Aviation accounted for about 2 percent of global greenhouse gas emissions in 2024 (Mobir et al, 2026), with 40 percent of the sector’s emissions coming from long-haul flights, though they make up for just 5 percent of flights worldwide (Teoh et al, 2024).",
+    "SAF is the main alternative to fossil jet fuel, especially for long-haul routes1. Its feedstocks are biomass, waste or captured carbon dioxide rather than fossil energy sources. Burning SAF still generates emissions, but from feedstocks that have recently absorbed carbon from the atmosphere, which can substantially reduce lifecycle emissions. SAF can be blended with conventional jet fuel.",
+    "A growing number of governments require, or plan to require, rising shares of SAF use at airports and for regional flights, although questions remain about its cost and environmental impact. SAF production has risen significantly, but it still made up only 0.6 percent of global jet fuel consumed in 2025. Even at this early stage, the global SAF market is valued at more than €4 billion2.",
+    "Here, we present data on investment in SAF production facilities worldwide, showing that investment grew rapidly between 2018 and 2024 before slowing. Four-fifths of present production capacity has been built since 2018. Unlike other clean technologies, production is spread out geographically. However, it is concentrated on one technology route (hydroprocessed esters and fatty acids, HEFA), future growth of which may be constrained by limited waste oil and fat feedstock availability. Further growth will require other production pathways to reach commercial maturity.",
+    "In 2025, SAF supplied 0.6 percent of global aviation fuel demand, up from 0.1 percent in 2021 (Figure 1). The International Air Transport Association (IATA) projects that SAF will continue to grow in 2026, reaching 2.4 million tonnes of production, roughly 0.8 percent of global jet fuel production3. Government requirements and voluntary commitments drive almost all this growth in demand, as SAF costs an estimated two to five times more than conventional jet fuel (EASA, 2026a)4.",
+    "Figure 1: Global sustainable aviation fuel production, million tonnes (Mt)",
+    "Source: Bruegel and Rhodium Group based on IATA factsheet of June 2026, ‘Sustainable Aviation Fuels (SAF)’, https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet-sustainable-aviation-fuels/.",
+    "The European Union has the strictest SAF obligations. The EU ReFuelEU Aviation regulation (Regulation (EU) 2023/2405), which also applies in Switzerland and Norway, requires fuel suppliers to increase the share of SAF delivered to airports from 2 percent of all aviation fuel in 2025 to 6 percent in 2030 and 70 percent in 2050, with a sub-target of 5 percent for synthetic SAF (produced from hydrogen and captured carbon dioxide) by 2035. The EU exceeded its 2025 target, at a SAF share of 2.79 percent (EASA, 2026b). The EU also allocates free carbon allowances, tradable via the EU emissions trading system, to airlines to cover part of the price difference between SAF and conventional jet fuel. The United Kingdom has similar rising minimum shares for SAF, high penalties for non-compliance and price guarantees for domestic production. Japan, South Korea, Brazil and Singapore are all debating or introducing SAF obligations5.",
+    "The United States and China have no requirements. Instead, the US supports production through tax credits that run until 2029, although the maximum credit for SAF fell by more than 40 percent in 2026. To qualify, feedstocks must originate in North America6. In China, adoption and certification are voluntary7.",
+    "SAF investment has grown, but technology rollout remains slow",
+    "Global SAF investment has grown rapidly since 2018. A total of $22 billion has been invested across 240 projects tracked by the Clean Investment Monitor8. To measure ongoing investment in SAF production (Figure 2), we spread investment values evenly over the duration of facility construction. Actual annual investments grew from $150 million in 2018 to nearly $5 billion at a peak in 2024, but slowed in 2025.",
+    "Source: Bruegel and Rhodium Group based on the Clean Investment Monitor. Note: total facility capex, including co-produced renewable diesel, spread over construction periods; operating and under-construction projects only.",
+    "While investment has slowed, new SAF production projects continued to be announced in the first half of 2026, representing over two million tonnes of annual SAF capacity in Brazil, the US, the UK, Belgium, Denmark and France. Existing production capacity is substantially underutilised, with 1.9 Mt produced in 2025 compared to 7.3 Mt of capacity (our estimate). Many plants can switch output from SAF to renewable diesel and favour the latter because road transport policy makes it more profitable. This weakens the current investment case for new projects.",
+    "SAF production is concentrated in the US, China and Europe, each accounting for about a quarter (1.6-1.9 million tonnes) of operational global capacity. Most of the remaining capacity is in the rest of Asia. Planned projects could spread production further, particularly to Brazil, Canada, Australia and Oman.",
+    "Figure 3: SAF production capacity by geography and project status, million tonnes of SAF",
+    "Source: Bruegel and Rhodium Group based on Rhodium Clean Investment Monitor. Note: assumes 40 percent production of SAF from flexible HEFA facilities, where the split between SAF and renewable diesel or other clean fuels is not specified. Excludes speculative/intended facilities, feasibility studies and cancelled facilities.",
+    "About 2.5 million tonnes in additional SAF production capacity is expected from projects that were under construction as of the second quarter of 2026. The largest share of capacity under construction – about 850,000 tonnes – is in China, followed by Brazil (370,000 tonnes). Europe has 250,000 tonnes currently under construction from projects in Germany, Portugal, Romania and Spain. An additional 115,000 tonnes is expected from five projects currently under construction in the US.",
+    "The outlook for SAF production is significantly more geographically diversified than for solar panels, wind turbines and batteries manufacturing, for which China’s share is greater than 75 percent and as high as 90 percent (Figure 3). By contrast, China accounts for only 16 percent of SAF capacity, when under-construction and announced projects are accounted for. The US and Europe would be home to the largest shares of SAF production capacity, 32 percent and 22 percent, respectively. However, SAF production relies upon feedstock supply, and in this respect, concentration risks might still develop. For example, in 2025, 85 percent of EU SAF feedstocks originated outside the EU, with China accounting for 61 percent of the total (EASA, 2026b).",
+    "Figure 4: Regional distribution of global production capacity, including planned capacity",
+    "Source: Bruegel and Rhodium Group based on Rhodium Clean Investment Monitor. Note: the figure includes capacities that are operational, under construction and announced.",
+    "While SAF production is geographically diverse, it is technologically concentrated. Almost all (95 percent) of operational and under-construction SAF capacity globally uses the hydroprocessed esters and fatty acids (HEFA) route, which converts oils and fats, mainly used cooking oil and animal fats, into jet fuel (Figure 5).",
+    "Figure 5: Global SAF production capacity by technology and status",
+    "HEFA-based production can grow further, but ultimately the supply of used oils and fats is limited. Projections suggest that meeting global SAF targets for 2030 would require at least twice as much used cooking oil than can be collected in the US, Europe and China combined9. In Europe, planned HEFA-based SAF capacity of 3.9 million tonnes by 2035 is roughly twice what estimated regional feedstocks could supply (SkyNRG and ICF, 2026). Better collection can increase waste supply but will still hit limits (IATA, 2025).",
+    "For SAF to grow further, pathways that use other feedstocks will need to develop (Figure 5). Alcohol-to-jet (AtJ) converts alcohols such as ethanol into jet fuel. A first commercial-scale plant in the US began production in 202510. Ethanol supply chains are already well established for biofuel for road transport. Production using biomass Fischer-Tropsch (FT) synthesis can convert agricultural and forestry residues or parts of municipal waste into jet fuel11.",
+    "Biomass-based SAF (including from waste) can reduce lifecycle greenhouse gas emissions because the carbon released during combustion was previously absorbed by plants. These lifecycle savings depend on what would otherwise happen to the feedstock and the land used to grow it12. In an extreme illustrative case, clearing a forest to grow fuel crops has disastrous biodiversity and climate consequences (Fargione et al, 2008). Certain animal fats and other biomass are already used in other markets, meaning diverting them to produce SAF would increase demand for substitutes and cause indirect land-use change and greenhouse gas emissions.",
+    "Substantial potential nevertheless remains in ‘low-risk’ wastes and residues, such as municipal organic waste and forestry residues, that can be collected sustainably, with limited competition from other uses. Taken together, maximising use of all the biomass resources available for HEFA, AtJ and biomass-FT would increase feedstock availability substantially. For example, low-risk feedstocks in the EU could support enough SAF production to meet 26 percent of the region’s jet-fuel demand by 2035 (O’Malley and Baldino, 2024).",
+    "Environmental and social risks make robust sustainability rules and their enforcement essential as SAF production expands. EU SAF obligations, for example, exclude food- and feed-crop fuels from blending targets and require eligible biofuels to meet sustainability and lifecycle emissions-saving criteria. Reliable checks on feedstock origin are also needed to prevent virgin vegetable oils being passed off as used cooking oil (T&E, 2024, 2025).",
+    "Finally, power-to-liquid (PtL), or synthetic SAF, combines hydrogen with captured carbon dioxide. This avoids biomass feedstock constraints but is currently the most expensive route. Production requires large volumes of low-carbon electricity to produce hydrogen, which can account for two-thirds or more of production costs. Carbon dioxide can be captured from industrial sources, biogenic sources or directly from the atmosphere13. Globally, just 0.124 million tonnes of capacity is under construction (Figure 5).",
+    "Overall, future growth in SAF use and production depends on bringing alternative production technologies to commercial scale and maintaining government support to bridge the cost gap with fossil jet fuel. Across all pathways, SAF plants also produce valuable co-products including diesel, naphtha and liquefied petroleum gases. Sales of these products improve the economics of SAF production.",
+    "EASA (2026a) 2025 Aviation Fuels Reference Prices for ReFuelEU Aviation, European Union Aviation Safety Agency, available at https://www.easa.europa.eu/en/document-library/general-publications/2025-aviation-fuels-reference-prices-refueleu-aviation",
+    "EASA (2026b) ReFuelEU Aviation Annual Technical Report 2026: 2025 in review, European Union Aviation Safety Agency, available at https://www.easa.europa.eu/en/document-library/general-publications/refueleu-aviation-annual-technical-report-2026",
+    "Fargione, J., J. Hill, D. Tilman, S. Polasky and P. Hawthorne (2008) ‘Land Clearing and the Biofuel Carbon Debt’, Science 319(5867): 1235-1238, available at https://doi.org/10.1126/science.1152747",
+    "IATA (2025) Global Feedstock Assessment for SAF Production: Outlook to 2050, International Air Transport Association, available at https://www.iata.org/globalassets/iata/publications/sustainability/global-feedstock-assessment-for-saf-production-outlook-to-2050.pdf",
+    "Mobir, M., S. Movalia, H. Pitt, A. Rivera, E. Rutkowski and K. Larsen (2026) Rhodium Climate Outlook 2026: Probabilistic Global Emissions and Energy Baseline Projections, Rhodium Group, available at https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2026",
+    "Mukhopadhaya, J. and B. Graver (2022) Performance analysis of regional electric aircraft, White Paper, International Council on Clean Transportation, available at https://theicct.org/wp-content/uploads/2022/07/global-aviation-performance-analysis-regional-electric-aircraft-jul22-1.pdf-1.pdf",
+    "O’Malley, J. and C. Baldino (2024) ‘Availability of biomass feedstocks in the European Union to meet the 2035 ReFuelEU Aviation SAF target’, Research Brief, International Council on Clean Transportation, available at https://theicct.org/publication/low-risk-biomass-feedstocks-eu-refueleu-aug24/",
+    "SkyNRG and ICF (2026) Sustainable Aviation Fuel Market Outlook 2026, SkyNRG, available at https://skynrg.com/saf-market-outlook-2026/",
+    "T&E (2023) ‘Pigs do fly! Growing demand for animal fats biofuels to power Europe’s transport system raises concerns over climate impacts and potential fraud’, Briefing, Transport & Environment, available at https://uploads.transportenvironment.org/production/files/202304_Animal_fats_briefing_TE_2024-04-29-153801_lrqe.pdf",
+    "T&E (2024) ‘Unknown Cooking Oil: High hopes on limited and suspicious materials’, Briefing, Transport & Environment, available at https://transportenvironment.org/uploads/files/202406_UCO_trade_briefing-2.pdf",
+    "T&E (2025) Palm oil in disguise? How recent import trends of palm residues raise concerns over a key feedstock for biofuels, Transport & Environment, available at https://uploads.transportenvironment.org/production/files/202504_POME_fraud_Report.pdf",
+    "Teoh, R., Z. Engberg, M. Shapiro, L. Dray and M.E.J. Stettler (2024) ‘The high-resolution Global Aviation emissions Inventory based on ADS-B (GAIA) for 2019–2021’, Atmospheric Chemistry and Physics 24(1): 725-744, available at https://doi.org/10.5194/acp-24-725-2024",
+    "This tracker provides an overview of the main innovation, manufacturing and deployment trends in clean tech in Europe",
+    "EU electrification has stalled near 23% for a decade despite cleaner power, making relative electricity prices, upfront costs and grid access key",
+    "Manufacturers are developing electric aircraft, but these face energy-density constraints. Today’s best batteries store about fifty times less energy per kilogramme than jet fuel, so electric aircraft are expected to remain limited to short routes for the foreseeable future (Mukhopadhaya and Graver, 2022).",
+    "1.9 million tonnes of SAF sold globally, assuming an index price of €1,950 per tonne in 2025 (EASA, 2026a). SAF prices have increased in 2026; Jade Patterson, ‘Sustainable Aviation Fuel Price Outlook: Leveling Off’, BloombergNEF, 16 July 2026, https://about.bnef.com/insights/clean-energy/sustainable-aviation-fuel-price-outlook-leveling-off/.",
+    "See IATA media briefing of 6 June 2026, ‘SAF and Net Zero Updates’, https://www.iata.org/en/iata-repository/pressroom/presentations/media-briefing-saf-and-net-zero-updates-agm-2026/.",
+    "In Europe, jet fuel has averaged $1,404/tonne since the closure of the Strait of Hormuz in early 2026, while SAF prices averaged $2,830 per tonne in the second quarter of 2026 (see footnote 2). In 2026, synthetic SAF contracts (for delivery in 2026-2028) averaged about €4,400 per tonne, roughly 3.6 times the 2026 kerosene price; see OFI, ‘Global SAF prices surge by 10%’, 7 August 2026, https://www.ofimagazine.com/news/global-saf-prices-surge-by-10.",
+    "See for example Dipam Gandhi, ‘Global SAF Blending Mandates & Emerging Policies’, NoviqTech, 18 June 2026, https://noviqtech.com/articles/global-saf-blending-mandates-emerging-policies.",
+    "Nik Pavlenko, ‘A policy post-mortem: The curious case of the IRA’s sustainable aviation fuel tax credits’, ICCT Blog, 25 March 2026, https://theicct.org/the-curious-case-of-the-iras-sustainable-aviation-fuel-tax-credits-mar26/; and US Internal Revenue Service proposed rule of 4 February 2026, ‘Section 45Z Clean Fuel Production Credit’, https://www.federalregister.gov/documents/2026/02/04/2026-02246/section-45z-clean-fuel-production-credit.",
+    "Mia Pei and Oceana Zhou, ‘China focused on voluntary SAF markets over demand mandates: CAAC research body official’, S&P Global, 16 July 2026, https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/071626-china-focuses-on-building-voluntary-demand-for-saf-over-issuing-mandates.",
+    "See the Rhodium Group Clean Investment Monitor, https://www.cleaninvestmentmonitor.org/.",
+    "Assuming targets were met only with used cooking oil. See Transport & Environment press release of 18 June 2024, ‘European and US used cooking oil demand increasingly unsustainable – analysis’, https://www.transportenvironment.org/articles/european-and-us-used-cooking-oil-demand-increasingly-unsustainable-analysis.",
+    "See LanzaJet press release of 13 November 2025, ‘LanzaJet Makes History as the World’s First to Produce Jet Fuel from Ethanol at Commercial-Scale Plant Delivering the Next Generation Fuel Solution for Aviation’, https://www.lanzajet.com/news-insights/lanzajet-makes-history.",
+    "See ETIP Bioenergy factsheet of 2021, ‘Fischer-Tropsch synthesis’, https://new.etipbioenergy.eu/wp-content/uploads/2024/08/ETIP_B_Factsheet_FT_R1.pdf.",
+    "See International Institute for Applied Systems Analysis press release of 22 July 2024, ‘Are sustainable aviation fuels truly sustainable?’ https://iiasa.ac.at/news/jul-2024/are-sustainable-aviation-fuels-truly-sustainable.",
+    "Reusing carbon from industrial emissions delays rather than prevents its release into the atmosphere, whereas using carbon from the atmosphere or biomass can bring lifecycle emissions close to zero. The EU allows captured fossil industrial CO₂ under the ReFuelEU Aviation requirements only until 2036 (from power) and 2041 (from industry) (Regulation (EU) 2023/1185), ultimately forcing a shift to biogenic or atmospheric carbon."
+   ],
+   "text_access": "full article text"
+  },
+  {
    "source": "Energy UK",
    "title": "Energy UK responds to Ofgem’s latest price cap",
    "url": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-ofgems-latest-price-cap/",
@@ -3074,366 +3377,6 @@
     "Today’s Budget measures do not attempt to place the debt-to-GDP ratio on a sustained downward path in the medium term. Difficult decisions have, once again, been deferred, leaving the integrity of public finances contingent on good fortune. But hoping for the best is not a credible basis for managing the public finances. This approach leaves the UK government more exposed to renewed market scrutiny in the months ahead.",
     "The longer the Chancellor delays the necessary adjustment, the larger, and more difficult, these adjustments will be.",
     "The intersection of migration policy, public opinions and economic reality has become one of the most pressing challenges for successive UK governments. A challenging labour market and falling net migration have exposed…"
-   ],
-   "text_access": "full article text"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-   "date": "2026-12-24",
-   "standfirst": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Trump says 'no immediate plan' for new military action against Iran",
-   "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-   "date": "2026-12-23",
-   "standfirst": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "date": "2026-12-22",
-   "standfirst": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-   "date": "2026-12-21",
-   "standfirst": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "date": "2026-12-21",
-   "standfirst": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-   "date": "2026-12-20",
-   "standfirst": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "date": "2026-12-20",
-   "standfirst": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-   "date": "2026-12-19",
-   "standfirst": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "date": "2026-12-18",
-   "standfirst": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "date": "2026-12-17",
-   "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "date": "2026-12-18",
-   "standfirst": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-   "date": "2026-12-15",
-   "standfirst": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-   "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-   "date": "2026-12-15",
-   "standfirst": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-   "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-   "date": "2026-12-14",
-   "standfirst": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-   "date": "2026-12-14",
-   "standfirst": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-   "date": "2026-12-14",
-   "standfirst": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-   "date": "2026-12-14",
-   "standfirst": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "date": "2026-12-13",
-   "standfirst": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-   "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-   "date": "2026-12-13",
-   "standfirst": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-   "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-   "date": "2026-12-12",
-   "standfirst": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "date": "2026-12-11",
-   "standfirst": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-   "date": "2026-12-11",
-   "standfirst": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-   "date": "2026-12-11",
-   "standfirst": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "date": "2026-12-11",
-   "standfirst": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-   "date": "2026-12-16",
-   "standfirst": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "Bruegel",
-   "title": "Meeting the growing global demand for sustainable aviation fuels",
-   "url": "https://www.bruegel.org/analysis/meeting-growing-global-demand-sustainable-aviation-fuels",
-   "date": "2026-11-26",
-   "standfirst": "Sustainable aviation fuel is relatively low emission, but a range of production technologies is needed to prevent current feedstocks from running out",
-   "paragraphs": [
-    "This is the second of a series of Bruegel-Rhodium Group briefings to compare clean tech deployment and manufacturing trends across Europe, the United States and China. Find the first part of the series here.",
-    "Click here to access the European clean tech tracker dataset.",
-    "Financial support from the European Climate Foundation is gratefully acknowledged. Responsibility for the information and views set out in this briefing lies with the authors.",
-    "Conflict in the Middle East and the disruption it is causing to oil shipments and refining have, among other things, pushed up jet fuel prices, renewing interest in alternatives, particularly sustainable aviation fuels (SAF). These fuels could in principle reduce aviation’s dependence on oil and its associated emissions. Aviation accounted for about 2 percent of global greenhouse gas emissions in 2024 (Mobir et al, 2026), with 40 percent of the sector’s emissions coming from long-haul flights, though they make up for just 5 percent of flights worldwide (Teoh et al, 2024).",
-    "SAF is the main alternative to fossil jet fuel, especially for long-haul routes1. Its feedstocks are biomass, waste or captured carbon dioxide rather than fossil energy sources. Burning SAF still generates emissions, but from feedstocks that have recently absorbed carbon from the atmosphere, which can substantially reduce lifecycle emissions. SAF can be blended with conventional jet fuel.",
-    "A growing number of governments require, or plan to require, rising shares of SAF use at airports and for regional flights, although questions remain about its cost and environmental impact. SAF production has risen significantly, but it still made up only 0.6 percent of global jet fuel consumed in 2025. Even at this early stage, the global SAF market is valued at more than €4 billion2.",
-    "Here, we present data on investment in SAF production facilities worldwide, showing that investment grew rapidly between 2018 and 2024 before slowing. Four-fifths of present production capacity has been built since 2018. Unlike other clean technologies, production is spread out geographically. However, it is concentrated on one technology route (hydroprocessed esters and fatty acids, HEFA), future growth of which may be constrained by limited waste oil and fat feedstock availability. Further growth will require other production pathways to reach commercial maturity.",
-    "In 2025, SAF supplied 0.6 percent of global aviation fuel demand, up from 0.1 percent in 2021 (Figure 1). The International Air Transport Association (IATA) projects that SAF will continue to grow in 2026, reaching 2.4 million tonnes of production, roughly 0.8 percent of global jet fuel production3. Government requirements and voluntary commitments drive almost all this growth in demand, as SAF costs an estimated two to five times more than conventional jet fuel (EASA, 2026a)4.",
-    "Figure 1: Global sustainable aviation fuel production, million tonnes (Mt)",
-    "Source: Bruegel and Rhodium Group based on IATA factsheet of June 2026, ‘Sustainable Aviation Fuels (SAF)’, https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet-sustainable-aviation-fuels/.",
-    "The European Union has the strictest SAF obligations. The EU ReFuelEU Aviation regulation (Regulation (EU) 2023/2405), which also applies in Switzerland and Norway, requires fuel suppliers to increase the share of SAF delivered to airports from 2 percent of all aviation fuel in 2025 to 6 percent in 2030 and 70 percent in 2050, with a sub-target of 5 percent for synthetic SAF (produced from hydrogen and captured carbon dioxide) by 2035. The EU exceeded its 2025 target, at a SAF share of 2.79 percent (EASA, 2026b). The EU also allocates free carbon allowances, tradable via the EU emissions trading system, to airlines to cover part of the price difference between SAF and conventional jet fuel. The United Kingdom has similar rising minimum shares for SAF, high penalties for non-compliance and price guarantees for domestic production. Japan, South Korea, Brazil and Singapore are all debating or introducing SAF obligations5.",
-    "The United States and China have no requirements. Instead, the US supports production through tax credits that run until 2029, although the maximum credit for SAF fell by more than 40 percent in 2026. To qualify, feedstocks must originate in North America6. In China, adoption and certification are voluntary7.",
-    "SAF investment has grown, but technology rollout remains slow",
-    "Global SAF investment has grown rapidly since 2018. A total of $22 billion has been invested across 240 projects tracked by the Clean Investment Monitor8. To measure ongoing investment in SAF production (Figure 2), we spread investment values evenly over the duration of facility construction. Actual annual investments grew from $150 million in 2018 to nearly $5 billion at a peak in 2024, but slowed in 2025.",
-    "Source: Bruegel and Rhodium Group based on the Clean Investment Monitor. Note: total facility capex, including co-produced renewable diesel, spread over construction periods; operating and under-construction projects only.",
-    "While investment has slowed, new SAF production projects continued to be announced in the first half of 2026, representing over two million tonnes of annual SAF capacity in Brazil, the US, the UK, Belgium, Denmark and France. Existing production capacity is substantially underutilised, with 1.9 Mt produced in 2025 compared to 7.3 Mt of capacity (our estimate). Many plants can switch output from SAF to renewable diesel and favour the latter because road transport policy makes it more profitable. This weakens the current investment case for new projects.",
-    "SAF production is concentrated in the US, China and Europe, each accounting for about a quarter (1.6-1.9 million tonnes) of operational global capacity. Most of the remaining capacity is in the rest of Asia. Planned projects could spread production further, particularly to Brazil, Canada, Australia and Oman.",
-    "Figure 3: SAF production capacity by geography and project status, million tonnes of SAF",
-    "Source: Bruegel and Rhodium Group based on Rhodium Clean Investment Monitor. Note: assumes 40 percent production of SAF from flexible HEFA facilities, where the split between SAF and renewable diesel or other clean fuels is not specified. Excludes speculative/intended facilities, feasibility studies and cancelled facilities.",
-    "About 2.5 million tonnes in additional SAF production capacity is expected from projects that were under construction as of the second quarter of 2026. The largest share of capacity under construction – about 850,000 tonnes – is in China, followed by Brazil (370,000 tonnes). Europe has 250,000 tonnes currently under construction from projects in Germany, Portugal, Romania and Spain. An additional 115,000 tonnes is expected from five projects currently under construction in the US.",
-    "The outlook for SAF production is significantly more geographically diversified than for solar panels, wind turbines and batteries manufacturing, for which China’s share is greater than 75 percent and as high as 90 percent (Figure 3). By contrast, China accounts for only 16 percent of SAF capacity, when under-construction and announced projects are accounted for. The US and Europe would be home to the largest shares of SAF production capacity, 32 percent and 22 percent, respectively. However, SAF production relies upon feedstock supply, and in this respect, concentration risks might still develop. For example, in 2025, 85 percent of EU SAF feedstocks originated outside the EU, with China accounting for 61 percent of the total (EASA, 2026b).",
-    "Figure 4: Regional distribution of global production capacity, including planned capacity",
-    "Source: Bruegel and Rhodium Group based on Rhodium Clean Investment Monitor. Note: the figure includes capacities that are operational, under construction and announced.",
-    "While SAF production is geographically diverse, it is technologically concentrated. Almost all (95 percent) of operational and under-construction SAF capacity globally uses the hydroprocessed esters and fatty acids (HEFA) route, which converts oils and fats, mainly used cooking oil and animal fats, into jet fuel (Figure 5).",
-    "Figure 5: Global SAF production capacity by technology and status",
-    "HEFA-based production can grow further, but ultimately the supply of used oils and fats is limited. Projections suggest that meeting global SAF targets for 2030 would require at least twice as much used cooking oil than can be collected in the US, Europe and China combined9. In Europe, planned HEFA-based SAF capacity of 3.9 million tonnes by 2035 is roughly twice what estimated regional feedstocks could supply (SkyNRG and ICF, 2026). Better collection can increase waste supply but will still hit limits (IATA, 2025).",
-    "For SAF to grow further, pathways that use other feedstocks will need to develop (Figure 5). Alcohol-to-jet (AtJ) converts alcohols such as ethanol into jet fuel. A first commercial-scale plant in the US began production in 202510. Ethanol supply chains are already well established for biofuel for road transport. Production using biomass Fischer-Tropsch (FT) synthesis can convert agricultural and forestry residues or parts of municipal waste into jet fuel11.",
-    "Biomass-based SAF (including from waste) can reduce lifecycle greenhouse gas emissions because the carbon released during combustion was previously absorbed by plants. These lifecycle savings depend on what would otherwise happen to the feedstock and the land used to grow it12. In an extreme illustrative case, clearing a forest to grow fuel crops has disastrous biodiversity and climate consequences (Fargione et al, 2008). Certain animal fats and other biomass are already used in other markets, meaning diverting them to produce SAF would increase demand for substitutes and cause indirect land-use change and greenhouse gas emissions.",
-    "Substantial potential nevertheless remains in ‘low-risk’ wastes and residues, such as municipal organic waste and forestry residues, that can be collected sustainably, with limited competition from other uses. Taken together, maximising use of all the biomass resources available for HEFA, AtJ and biomass-FT would increase feedstock availability substantially. For example, low-risk feedstocks in the EU could support enough SAF production to meet 26 percent of the region’s jet-fuel demand by 2035 (O’Malley and Baldino, 2024).",
-    "Environmental and social risks make robust sustainability rules and their enforcement essential as SAF production expands. EU SAF obligations, for example, exclude food- and feed-crop fuels from blending targets and require eligible biofuels to meet sustainability and lifecycle emissions-saving criteria. Reliable checks on feedstock origin are also needed to prevent virgin vegetable oils being passed off as used cooking oil (T&E, 2024, 2025).",
-    "Finally, power-to-liquid (PtL), or synthetic SAF, combines hydrogen with captured carbon dioxide. This avoids biomass feedstock constraints but is currently the most expensive route. Production requires large volumes of low-carbon electricity to produce hydrogen, which can account for two-thirds or more of production costs. Carbon dioxide can be captured from industrial sources, biogenic sources or directly from the atmosphere13. Globally, just 0.124 million tonnes of capacity is under construction (Figure 5).",
-    "Overall, future growth in SAF use and production depends on bringing alternative production technologies to commercial scale and maintaining government support to bridge the cost gap with fossil jet fuel. Across all pathways, SAF plants also produce valuable co-products including diesel, naphtha and liquefied petroleum gases. Sales of these products improve the economics of SAF production.",
-    "EASA (2026a) 2025 Aviation Fuels Reference Prices for ReFuelEU Aviation, European Union Aviation Safety Agency, available at https://www.easa.europa.eu/en/document-library/general-publications/2025-aviation-fuels-reference-prices-refueleu-aviation",
-    "EASA (2026b) ReFuelEU Aviation Annual Technical Report 2026: 2025 in review, European Union Aviation Safety Agency, available at https://www.easa.europa.eu/en/document-library/general-publications/refueleu-aviation-annual-technical-report-2026",
-    "Fargione, J., J. Hill, D. Tilman, S. Polasky and P. Hawthorne (2008) ‘Land Clearing and the Biofuel Carbon Debt’, Science 319(5867): 1235-1238, available at https://doi.org/10.1126/science.1152747",
-    "IATA (2025) Global Feedstock Assessment for SAF Production: Outlook to 2050, International Air Transport Association, available at https://www.iata.org/globalassets/iata/publications/sustainability/global-feedstock-assessment-for-saf-production-outlook-to-2050.pdf",
-    "Mobir, M., S. Movalia, H. Pitt, A. Rivera, E. Rutkowski and K. Larsen (2026) Rhodium Climate Outlook 2026: Probabilistic Global Emissions and Energy Baseline Projections, Rhodium Group, available at https://climateoutlook.rhg.com/reports/rhodium-climate-outlook-2026",
-    "Mukhopadhaya, J. and B. Graver (2022) Performance analysis of regional electric aircraft, White Paper, International Council on Clean Transportation, available at https://theicct.org/wp-content/uploads/2022/07/global-aviation-performance-analysis-regional-electric-aircraft-jul22-1.pdf-1.pdf",
-    "O’Malley, J. and C. Baldino (2024) ‘Availability of biomass feedstocks in the European Union to meet the 2035 ReFuelEU Aviation SAF target’, Research Brief, International Council on Clean Transportation, available at https://theicct.org/publication/low-risk-biomass-feedstocks-eu-refueleu-aug24/",
-    "SkyNRG and ICF (2026) Sustainable Aviation Fuel Market Outlook 2026, SkyNRG, available at https://skynrg.com/saf-market-outlook-2026/",
-    "T&E (2023) ‘Pigs do fly! Growing demand for animal fats biofuels to power Europe’s transport system raises concerns over climate impacts and potential fraud’, Briefing, Transport & Environment, available at https://uploads.transportenvironment.org/production/files/202304_Animal_fats_briefing_TE_2024-04-29-153801_lrqe.pdf",
-    "T&E (2024) ‘Unknown Cooking Oil: High hopes on limited and suspicious materials’, Briefing, Transport & Environment, available at https://transportenvironment.org/uploads/files/202406_UCO_trade_briefing-2.pdf",
-    "T&E (2025) Palm oil in disguise? How recent import trends of palm residues raise concerns over a key feedstock for biofuels, Transport & Environment, available at https://uploads.transportenvironment.org/production/files/202504_POME_fraud_Report.pdf",
-    "Teoh, R., Z. Engberg, M. Shapiro, L. Dray and M.E.J. Stettler (2024) ‘The high-resolution Global Aviation emissions Inventory based on ADS-B (GAIA) for 2019–2021’, Atmospheric Chemistry and Physics 24(1): 725-744, available at https://doi.org/10.5194/acp-24-725-2024",
-    "This tracker provides an overview of the main innovation, manufacturing and deployment trends in clean tech in Europe",
-    "EU electrification has stalled near 23% for a decade despite cleaner power, making relative electricity prices, upfront costs and grid access key",
-    "Manufacturers are developing electric aircraft, but these face energy-density constraints. Today’s best batteries store about fifty times less energy per kilogramme than jet fuel, so electric aircraft are expected to remain limited to short routes for the foreseeable future (Mukhopadhaya and Graver, 2022).",
-    "1.9 million tonnes of SAF sold globally, assuming an index price of €1,950 per tonne in 2025 (EASA, 2026a). SAF prices have increased in 2026; Jade Patterson, ‘Sustainable Aviation Fuel Price Outlook: Leveling Off’, BloombergNEF, 16 July 2026, https://about.bnef.com/insights/clean-energy/sustainable-aviation-fuel-price-outlook-leveling-off/.",
-    "See IATA media briefing of 6 June 2026, ‘SAF and Net Zero Updates’, https://www.iata.org/en/iata-repository/pressroom/presentations/media-briefing-saf-and-net-zero-updates-agm-2026/.",
-    "In Europe, jet fuel has averaged $1,404/tonne since the closure of the Strait of Hormuz in early 2026, while SAF prices averaged $2,830 per tonne in the second quarter of 2026 (see footnote 2). In 2026, synthetic SAF contracts (for delivery in 2026-2028) averaged about €4,400 per tonne, roughly 3.6 times the 2026 kerosene price; see OFI, ‘Global SAF prices surge by 10%’, 7 August 2026, https://www.ofimagazine.com/news/global-saf-prices-surge-by-10.",
-    "See for example Dipam Gandhi, ‘Global SAF Blending Mandates & Emerging Policies’, NoviqTech, 18 June 2026, https://noviqtech.com/articles/global-saf-blending-mandates-emerging-policies.",
-    "Nik Pavlenko, ‘A policy post-mortem: The curious case of the IRA’s sustainable aviation fuel tax credits’, ICCT Blog, 25 March 2026, https://theicct.org/the-curious-case-of-the-iras-sustainable-aviation-fuel-tax-credits-mar26/; and US Internal Revenue Service proposed rule of 4 February 2026, ‘Section 45Z Clean Fuel Production Credit’, https://www.federalregister.gov/documents/2026/02/04/2026-02246/section-45z-clean-fuel-production-credit.",
-    "Mia Pei and Oceana Zhou, ‘China focused on voluntary SAF markets over demand mandates: CAAC research body official’, S&P Global, 16 July 2026, https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/071626-china-focuses-on-building-voluntary-demand-for-saf-over-issuing-mandates.",
-    "See the Rhodium Group Clean Investment Monitor, https://www.cleaninvestmentmonitor.org/.",
-    "Assuming targets were met only with used cooking oil. See Transport & Environment press release of 18 June 2024, ‘European and US used cooking oil demand increasingly unsustainable – analysis’, https://www.transportenvironment.org/articles/european-and-us-used-cooking-oil-demand-increasingly-unsustainable-analysis.",
-    "See LanzaJet press release of 13 November 2025, ‘LanzaJet Makes History as the World’s First to Produce Jet Fuel from Ethanol at Commercial-Scale Plant Delivering the Next Generation Fuel Solution for Aviation’, https://www.lanzajet.com/news-insights/lanzajet-makes-history.",
-    "See ETIP Bioenergy factsheet of 2021, ‘Fischer-Tropsch synthesis’, https://new.etipbioenergy.eu/wp-content/uploads/2024/08/ETIP_B_Factsheet_FT_R1.pdf.",
-    "See International Institute for Applied Systems Analysis press release of 22 July 2024, ‘Are sustainable aviation fuels truly sustainable?’ https://iiasa.ac.at/news/jul-2024/are-sustainable-aviation-fuels-truly-sustainable.",
-    "Reusing carbon from industrial emissions delays rather than prevents its release into the atmosphere, whereas using carbon from the atmosphere or biomass can bring lifecycle emissions close to zero. The EU allows captured fossil industrial CO₂ under the ReFuelEU Aviation requirements only until 2036 (from power) and 2041 (from industry) (Regulation (EU) 2023/1185), ultimately forcing a shift to biogenic or atmospheric carbon."
-   ],
-   "text_access": "full article text"
-  },
-  {
-   "source": "Bruegel",
-   "title": "Proposing heating efficiency standards for Europe",
-   "url": "https://www.bruegel.org/analysis/proposing-heating-efficiency-standards-europe",
-   "date": "2026-10-26",
-   "standfirst": "A new heating efficiency standard would be a sound basis for a future EU market mechanism to push heat pumps",
-   "paragraphs": [
-    "More than half of the European Union’s natural gas imports are burned to keep buildings warm, with the heating and cooling of buildings using fossil fuels responsible for 12 percent of the bloc’s greenhouse gas emissions in 20241. Both the gas import bill and emissions could be reduced if the installation of heat pumps in EU buildings were ramped up. Europe has a strong manufacturing capacity and innovation base for producing heat pumps, which are beneficial for the climate, energy security, affordability and European jobs.",
-    "However, heat pumps cost more to buy and install than gas boilers: up to five times more, depending on the country (Toleikyte et al, 2024). Because a heat pump is about three times as efficient as a boiler, it is cheaper to run only if electricity costs less than about three times as much as gas. In 2025, this cost ratio was 1.9 in France but 3.2 in Germany2, meaning the extra cost of a heat pump is recouped in about three years in France but 13 years in Germany (LCP Delta, 2025).",
-    "In July 2026, the European Commission published an Electrification Action Plan (European Commission, 2026), with a goal of making electricity cheaper relative to gas, including through tax reform. In relation to heat pumps, the Commission said it would explore a “clean heat market mechanism” to narrow “the upfront cost difference for heat pumps”. At the time of writing, no further details have been offered on how such a system might work.",
-    "In this analysis, we propose basic principles for such a scheme. We draw inspiration from the EU’s carbon dioxide emission standards for new cars, which have spurred sales of electric vehicles3. We also look at lessons from what we regard as an unsuccessful attempt by the United Kingdom to introduce a heating market mechanism and draw on a comprehensive analysis of options by Agora Energiewende (2025). We begin with a brief overview of the market for heat pumps in the EU, then discuss how to design a scheme based on the efficiency of heating appliances as a useful benchmark. Finally, we set out three arguments on the benefits of such a system.",
-    "Despite their relatively higher cost, EU sales of heat pumps have grown since 2019, reaching 28 percent of sales of water-based heating systems in 2025 (Figure 1). Sales jumped in 2022 and 2023 during the European energy crisis and have since fallen back slightly. Heat pumps make up 97 percent of heating sales in Sweden and 70 percent in Denmark. In Germany, heat pumps outsold gas boilers for the first time in 2025, comprising 48 percent of all sales4.",
-    "About half (53 percent) of Europeans heat their homes with self-contained systems, 27 percent use central heating shared by their building and 13 percent are connected to district heating networks5 (Eurostat, 2026). Across this building stock, approximately 68 million gas and 18 million oil boilers are installed, compared to around 11 million hydronic heat pumps6. Thus, about one in ten heating systems are heat pumps, many of which serve several households (in apartment blocks, for example).",
-    "Rather than generating heat – like a boiler does by burning fuel – a heat pump extracts heat from outside air and transfers it indoors for space and water heating7. This makes heat pumps remarkably efficient. One unit of electricity delivers around three units of heat. By comparison, an efficient gas or oil boiler typically delivers around 0.9 units of heat per unit of energy consumed. The heat-pump efficiency gain could cut heating bills by up to 60 percent (European Commission, 2026).",
-    "The scheme’s aim would be for the share of heat pumps in overall heating sales to increase steadily from about 30 percent today (see Figure 1). This could be achieved by setting heat pump sales quotas that tighten each year for the companies that manufacture and sell heating systems. Companies that fail to meet their quotas would be fined proportionately to how far from the target they are. Companies that sell more heat pumps than required, including companies that manufacture only heat pumps, would generate credits that can be sold to lagging firms.",
-    "In April 2025, the UK launched a Clean Heat Market Mechanism, which requires manufacturers to sell specified numbers of heat pumps relative to gas boilers, with a £500 fine for each unit below the target8. Early evidence suggests that manufacturers that sell both technologies have responded by discounting heat pumps to meet the target, rather than by purchasing credits from other manufacturers (Agora Energiewende, 2025). This suggests that an EU scheme must set ambitious targets and sufficiently high fines. If the target is not ambitious enough, demand does not increase, and the result is to shift sales away from heat-pump-only manufacturers to those that also sell boilers.",
-    "A second lesson from the UK scheme is how to define what counts towards the target. Heat pumps come in different shapes and sizes, with varying efficiencies. The UK scheme covers only hydronic heat pumps, excluding air-to-air units9. Instead of listing technologies in scope, an EU scheme should be based on appliance energy efficiency.",
-    "Heating appliances sold in the EU are already rated for energy efficiency10. These ratings could provide the basis for manufacturer-wide efficiency standards, tightened annually. More-efficient heat pumps would contribute more towards the quota than less-efficient units, while hybrid units would contribute less. Manufacturers exceeding their quotas would generate credits that can be sold to those falling short. The approach would be similar to EU vehicle emissions standards, under which annual fleet-wide carbon dioxide emissions targets are applied to carmakers11.",
-    "A complication is that heating appliances differ in their capacities and uses. While hydronic heat pumps typically provide enough heat for a whole home, air-to-air units often serve individual rooms, and multiple units can be installed in single homes. Air-to-air units are also used for cooling; excluding them, as the UK scheme does, is not appropriate. However, counting them in full would be disproportionate. A fractional credit could be applied based on rated heating capacity and estimated potential to displace fossil-fuel heating.",
-    "Boosting heat pump sales is uncontroversial as a way to cut emissions and gas imports. Heat pumps are the most cost-effective technology to decarbonise heating at scale (Rosenow, 2022). Heating efficiency standards, as proposed above, should offer three main benefits.",
-    "Most households face borrowing or spending constraints. Upfront rather than lifecycle costs weigh substantially more on decision-making when purchasing energy technologies such as solar panels or heat pumps (De Groote and Verboven, 2019; ICF, 2024).",
-    "EU policy on heat pumps focuses currently on reducing their running costs. The European Commission’s Electrification Action Plan asks countries to bring household electricity prices to no more than 2.5 times the price of gas by 2030, mainly by cutting taxes and levies on electricity (European Commission, 2026). In addition, from 2028, a carbon price will be put on fuels used for heating in the EU12. This will improve the investment case for heat pumps, though the carbon price would need to be very high in certain markets. In Germany, a carbon price of around €350 per tonne of CO2 would be needed to repay a heat pump’s extra cost within ten years13. That is more than twice the roughly €150 per tonne analysts expect by 203014.",
-    "A heating efficiency standard would complement these policies by creating a direct financial incentive for manufacturers to compete aggressively to make heat pumps more affordable. Each additional heat pump sold would help manufacturers meet their obligations and avoid fines or the cost of purchasing credits. Manufacturers could also pass some of the cost of compliance onto gas boiler sales. Over time, a larger and more predictable heat pump market should also reduce costs by providing investment certainty for production, distribution and financing models.",
-    "Household decisions on what kind of heating unit to adopt depend heavily on advice from installers. Gas boilers have been the incumbent option for decades. Shifting to heat pumps requires overcoming path dependence.",
-    "One in four heating systems in the EU is replaced only following a breakdown (Energy Systems Catapult, 2026). Heat pumps are then often not a practical alternative, not least because there is a relative shortage of specialists trained in heat pump installation (LCP Delta, 2025; HPA UK, 2024).",
-    "Boiler manufacturers incentivise installers, much as carmakers set sales targets and bonuses for their dealers. Most installers are trained and certified in academies primarily funded by boiler manufacturers (Toleikyte et al, 2024). Manufacturer loyalty schemes pay installers for each boiler fitted; Ideal Heating, for example, pays £20 to £55 per boiler registered15.",
-    "A heating efficiency standard would push manufacturers to invest in commercial loyalty schemes for efficient installations, giving installers an incentive to recommend heat pumps. Following the introduction of the UK Clean Heat Market Mechanism, manufacturer Worcester Bosch began paying installers £500 for each heat pump fitted, matching the £500 fine per missing heat pump16.",
-    "EU factories have a manufacturing capacity of 7.7 million heat pumps per year, but sold only two million units in 2024 (Volt et al, 2025). The sector employed about 80,000 people in the EU in 2023, and Europe accounts for almost half of global heat pump patent families (inventions patented in one or more countries) filed since 2000 (Bruegel, 2026). Steady demand would help European producers fill idle capacity and reduce costs.",
-    "National subsidies in Europe have boosted heat-pump take-up, but have also been stop-start. Sales of air-to-water heat pumps fell by 35 percent in Italy in 2024 when a tax credit covering up to 110 percent of renovation costs ended. Austria saw a sales dip of 17 percent in 2025 after federal grants for replacing fossil heating systems expired (EHPA, 2025a; EHPA, 2026). A clear annual trajectory would provide manufacturers with more certainty about demand.",
-    "Agora Energiewende (2025) ‘Boosting the clean heat market: a policy for guiding the transition of the EU heating industry’, Impulse, 5 February, available at https://www.agora-energiewende.org/publications/boosting-the-clean-heat-market-impulse",
-    "Bruegel (2026) ‘European Clean Tech Tracker’, Dataset, version of 30 April 2026, available at https://doi.org/10.64153/HYOM7675",
-    "De Groote, O. and F. Verboven (2019) ‘Subsidies and time discounting in new technology adoption: evidence from solar photovoltaic systems’, American Economic Review 109(6): 2137-2172, available at http://doi.org/10.1257/aer.20161343",
-    "EHPA (2025a) Pump it down: why heat pump sales dropped in 2024, European Heat Pump Association, available at https://ehpa.org/wp-content/uploads/2025/03/Pump-it-down_why-heat-pump-sales-dropped-in-2024_EHPA-2025.pdf",
-    "EHPA (2025b) European heat pump market report 2025: executive summary, European Heat Pump Association, available at https://www.ehpa.org/wp-content/uploads/2025/07/EHPA-Market-Report-2025-executive-summary.pdf",
-    "EHPA (2026) Pump it up: why heat pump sales rose in 2025, European Heat Pump Association, available at https://ehpa.org/wp-content/uploads/2026/04/20260325_Pump-it-up-why-heat-pump-sales-rose-in-2025_EHPA.pdf",
-    "Energy Systems Catapult (2026) When the heat is (not) on: helping consumers plan for and choose a heat pump when their boiler fails, available at https://es.catapult.org.uk/report/when-the-heat-is-not-on-helping-consumers-plan-for-and-choose-a-heat-pump-when-their-boiler-fails/",
-    "European Commission (2026) ‘Electrification Action Plan’, COM(2026) 595 final, available at https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026DC0595",
-    "HPA UK (2024) Projecting the future domestic heat pump workforce, Heat Pump Association UK, available at https://hpauk.org.uk/wp-content/uploads/2026/03/HPA-Projecting-the-Future-Domestic-Heat-Pump-Workforce-Report-1.pdf",
-    "ICF (2024) Impact of heat pump costs on uptake: a discrete choice experiment, Report prepared by ICF Consulting Services Limited for the UK Department for Energy Security and Net Zero Report, available at https://www.gov.uk/government/publications/impact-of-heat-pump-costs-on-uptake-a-discrete-choice-experiment--2",
-    "LCP Delta (2025) Analysis of the EU heating market, available at https://www.agora-energiewende.org/fileadmin/Projekte/2024/2024-10_EU_Clean_Heat/EU_heating_market_analysis.pdf",
-    "Rosenow, J. (2022) ‘Is heating homes with hydrogen all but a pipe dream? An evidence review’, Joule 6(10): 2225-2228, available at https://doi.org/10.1016/j.joule.2022.08.015",
-    "Toleikyte, A., J.C. Roca Reina, J. Volt, J. Carlsson, L. Lyons, A. Gasparella … S. Letout (2023) The heat pump wave: opportunities and challenges, Joint Research Centre, European Commission, available at https://publications.jrc.ec.europa.eu/repository/handle/JRC134045",
-    "Toleikyte, A., E. Lecomte, J. Volt, L. Lyons, A. Georgakaki, S. Letout ... J.C. Roca Reina (2024) Clean Energy Technology Observatory: heat pumps in the European Union – 2024 status report on technology development, trends, value chains and markets, Joint Research Centre, European Commission, available at https://dx.doi.org/10.2760/7205477",
-    "Volt, J., A. Toleikyte, J.C. Roca Reina, A. Mountraki, S. Letout, A. Georgakaki ... A. Schmitz (2025) Clean Energy Technology Observatory: heat pumps in the European Union – 2025 status report on technology development, trends, value chains and markets, Joint Research Centre, European Commission, available at https://dx.doi.org/10.2760/3976212",
-    "This tracker provides an overview of the main innovation, manufacturing and deployment trends in clean tech in Europe",
-    "Sustainable aviation fuel is relatively low emission, but a range of production technologies is needed to prevent current feedstocks from running out",
-    "EU electrification has stalled near 23% for a decade despite cleaner power, making relative electricity prices, upfront costs and grid access key",
-    "See Eurostat, ‘Greenhouse gas emissions by source sector’, https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table?lang=en.",
-    "Authors’ calculation based on Eurostat household electricity and gas prices including all taxes, average of the two halves of 2025.",
-    "Battery-electric cars reached 28 percent of new car registrations in the EU in August 2026, up from 9 percent in January 2023 (Bruegel, 2026).",
-    "See BDH press release of 1 February 2026, ‘Heizungsabsatz fällt auf niedrigsten Stand seit 15 Jahren’, https://www.bdh-industrie.de/fileadmin/user_upload/Downloads/PresseMeldungen/PM_BDH_Jahresbilanz_Heizungsabsatz_faellt_auf_niedrigsten_Stand_seit_15_Jahren_01022026d.pdf.",
-    "See Eurostat, ‘Persons living in private households by heating system used in the dwelling, household composition and degree of urbanisation’, https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHE02.",
-    "No comprehensive database of installed heating systems across European buildings exists. Our estimates are based on Toleikyte et al (2023) and the data referenced in Figure 1. The European Heat Pump Association reports that one in eight buildings in the EU has an installed heat pump. This estimate includes air-to-air units (EHPA, 2025b).",
-    "Heat pumps can also draw heat from the ground or from water, although air-source units are most common. They can also run in reverse to provide cooling.",
-    "See UK government guidance, ‘Clean Heat Market Mechanism: who it applies to, annual tasks’, https://www.gov.uk/guidance/clean-heat-market-mechanism-who-it-applies-to-annual-tasks.",
-    "Hydronic heat pumps transfer heat to water, which circulates through radiators or underfloor heating. Air-to-air heat pumps instead transfer heat directly to indoor air.",
-    "All appliance efficiencies are reported to the European Product Registry for Energy Labelling, https://eprel.ec.europa.eu/screen/home.",
-    "The standards apply to carmakers and translate into a fine of approximately €10,000 per ‘missing’ electric vehicle, given the penalty of €95 per gramme of CO2 per kilometre above the target for each car registered (Regulation (EU) 2019/631).",
-    "Under the EU’s second emissions trading system (ETS2); see European Commission, ‘ETS2: Buildings, road transport and additional sectors’, https://climate.ec.europa.eu/areas-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en.",
-    "Authors’ calculation based on LCP Delta (2025): ten-year simple payback of the extra cost of a hydronic heat pump over a condensing gas boiler, with annual heat demand of 15,000 kWh, efficiencies of 300 and 90 percent, an extra investment of €12,600, 0.2 kg CO2 per kWh of gas and Eurostat household prices for the second half of 2025.",
-    "See BloombergNEF press release of 6 March 2025, ‘Europe’s new emissions trading system expected to have world’s highest carbon price in 2030 at €149’, https://about.bnef.com/insights/commodities/europes-new-emissions-trading-system-expected-to-have-worlds-highest-carbon-price-in-2030-at-e149-bloombergnef-forecast-reveals/.",
-    "See Ideal Heating, ‘Why you should choose Ideal Installer Connect’, https://idealheating.com/blog/why-join-ideal-installer-connect.",
-    "See Worcester Bosch, ‘Clean Heat Cashback’, https://www.worcester-bosch.co.uk/professional/cleanheatcashback."
    ],
    "text_access": "full article text"
   }
