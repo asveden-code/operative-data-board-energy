@@ -1,10 +1,65 @@
 {
- "generated_at": "2026-12-27T08:49Z",
+ "generated_at": "2026-12-28T07:49Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
  },
  "articles": [
+  {
+   "source": "BBC Business",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "date": "2026-12-28",
+   "standfirst": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "paragraphs": [
+    "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.",
+    "He added that he would allow the legislation to move forward without his signature.",
+    "Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
+    "The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.",
+    "The legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries.",
+    "It also asks allies to match US action and limit their own exports.",
+    "The legislation has been criticised by China as \"egregious in nature\", with Beijing warning that it would lead to \"massive disruption and chaos in international supply chains\".",
+    "China added that it \"will resolutely take countermeasures\" to protect its interests.",
+    "The president described the bill as \"hostile and insulting\" to China on Sunday in his Truth Social post, in which he also appeared to refer to Taiwan as part of China.",
+    "\"Remember, almost all Chips are made in China (Taiwan!),\" Trump said. Washington has a longstanding policy of not formally recognising Beijing's sovereignty claims over the island.",
+    "China has long contended that Taiwan is part of its territory. Democratically governed Taiwan has rejected the claim, saying only the Taiwanese people can decide their future.",
+    "Trump argued that the bill would push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers.",
+    "\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" Trump wrote.",
+    "The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soya beans and corn as an example.",
+    "\"Farmers, and everyone else, will be forced to pay a very Big Price,\" he wrote.",
+    "According to reports in the Wall Street Journal and Axios, Trump also privately warned lawmakers in a text message that restricting chip exports could make a Chinese attack on Taiwan \"inevitable\".",
+    "\"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\", a message sent on behalf of the president said, according to reports.",
+    "The BBC has not verified the authenticity of the messages, but contacted the White House for a response.",
+    "Trump's refusal to sign the bill is likely driven by his \"fear of what he has proclaimed is his 'great relationship' with President Xi Jinping,\" said National University of Singapore business lecturer Alex Capri, a trade and geo-economics expert.",
+    "The law would also undermine Trump's chances of achieving a \"brag-worthy trade deal\", including getting China to buy more agricultural products from the US, according to Capri.",
+    "He added that Beijing was likely to respond to the legislation by restricting the export of its rare earths - minerals which are critical to the production of most electronics.",
+    "China holds a near monopoly over the global processing of rare earths and threatened to tighten export restrictions in 2025 to counter Trump's tariff threat.",
+    "The BBC has contacted the Chinese embassy in Washington DC for comment.",
+    "Chinese state media outlet Global Times wrote in a commentary that anyone \"with common sense\" could see that the legislation was a \"trap\" for America's own people, highlighting what it said was the risk to US farmers and businesses.",
+    "The US will \"inevitably pay the price\" for its foreign policy decisions, it added.",
+    "US trading partners including the European Union (EU) and Japan have criticised the its move to tighten chip exports.",
+    "European Council President António Costa said it would intrude on \"autonomous decisions regarding export controls and national security\".",
+    "The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply and Chinese retaliation for complying.",
+    "The legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chip-making machines in the world.",
+    "ASML said it could \"further disrupt\" global supply chains for chips, exacerbate shortages and negatively impact the US, Europe and other economies.",
+    "The most advanced of its machines have never been sold to China, but the law will impose restrictions on older machines and their servicing.",
+    "Tokyo, meanwhile, is concerned that the legislation risks \"undermining the premise that each country conducts export controls while exercising its own sovereignty,\" said Japan's trade minister Ryosei Akazawa.",
+    "In addition to restricting AI chip exports, the legislation requires firms to track products to stop chips being smuggled to restricted countries.",
+    "It was passed following concerns by US lawmakers that chips are being illegally diverted to China after Nvidia boss, Jensen Huang, revealed he had an affair with a businesswoman suspected of being a Chinese spy.",
+    "Lawmakers have become increasingly worried in recent weeks about whether America can maintain its edge over China in the rollout of AI.",
+    "The House of Representatives passed the legislation on 21 December in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority."
+   ],
+   "text_access": "full article text"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+   "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+   "date": "2026-12-27",
+   "standfirst": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+   "paragraphs": [],
+   "text_access": "feed headline and standfirst only"
+  },
   {
    "source": "The Economist",
    "title": "Kenya joins a burgeoning club of African oil producers",
@@ -197,38 +252,6 @@
     "Its open-world format lets players interact with each other, while creators must provide a game description and content maturity label to indicate the appropriate age range.",
     "In its end-of-year overview, it claimed to have over 130 million daily active users in 2026, spending over 90 billion hours on the platform.",
     "Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here."
-   ],
-   "text_access": "full article text"
-  },
-  {
-   "source": "BBC Business",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-   "date": "2026-12-22",
-   "standfirst": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "paragraphs": [
-    "Kalshi is one of the biggest prediction market platforms",
-    "The US Congress on Monday approved a bill to stop federally regulated prediction markets like Kalshi and Polymarket from letting users bet on deaths, wars and other events that could depend on a person's demise.",
-    "The Death Bets Act, which has to be signed by President Donald Trump before becoming law, will apply to firms regulated under the US Commodity Futures Trading Commission (CFTC).",
-    "Online prediction markets are facing growing scrutiny after users appeared to cash in on controversial bets, including those linked to the US military operation that captured ex-Venezuelan President Nicolás Maduro.",
-    "The BBC has contacted the White House, CFTC and major platforms Kalshi and Polymarket for comment.",
-    "The proposed law was passed unanimously in the Senate in November, receiving support from both Democrats and Republicans, before clearing the House on Monday.",
-    "Platforms like Polymarket and Kalshi allow users to bet on the outcomes of real-world events and are among the most popular online prediction markets.",
-    "Kalshi says on its website that violent markets - including those related to war, death and kidnapping - are banned on its platform and not allowed by the CFTC.",
-    "The New York-based firm and its rival Polymarket both say on their sites that insider trading is prohibited.",
-    "While the CFTC already has the authority to block bets it deems \"contrary to the public interest\", the new law would impose an outright ban on specific forms of betting.",
-    "These include contracts related to \"terrorism, assassination, war, a US Armed Forces military operation, or similar activity\".",
-    "It would also prohibit events that are \"reasonably expected\" to depend on the death of a person, according to the bill.",
-    "Democratic Senator Adam Schiff from California, a co-sponsor of the bill along with Utah's Republican Senator John Curtis, said \"there is no justification for gambling on lives, or public benefit to be derived by such a market\".",
-    "Prediction markets have become increasingly popular",
-    "Prediction markets have become increasingly popular in recent years, facilitating tens of billions of dollars in trades.",
-    "But bets on conflicts have also fuelled debate over how the industry should be regulated.",
-    "US leaders have called on authorities to look into trades on online prediction markets.",
-    "New York Congressman Ritchie Torres has urged the CFTC to look into \"highly suspicious trading activity\" related to a US-Iran ceasefire earlier this year, which occurred just hours before a public announcement made by Trump.",
-    "Earlier this year, the White House warned employees against using insider information to place market bets, following a wave of well-timed trades that hinged on crucial moments in the Iran war.",
-    "An Army soldier on the team that seized Maduro was convicted of wire fraud this month after being accused of using military secrets to win over $400,000 in Polymarket bets involving Maduro's downfall.",
-    "Federal prosecutors accused Gannon Ken Van Dyke, 38, of exploiting information he had obtained through his involvement in the raid to place bets on Polymarket.",
-    "He was acquitted on four other charges, including unlawful use of confidential government information for personal gain."
    ],
    "text_access": "full article text"
   },
@@ -607,15 +630,6 @@
    "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
    "date": "2026-12-18",
    "standfirst": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "date": "2026-12-18",
-   "standfirst": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "paragraphs": [],
    "text_access": "feed headline and standfirst only"
   },
@@ -1160,15 +1174,6 @@
    "text_access": "feed headline and standfirst only"
   },
   {
-   "source": "CNBC Economy",
-   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "date": "2026-12-15",
-   "standfirst": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
    "source": "The Economist",
    "title": "Why Muhammad bin Salman is keeping his head down",
    "url": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-keeping-his-head-down",
@@ -1330,15 +1335,6 @@
   },
   {
    "source": "CNBC Economy",
-   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-   "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-   "date": "2026-12-14",
-   "standfirst": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
    "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
    "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
    "date": "2026-12-14",
@@ -1370,33 +1366,6 @@
    "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
    "date": "2026-12-14",
    "standfirst": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "date": "2026-12-13",
-   "standfirst": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "date": "2026-12-13",
-   "standfirst": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-   "paragraphs": [],
-   "text_access": "feed headline and standfirst only"
-  },
-  {
-   "source": "CNBC Economy",
-   "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-   "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-   "date": "2026-12-13",
-   "standfirst": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
    "paragraphs": [],
    "text_access": "feed headline and standfirst only"
   },
@@ -2522,7 +2491,7 @@
    "title": "Meeting the growing global demand for sustainable aviation fuels",
    "url": "https://www.bruegel.org/analysis/meeting-growing-global-demand-sustainable-aviation-fuels",
    "date": "2026-11-26",
-   "standfirst": "",
+   "standfirst": "Sustainable aviation fuel is relatively low emission, but a range of production technologies is needed to prevent current feedstocks from running out",
    "paragraphs": [
     "This is the second of a series of Bruegel-Rhodium Group briefings to compare clean tech deployment and manufacturing trends across Europe, the United States and China. Find the first part of the series here.",
     "Click here to access the European clean tech tracker dataset.",
@@ -3353,30 +3322,6 @@
     "Essential cookies are required in order to view this website and save your cookie preferences.",
     "This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages.",
     "Keeping this cookie enabled helps us to improve our website."
-   ],
-   "text_access": "full article text"
-  },
-  {
-   "source": "NIESR",
-   "title": "Breathing Space, Not a Strategy",
-   "url": "https://niesr.ac.uk/blog/breathing-space-not-strategy",
-   "date": "2026-10-28",
-   "standfirst": "Today’s Budget has seen the Chancellor deliver some ‘breathing space’ to households struggling with cost-of-living pressures via a mild fiscal loosening, most obviously through changes to energy bills and council...",
-   "paragraphs": [
-    "Today’s Budget has seen the Chancellor deliver some ‘breathing space’ to households struggling with cost-of-living pressures via a mild fiscal loosening, most obviously through changes to energy bills and council taxes. Against an already difficult domestic and international macroeconomic backdrop, which has created a strain on the public finances, the net effect of today’s measures has been a reduction in the Chancellor’s buffer against his fiscal rules from £23.6 billion in March to £14.5 billion now. Market reaction to the Budget was subsequently muted. Ten-year gilt yields fell by only a few basis points on Wednesday afternoon, while sterling hardly budged.",
-    "Therefore, while today’s Budget appears to have not resulted in a backlash from the markets, maintaining a backloaded path for tax rises and deferring major fiscal decisions on defence and other spending until the 2027 Spending Review to buy time is not a credible fiscal strategy.",
-    "The ten-year gilt yield has risen by around 100 basis points since February, to around 5.3 per cent. As explained in this blog, some of that rise can be traced to the war in the Middle East and would presumably unwind if there were a resolution. But over half of it likely reflects other factors, including heavy government borrowing worldwide and the AI investment boom, which have pushed up global long-term real interest rates. These are forces that could exert a persistent effect on gilt yields.",
-    "The DMO’s financing remit for 2026-27 has been modestly revised up today by £7.4 billion, taking planned gilt issuance to £250.6 billion. This means taking on additional debt at what could prove to be a persistently higher cost of borrowing.",
-    "Successive economic shocks this century have ratcheted up the debt-to-GDP ratio. After both the global financial crisis and the pandemic, debt stabilised at a higher level.",
-    "But for fiscal policy to act as a shock absorber, the government needs to have adequate capacity to step in and act when the next shock hits the economy. A consistently high debt ratio limits this ability. Therefore, the minimal test of credibility of for today’s budget was whether the Chancellor was willing to stop the debt rising even further.",
-    "The OBR forecasts that policies announced in this budget will lead to increased borrowing over the next three years of £12.4 billion, which will then be followed by a reduction of £7 billion on average in the years after. Based on the forecast paths laid out by the OBR today we can see that our minimal test of credibility was not met with Public Sector Net Debt peaking at around 97 per cent of GDP in 2028-29 before falling only slightly to 96 per cent of GDP in 2031-32, higher than the ratio in August this year of 94 per cent.",
-    "Today’s Budget comes against a fragile global backdrop as the risk of adverse shocks appears to have increased over the past year. Bond markets are jittery and looking for the next shoe to drop",
-    "UK ten-year gilt yields remain the highest in the G7, leaving the public finances exposed to shifts in market sentiment. In our judgement, this strengthens the case for building fiscal buffers. The Chancellor’s decision to reduce headroom by £9 billion therefore leaves the government vulnerable to future shocks.",
-    "This is underscored by the path for debt interest now being higher than was set out in March 2026. By the end of the decade UK debt interest is expected to rise to around £150 billion annually – more than the government currently spends on education.",
-    "A credible fiscal strategy could help to reduce debt interest. Even modest fiscal restraint could deliver a credibility dividend of 10-20 basis points off gilt rates (worth around £1-2 billion a year by the end of the parliament).",
-    "Today’s Budget measures do not attempt to place the debt-to-GDP ratio on a sustained downward path in the medium term. Difficult decisions have, once again, been deferred, leaving the integrity of public finances contingent on good fortune. But hoping for the best is not a credible basis for managing the public finances. This approach leaves the UK government more exposed to renewed market scrutiny in the months ahead.",
-    "The longer the Chancellor delays the necessary adjustment, the larger, and more difficult, these adjustments will be.",
-    "The intersection of migration policy, public opinions and economic reality has become one of the most pressing challenges for successive UK governments. A challenging labour market and falling net migration have exposed…"
    ],
    "text_access": "full article text"
   }
