@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:56Z",
+ "generated_at": "2026-12-30T08:51Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -320,21 +320,6 @@
    }
   ],
   "dem": [
-   {
-    "source": "BBC Business",
-    "title": "UK electric vehicle sales target to be cut by government",
-    "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
-    "date": "2026-12-15",
-    "quote": "The government is preparing to significantly reduce the target for the number of electric vehicles sold in the UK to as little as 53%, the BBC has been told. […] Under the current rules, 80% of new cars sold must be electric vehicles (EV) by 2030. […] Ministers have been discussing reducing that target under pressure from some in the car industry who say the mandate is too ambitious.",
-    "tag": "EV target cut",
-    "verified": "page text",
-    "pieces": [
-     "The government is preparing to significantly reduce the target for the number of electric vehicles sold in the UK to as little as 53%, the BBC has been told.",
-     "Under the current rules, 80% of new cars sold must be electric vehicles (EV) by 2030.",
-     "Ministers have been discussing reducing that target under pressure from some in the car industry who say the mandate is too ambitious."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o#:~:text=The%20government%20is%20preparing%20to%20significantly%20reduce,who%20say%20the%20mandate%20is%20too%20ambitious."
-   },
    {
     "source": "Climate Change Committee",
     "title": "Energy bill increases since the start of the Iran war have been three times higher for a typical fossil fuel household than for a modern electric household",
@@ -870,18 +855,6 @@
     "headline": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
     "standfirst": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
     "link": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html#:~:text=Middle%20East%20oil%20pipeline%20expansions%20will%20reduce%20dependence%20on%20Strait%20of%20Hormuz%20in%202027"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-    "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-    "date": "2026-12-15",
-    "quote": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December. Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
-    "tag": null,
-    "verified": "publisher feed",
-    "headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-    "standfirst": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
-    "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html#:~:text=Gas%20prices%20fall%20to%20the%20lowest%20since%20early%20March%20but%20are%20stubbornly%20high%20for%20mid%2DDecember"
    },
    {
     "source": "Carbon Brief",
