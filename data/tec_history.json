@@ -36,5 +36,24 @@
 "nonren": 37.33
 },
 "register": "2026-12-30"
+},
+"2027-01": {
+"snapshot": {
+"gas": 31.06,
+"windoff": 18.73,
+"windon": 7.64,
+"hydro": 1.0,
+"storage": 7.18,
+"solar": 0.1,
+"thermal": 0.23,
+"biomass": 4.78,
+"pumped": 2.74,
+"nuclear": 6.04,
+"waste": 0.06,
+"base": 10.88,
+"disp": 32.29,
+"nonren": 37.33
+},
+"register": "2026-12-30"
 }
 }

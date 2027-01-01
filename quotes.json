@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:51Z",
+ "generated_at": "2027-01-01T15:20Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -22,6 +22,21 @@
  ],
  "quotes": {
   "cap": [
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "In particular, onshore wind capacity grew by more than 3GW between September 2025 and September 2026, according to trade association RenewableUK. This amounts to a roughly 7% increase in total capacity. […] In addition, the 1.2GW Dogger Bank B and 1.4GW Sofia offshore windfarms started operating off the east coast of England in 2026. More new offshore wind sites started to operate at the end of the year, pointing to a further bump in generation in 2027. […] For example, Hornsea 3 off Norfolk, which at 2.9GW will be the world’s largest offshore windfarm when complete, started generating electricity for the first time in December 2026, as did the 1.4GW East Anglia 3 project off Suffolk.",
+    "tag": "New offshore wind online",
+    "verified": "page text",
+    "pieces": [
+     "In particular, onshore wind capacity grew by more than 3GW between September 2025 and September 2026, according to trade association RenewableUK. This amounts to a roughly 7% increase in total capacity.",
+     "In addition, the 1.2GW Dogger Bank B and 1.4GW Sofia offshore windfarms started operating off the east coast of England in 2026. More new offshore wind sites started to operate at the end of the year, pointing to a further bump in generation in 2027.",
+     "For example, Hornsea 3 off Norfolk, which at 2.9GW will be the world’s largest offshore windfarm when complete, started generating electricity for the first time in December 2026, as did the 1.4GW East Anglia 3 project off Suffolk."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=In%20particular%2C%20onshore%20wind%20capacity%20grew%20by,1.4GW%20East%20Anglia%203%20project%20off%20Suffolk."
+   },
    {
     "source": "Carbon Brief",
     "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
@@ -82,19 +97,6 @@
    },
    {
     "source": "Energy UK",
-    "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
-    "url": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/",
-    "date": "2026-11-11",
-    "quote": "Despite rising costs, supply chain constraints and wider market pressures slowing offshore wind deployment in the EU, the UK remains Europe’s leading offshore wind market. Following the successful CfD Allocation Round 7 (AR7) in 2026, a record 8.4GW of capacity was secured, strengthening an already substantial project pipeline. The UK could therefore account for more than 40% of North Sea offshore wind capacity by 2030, supported by its national target of 43-50GW, the largest national target in the region. Yet greater cooperation to unlock investment is essential: current projections suggest the North Sea will reach only 87GW by 2030 and 257GW by 2050, falling short of the NSEC targets.",
-    "pieces": [
-     "Despite rising costs, supply chain constraints and wider market pressures slowing offshore wind deployment in the EU, the UK remains Europe’s leading offshore wind market. Following the successful CfD Allocation Round 7 (AR7) in 2026, a record 8.4GW of capacity was secured, strengthening an already substantial project pipeline. The UK could therefore account for more than 40% of North Sea offshore wind capacity by 2030, supported by its national target of 43-50GW, the largest national target in the region.[13] Yet greater cooperation to unlock investment is essential: current projections suggest the North Sea will reach only 87GW by 2030 and 257GW by 2050, falling short of the NSEC targets.[14]"
-    ],
-    "tag": "Record auction",
-    "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=Despite%20rising%20costs%2C%20supply%20chain%20constraints%20and,2050%2C%20falling%20short%20of%20the%20NSEC%20targets.%5B14%5D",
-    "verified": "page text"
-   },
-   {
-    "source": "Energy UK",
     "title": "Energy UK responds to the Government’s open letter on connections reform",
     "url": "https://www.energy-uk.org.uk/news/energy-uk-responds-to-the-governments-open-letter-on-connections-reform/",
     "date": "2026-12-18",
@@ -125,18 +127,64 @@
   "gen": [
    {
     "source": "Carbon Brief",
-    "title": "Analysis: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use",
-    "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use",
-    "date": "2026-11-10",
-    "quote": "This is illustrated in the figure below, which shows how increasing demand-driven emissions – which overwhelmingly come from rising energy demand – would have added around 0.78GtCO2 in 2026. However, growth in solar, wind and EVs offset 0.54GtCO2 – or about 69% – of this. The rest of the decline in global fossil fuel emissions between 2025 and 2026 is attributed by the researchers mostly to high energy prices and supply constraints. In other words, clean energy alone was not enough to cut emissions in 2026. The researchers’ central estimate suggests global emissions would have continued to rise had it not been for the energy shock from the Iran war.",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "On the supply side, renewable power generation reached record levels in the UK in 2026, growing by significantly more than the rise in electricity demand. […] (Carbon Brief’s analysis of electricity generation combines data from Great Britain with estimates for Northern Ireland, to provide figures for the UK.) […] Gas generation fell 2TWh year-on-year, with the rise in clean power enough to also cover higher demand and lower net electricity imports, as shown in the figure below. […] In total, renewables supplied more than any other source of electricity, making up nearly 50% of the generation mix.",
+    "tag": "Record renewables",
+    "verified": "page text",
     "pieces": [
-     "This is illustrated in the figure below, which shows how increasing demand-driven emissions – which overwhelmingly come from rising energy demand – would have added around 0.78GtCO2 in 2026. However, growth in solar, wind and EVs offset 0.54GtCO2 – or about 69% – of this.",
-     "The rest of the decline in global fossil fuel emissions between 2025 and 2026 is attributed by the researchers mostly to high energy prices and supply constraints.",
-     "In other words, clean energy alone was not enough to cut emissions in 2026. The researchers’ central estimate suggests global emissions would have continued to rise had it not been for the energy shock from the Iran war."
+     "On the supply side, renewable power generation reached record levels in the UK in 2026, growing by significantly more than the rise in electricity demand.",
+     "(Carbon Brief’s analysis of electricity generation combines data from Great Britain with estimates for Northern Ireland, to provide figures for the UK.)",
+     "Gas generation fell 2TWh year-on-year, with the rise in clean power enough to also cover higher demand and lower net electricity imports, as shown in the figure below.",
+     "In total, renewables supplied more than any other source of electricity, making up nearly 50% of the generation mix."
     ],
-    "tag": "Unusual driver",
-    "link": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use#:~:text=This%20is%20illustrated%20in%20the%20figure%20below%2C,the%20energy%20shock%20from%20the%20Iran%20war.",
-    "verified": "page text"
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=On%20the%20supply%20side%2C%20renewable%20power%20generation,up%20nearly%2050%25%20of%20the%20generation%20mix."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "Despite continued growth of clean power, the government has reportedly “quietly dropped” its target for 95% of electricity to come from low-carbon sources by 2030. […] Consultancy LCP Delta said in 2026 that it expected 83% of Great Britain’s electricity to come from clean sources by 2030, or up to 90% if key interventions are made.",
+    "tag": "2030 target dropped",
+    "verified": "page text",
+    "pieces": [
+     "Despite continued growth of clean power, the government has reportedly “quietly dropped” its target for 95% of electricity to come from low-carbon sources by 2030.",
+     "Consultancy LCP Delta said in 2026 that it expected 83% of Great Britain’s electricity to come from clean sources by 2030, or up to 90% if key interventions are made."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=Despite%20continued%20growth%20of%20clean%20power%2C%20the,to%2090%25%20if%20key%20interventions%20are%20made."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "However, when wind is switched off due to grid constraints, gas-fired power stations in other parts of the country are usually required to turn up, so that demand can be met. […] This increase in gas generation to compensate for curtailed wind also reached a record high of 12TWh, up 24% from 2025. Moreover, the cost of this surged by 93%, compared to 2025, due to high gas prices driven by the crisis in the Middle East. […] As a result, the total cost of grid constraints was up 59% year on year, reaching £2.3bn in 2026.",
+    "tag": "Constraint cost £2.3bn",
+    "verified": "page text",
+    "pieces": [
+     "However, when wind is switched off due to grid constraints, gas-fired power stations in other parts of the country are usually required to turn up, so that demand can be met.",
+     "This increase in gas generation to compensate for curtailed wind also reached a record high of 12TWh, up 24% from 2025. Moreover, the cost of this surged by 93%, compared to 2025, due to high gas prices driven by the crisis in the Middle East.",
+     "As a result, the total cost of grid constraints was up 59% year on year, reaching £2.3bn in 2026."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=However%2C%20when%20wind%20is%20switched%20off%20due,year%20on%20year%2C%20reaching%20%C2%A32.3bn%20in%202026."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "Solar generation rose to 22TWh in 2026 from 20TWh the previous year, helping to push renewables to a total of 163TWh, as shown in the chart below. […] Over the summer, there were more hours of sun than the previous year amid the record-hot temperatures, especially across July. However, this was partly offset by fewer sunshine hours across the spring. […] Solar capacity also increased by nearly 5% between the third quarters of 2025 and 2026 in the UK, which helped to bolster generation. […] Biomass was also up marginally, at 41TWh of generation across 2026. Nuclear generation increased by around 1TWh last year, hitting 37TWh, as the Hartlepool plant in County Durham returned from lengthy outages in 2025.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Solar generation rose to 22TWh in 2026 from 20TWh the previous year, helping to push renewables to a total of 163TWh, as shown in the chart below.",
+     "Over the summer, there were more hours of sun than the previous year amid the record-hot temperatures, especially across July. However, this was partly offset by fewer sunshine hours across the spring.",
+     "Solar capacity also increased by nearly 5% between the third quarters of 2025 and 2026 in the UK, which helped to bolster generation.",
+     "Biomass was also up marginally, at 41TWh of generation across 2026. Nuclear generation increased by around 1TWh last year, hitting 37TWh, as the Hartlepool plant in County Durham returned from lengthy outages in 2025."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=Solar%20generation%20rose%20to%2022TWh%20in%202026,Durham%20returned%20from%20lengthy%20outages%20in%202025."
    },
    {
     "source": "Carbon Brief",
@@ -168,47 +216,6 @@
     "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=And%20it%20has%20been%2C%20since%20the%20war,global%20electricity%20demand%20growth%20was%20over%203%25."
    },
    {
-    "source": "Carbon Brief",
-    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-    "date": "2026-12-09",
-    "quote": "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly. […] For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "The numbers show that – at least – global emissions reach a plateau. This year, 2026, was a bit of an outlier year. We will see what happens. But what I see is that, even though we see a small blip [in] coal-use growth, we see many clean-energy technologies are growing very strongly.",
-     "For example, one, in my view, very important [piece of] data [is that] this year, we expect about 80% of all new power plants built in the world [to be] renewables. So, this is not driven by climate change, but helps to address climate change or CO2 emissions and, as such, I think it is good news for emissions reduction around the world."
-    ],
-    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=The%20numbers%20show%20that%20%E2%80%93%20at%20least,news%20for%20emissions%20reduction%20around%20the%20world."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-    "date": "2026-12-04",
-    "quote": "Now, electrification is being “turbocharged” by the Hormuz crisis, Birol tells Carbon Brief. The WEO adds that global electricity generation is set to increase by around a third over the decade to 2035 under all scenarios, adding demand equivalent to all “advanced economies” today.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Now, electrification is being “turbocharged” by the Hormuz crisis, Birol tells Carbon Brief. The WEO adds that global electricity generation is set to increase by around a third over the decade to 2035 under all scenarios, adding demand equivalent to all “advanced economies” today."
-    ],
-    "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=Now%2C%20electrification%20is%20being%20%E2%80%9Cturbocharged%E2%80%9D%20by%20the,demand%20equivalent%20to%20all%20%E2%80%9Cadvanced%20economies%E2%80%9D%20today."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-    "date": "2026-12-04",
-    "quote": "The IEA sees global coal demand peaking this year, falling to 3% below 2025 levels by 2030, 14% by 2035 and 42% by 2050, as shown in the figure below. […] Renewables are set to expand by a third in the five years to 2030 and by another third to 2035, overtaking all other energy sources in the early 2040s – even in primary energy terms counting the two-thirds of fossil energy that is lost as waste heat. Nuclear is also set for rapid growth.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "The IEA sees global coal demand peaking this year, falling to 3% below 2025 levels by 2030, 14% by 2035 and 42% by 2050, as shown in the figure below.",
-     "Renewables are set to expand by a third in the five years to 2030 and by another third to 2035, overtaking all other energy sources in the early 2040s – even in primary energy terms counting the two-thirds of fossil energy that is lost as waste heat. Nuclear is also set for rapid growth."
-    ],
-    "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=The%20IEA%20sees%20global%20coal%20demand%20peaking,Nuclear%20is%20also%20set%20for%20rapid%20growth."
-   },
-   {
     "source": "Energy UK",
     "title": "Energy UK Explains: Allocation Round 8 and Contracts for Difference",
     "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-8-and-contracts-for-difference-november-2026/",
@@ -225,6 +232,35 @@
    }
   ],
   "trade": [
+   {
+    "source": "BBC Business",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "date": "2026-12-31",
+    "quote": "As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe. […] Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand. […] By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance. […] They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of Neso chief executive Fintan Slye.",
+    "tag": "Exports drained grid",
+    "verified": "page text",
+    "pieces": [
+     "As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.",
+     "Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.",
+     "By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance.",
+     "They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of Neso chief executive Fintan Slye."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo#:~:text=As%20French%20electricity%20prices%20soared%2C%20traders%20at,December%20of%20Neso%20chief%20executive%20Fintan%20Slye."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "date": "2026-12-31",
+    "quote": "The events of 23 June also illustrate how Britain's electricity relationship with its neighbours is changing. Several European grid operators have announced limits on how much electricity Neso can trade with them at short notice amid concerns that its requests were putting their grids under strain. Neso is working with neighbouring grid operators to improve those arrangements.",
+    "tag": "Short-notice trade limits",
+    "verified": "page text",
+    "pieces": [
+     "The events of 23 June also illustrate how Britain's electricity relationship with its neighbours is changing. Several European grid operators have announced limits on how much electricity Neso can trade with them at short notice amid concerns that its requests were putting their grids under strain. Neso is working with neighbouring grid operators to improve those arrangements."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo#:~:text=The%20events%20of%2023%20June%20also%20illustrate,neighbouring%20grid%20operators%20to%20improve%20those%20arrangements."
+   },
    {
     "source": "Energy UK",
     "title": "Energy UK welcomes ambitious UK-EU agreement on energy and climate cooperation",
@@ -291,35 +327,23 @@
     "tag": null,
     "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=The%20costs%20of%20fragmented%20trading%20are%20not,weakening%20the%20commercial%20case%20for%20future%20investment.",
     "verified": "page text"
-   },
-   {
-    "source": "Energy UK",
-    "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
-    "url": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/",
-    "date": "2026-11-11",
-    "quote": "In general, the correlation of stress events between GB and the interconnected continent is low. Looking at periods where prices in Belgium, Denmark, France, or the Netherlands exceeded €200/MWh since 2024, the price in GB was below €200/MWh 74% of the time. With this in mind, efficient interconnection serves both sides. GB’s power system diverges enough from its interconnected neighbours to make it a real asset to be coupled with, acting as a buffer to high prices.",
-    "pieces": [
-     "In general, the correlation of stress events between GB and the interconnected continent is low. Looking at periods where prices in Belgium, Denmark, France, or the Netherlands exceeded €200/MWh since 2024, the price in GB was below €200/MWh 74% of the time.[22] With this in mind, efficient interconnection serves both sides. GB’s power system diverges enough from its interconnected neighbours to make it a real asset to be coupled with, acting as a buffer to high prices."
-    ],
-    "tag": null,
-    "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=In%20general%2C%20the%20correlation%20of%20stress%20events,acting%20as%20a%20buffer%20to%20high%20prices.",
-    "verified": "page text"
-   },
-   {
-    "source": "Energy UK",
-    "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
-    "url": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/",
-    "date": "2026-11-11",
-    "quote": "The climate consequences are equally counterproductive. The studies project that total carbon emissions across the EU and GB increase by 1.5 to 2.4 MtCO₂ annually in the initial years following CBAM implementation, equivalent to the annual emissions of up to 8.3 million cars. This reflects increased curtailment of GB renewable generation, alongside greater gas and coal generation in the EU to compensate for reduced imports.",
-    "pieces": [
-     "The climate consequences are equally counterproductive. The studies project that total carbon emissions across the EU and GB increase by 1.5 to 2.4 MtCO₂ annually in the initial years following CBAM implementation, equivalent to the annual emissions of up to 8.3 million cars. This reflects increased curtailment of GB renewable generation, alongside greater gas and coal generation in the EU to compensate for reduced imports."
-    ],
-    "tag": null,
-    "link": "https://www.energy-uk.org.uk/publications/securing-tomorrow-growth-resilience-and-uk-eu-cooperation/#:~:text=The%20climate%20consequences%20are%20equally%20counterproductive.%20The,the%20EU%20to%20compensate%20for%20reduced%20imports.",
-    "verified": "page text"
    }
   ],
   "dem": [
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "In 2026, electricity demand in Great Britain increased for the third year in a row, marking what appears to be a clear turnaround after a decade of decline. […] Electricity consumption grew by around 4TWh (1.5%) in 2026, based on figures from the National Energy System Operator (Neso).",
+    "tag": "Third annual rise",
+    "verified": "page text",
+    "pieces": [
+     "In 2026, electricity demand in Great Britain increased for the third year in a row, marking what appears to be a clear turnaround after a decade of decline.",
+     "Electricity consumption grew by around 4TWh (1.5%) in 2026, based on figures from the National Energy System Operator (Neso)."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=In%202026%2C%20electricity%20demand%20in%20Great%20Britain,from%20the%20National%20Energy%20System%20Operator%20%28Neso%29."
+   },
    {
     "source": "Climate Change Committee",
     "title": "Energy bill increases since the start of the Iran war have been three times higher for a typical fossil fuel household than for a modern electric household",
@@ -348,6 +372,36 @@
    },
    {
     "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "Across 2026, the analysis suggests that new EVs added around 2TWh of extra electricity demand compared to the previous year. There were nearly 600,000 new battery electric vehicles (BEVs), 300,000 plug-in hybrid vehicles (PHEVs) and 30,000 electric vans. […] BEV sales jumped by more than a third year-on-year in 2026, according to figures from trade association the Society of Motor Manufacturers and Traders (SMMT), while PHEV sales were up more than 40%. BEVs made up a record 34.3% share of sales in November. […] This increase in the number of EVs on the road pushed up the demand for electricity to charge them to more than 8TWh, according to Carbon Brief’s analysis. This is a jump of nearly a third – some 2TWh – as shown in the chart below.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Across 2026, the analysis suggests that new EVs added around 2TWh of extra electricity demand compared to the previous year. There were nearly 600,000 new battery electric vehicles (BEVs), 300,000 plug-in hybrid vehicles (PHEVs) and 30,000 electric vans.",
+     "BEV sales jumped by more than a third year-on-year in 2026, according to figures from trade association the Society of Motor Manufacturers and Traders (SMMT), while PHEV sales were up more than 40%. BEVs made up a record 34.3% share of sales in November.",
+     "This increase in the number of EVs on the road pushed up the demand for electricity to charge them to more than 8TWh, according to Carbon Brief’s analysis. This is a jump of nearly a third – some 2TWh – as shown in the chart below."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=Across%202026%2C%20the%20analysis%20suggests%20that%20new,%E2%80%93%20as%20shown%20in%20the%20chart%20below."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "Carbon Brief’s analysis suggests each 1C of daily average heat above 22C adds around 500MW to electricity demand. Analysis published in 2018 pointed to a similar impact. […] The number of annual cooling degree days in London, Manchester and Birmingham, weighted by their relative population, more than tripled to around 80 days in 2026, according to the Carbon Brief analysis. This is shown in the chart below. […] The scorching heat triggered a roughly 0.7TWh year-on-year rise in summer electricity demand, Carbon Brief estimates, as offices, shops and other buildings turned up the AC.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Carbon Brief’s analysis suggests each 1C of daily average heat above 22C adds around 500MW to electricity demand. Analysis published in 2018 pointed to a similar impact.",
+     "The number of annual cooling degree days in London, Manchester and Birmingham, weighted by their relative population, more than tripled to around 80 days in 2026, according to the Carbon Brief analysis. This is shown in the chart below.",
+     "The scorching heat triggered a roughly 0.7TWh year-on-year rise in summer electricity demand, Carbon Brief estimates, as offices, shops and other buildings turned up the AC."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=Carbon%20Brief%E2%80%99s%20analysis%20suggests%20each%201C%20of,and%20other%20buildings%20turned%20up%20the%20AC."
+   },
+   {
+    "source": "Carbon Brief",
     "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
     "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
     "date": "2026-12-17",
@@ -365,19 +419,6 @@
     "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
     "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
     "date": "2026-12-09",
-    "quote": "Even though we couldn’t see, unfortunately, a “cover decision” [at COP31] in Antalya, over 80 countries agreed to this pledge. And even though our original target was [for electricity to make up] 35% [of global final energy consumption] by 2035, up from 23% now, these 80 countries, if you put them together, their pledges bring us to 33.2%. In my view, [this will] improv[e] energy security. And even with the current electricity mix in the world, global emissions [would] go down from 38bn [tonnes of carbon dioxide, GtCO2] to 30GtCO2 [if the 35% target is achieved globally].",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Even though we couldn’t see, unfortunately, a “cover decision” [at COP31] in Antalya, over 80 countries agreed to this pledge. And even though our original target was [for electricity to make up] 35% [of global final energy consumption] by 2035, up from 23% now, these 80 countries, if you put them together, their pledges bring us to 33.2%. In my view, [this will] improv[e] energy security. And even with the current electricity mix in the world, global emissions [would] go down from 38bn [tonnes of carbon dioxide, GtCO2] to 30GtCO2 [if the 35% target is achieved globally]."
-    ],
-    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=Even%20though%20we%20couldn%E2%80%99t%20see%2C%20unfortunately%2C%20a,%5Bif%20the%2035%25%20target%20is%20achieved%20globally%5D."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-    "date": "2026-12-09",
     "quote": "And it has been, since the war in Iran, the electrification rate – the growth is being turbocharged – because many countries see electrification as an energy security strategy. As a response to that [crisis], countries are thinking – especially [the] energy-importing countries, where more than three-quarters of the global population live – that instead of importing energy, they want to build energy [domestically], and therefore this demand [for electrification] has been turbocharged. […] If I look at the numbers, in the last nine months, while the global energy demand growth was flat – more or less – global electricity demand growth was over 3%.",
     "tag": null,
     "verified": "page text",
@@ -386,26 +427,23 @@
      "If I look at the numbers, in the last nine months, while the global energy demand growth was flat – more or less – global electricity demand growth was over 3%."
     ],
     "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=And%20it%20has%20been%2C%20since%20the%20war,global%20electricity%20demand%20growth%20was%20over%203%25."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-    "date": "2026-12-04",
-    "quote": "Even more remarkably, the WEO says that demand for cooling will drive “more than 40%” of the rise in global useful energy demand over the next decade. It says: […] “[This is] driven by demand not only in countries in the tropics, but also in countries where cooling emerges as a new source of demand growth as a result of heatwaves and warming summers, notably in Europe.” […] Under STEPS, it says electricity demand for space cooling would rise by the equivalent of India’s total electricity demand today, some 1,700 terawatt hours (TWh). Given the efficiency of heat pumps, this would deliver around 7,500TWh of additional useful energy in the form of cooling. […] The WEO says that the rise in cooling demand could be another 40% higher under a “heatwave case”, where stronger and more frequent heatwaves raise levels of AC ownership and use. […] In contrast, it says electricity demand from electric vehicles (EVs) would rise by about 1,600TWh by 2035 and from data centres by about 1,000TWh, with the latter concentrated in the US.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Even more remarkably, the WEO says that demand for cooling will drive “more than 40%” of the rise in global useful energy demand over the next decade. It says:",
-     "“[This is] driven by demand not only in countries in the tropics, but also in countries where cooling emerges as a new source of demand growth as a result of heatwaves and warming summers, notably in Europe.”",
-     "Under STEPS, it says electricity demand for space cooling would rise by the equivalent of India’s total electricity demand today, some 1,700 terawatt hours (TWh). Given the efficiency of heat pumps, this would deliver around 7,500TWh of additional useful energy in the form of cooling.",
-     "The WEO says that the rise in cooling demand could be another 40% higher under a “heatwave case”, where stronger and more frequent heatwaves raise levels of AC ownership and use.",
-     "In contrast, it says electricity demand from electric vehicles (EVs) would rise by about 1,600TWh by 2035 and from data centres by about 1,000TWh, with the latter concentrated in the US."
-    ],
-    "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=Even%20more%20remarkably%2C%20the%20WEO%20says%20that,with%20the%20latter%20concentrated%20in%20the%20US."
    }
   ],
   "dc": [
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "Expanding demand for data centres also lifted electricity demand in 2026, according to Carbon Brief’s analysis. […] Based on figures from real-estate firm CBRE, which says data-centre demand grew by more than 200 megawatts (MW) in 2026, Carbon Brief estimates that their electricity usage could have risen by roughly 0.9TWh – similar to Neso’s estimate of 0.8TWh.",
+    "tag": "2026: +0.9TWh",
+    "verified": "page text",
+    "pieces": [
+     "Expanding demand for data centres also lifted electricity demand in 2026, according to Carbon Brief’s analysis.",
+     "Based on figures from real-estate firm CBRE, which says data-centre demand grew by more than 200 megawatts (MW) in 2026, Carbon Brief estimates that their electricity usage could have risen by roughly 0.9TWh – similar to Neso’s estimate of 0.8TWh."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=Expanding%20demand%20for%20data%20centres%20also%20lifted,%E2%80%93%20similar%20to%20Neso%E2%80%99s%20estimate%20of%200.8TWh."
+   },
    {
     "source": "Oxford Economics",
     "title": "Building the AI Economy: What Happens After the Data Centre Peak",
@@ -434,23 +472,6 @@
     "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=So%2C%20if%20I%20can%20say%20a%20few,%E2%80%93%20will%20be%20driven%20by%20data%20centres."
    },
    {
-    "source": "Carbon Brief",
-    "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-    "date": "2026-12-04",
-    "quote": "Even more remarkably, the WEO says that demand for cooling will drive “more than 40%” of the rise in global useful energy demand over the next decade. It says: […] “[This is] driven by demand not only in countries in the tropics, but also in countries where cooling emerges as a new source of demand growth as a result of heatwaves and warming summers, notably in Europe.” […] Under STEPS, it says electricity demand for space cooling would rise by the equivalent of India’s total electricity demand today, some 1,700 terawatt hours (TWh). Given the efficiency of heat pumps, this would deliver around 7,500TWh of additional useful energy in the form of cooling. […] The WEO says that the rise in cooling demand could be another 40% higher under a “heatwave case”, where stronger and more frequent heatwaves raise levels of AC ownership and use. […] In contrast, it says electricity demand from electric vehicles (EVs) would rise by about 1,600TWh by 2035 and from data centres by about 1,000TWh, with the latter concentrated in the US.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Even more remarkably, the WEO says that demand for cooling will drive “more than 40%” of the rise in global useful energy demand over the next decade. It says:",
-     "“[This is] driven by demand not only in countries in the tropics, but also in countries where cooling emerges as a new source of demand growth as a result of heatwaves and warming summers, notably in Europe.”",
-     "Under STEPS, it says electricity demand for space cooling would rise by the equivalent of India’s total electricity demand today, some 1,700 terawatt hours (TWh). Given the efficiency of heat pumps, this would deliver around 7,500TWh of additional useful energy in the form of cooling.",
-     "The WEO says that the rise in cooling demand could be another 40% higher under a “heatwave case”, where stronger and more frequent heatwaves raise levels of AC ownership and use.",
-     "In contrast, it says electricity demand from electric vehicles (EVs) would rise by about 1,600TWh by 2035 and from data centres by about 1,000TWh, with the latter concentrated in the US."
-    ],
-    "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification#:~:text=Even%20more%20remarkably%2C%20the%20WEO%20says%20that,with%20the%20latter%20concentrated%20in%20the%20US."
-   },
-   {
     "source": "Oxford Economics",
     "title": "Impacts of Unmatched Data Centre Energy Demand",
     "url": "https://www.oxfordeconomics.com/resource/impacts-of-unmatched-data-centre-energy-demand/",
@@ -475,23 +496,39 @@
     "tag": null,
     "verified": "page text",
     "link": "https://www.cornwall-insight.com/press-releases/business-electricity-bills-wont-return-to-2025-levels-this-decade/#:~:text=The%20size%20of%20the%20rise%20varies%20widely.,costs%20will%20grow%20further%20as%20they%20expand."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "Analysis: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use",
-    "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use",
-    "date": "2026-11-10",
-    "quote": "Without solar, wind and EVs, the study estimates that global fossil emissions would have grown by around 1.9% per year over 2019-25 – more than double the actual rate of 0.8% per year. It also finds that the growth in data centres, driven largely by AI, added around 0.03GtCO2 in 2025, or about 2% of the “demand-driven” increase.",
-    "pieces": [
-     "Without solar, wind and EVs, the study estimates that global fossil emissions would have grown by around 1.9% per year over 2019-25 – more than double the actual rate of 0.8% per year.",
-     "It also finds that the growth in data centres, driven largely by AI, added around 0.03GtCO2 in 2025, or about 2% of the “demand-driven” increase."
-    ],
-    "tag": null,
-    "link": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use#:~:text=Without%20solar%2C%20wind%20and%20EVs%2C%20the%20study,or%20about%202%25%20of%20the%20%E2%80%9Cdemand%2Ddriven%E2%80%9D%20increase.",
-    "verified": "page text"
    }
   ],
   "peak": [
+   {
+    "source": "BBC Business",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "date": "2026-12-31",
+    "quote": "As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe. […] Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand. […] By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance. […] They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of Neso chief executive Fintan Slye.",
+    "tag": "23 June near-miss",
+    "verified": "page text",
+    "pieces": [
+     "As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.",
+     "Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.",
+     "By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance.",
+     "They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of Neso chief executive Fintan Slye."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo#:~:text=As%20French%20electricity%20prices%20soared%2C%20traders%20at,December%20of%20Neso%20chief%20executive%20Fintan%20Slye."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "date": "2026-12-31",
+    "quote": "The cost of achieving that balance has more than doubled from around £1.2bn in 2018/19 to £3.1bn last financial year - accounting for 4.3% of a typical price-capped electricity bill, according to Neso. […] And the costs are rising faster than expected. In its annual report, published shortly before Christmas, Neso warned it was likely to need either more funding from the government or to bring forward an increase in charges to electricity companies.",
+    "tag": "Balancing cost £3.1bn",
+    "verified": "page text",
+    "pieces": [
+     "The cost of achieving that balance has more than doubled from around £1.2bn in 2018/19 to £3.1bn last financial year - accounting for 4.3% of a typical price-capped electricity bill, according to Neso.",
+     "And the costs are rising faster than expected. In its annual report, published shortly before Christmas, Neso warned it was likely to need either more funding from the government or to bring forward an increase in charges to electricity companies."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo#:~:text=The%20cost%20of%20achieving%20that%20balance%20has,an%20increase%20in%20charges%20to%20electricity%20companies."
+   },
    {
     "source": "Energy UK",
     "title": "Securing Tomorrow: Growth, resilience and UK-EU cooperation",
@@ -507,16 +544,18 @@
     "verified": "page text"
    },
    {
-    "source": "The Economist",
-    "title": "Will there be blackouts in Britain this winter?",
-    "url": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter",
-    "date": "2026-12-17",
-    "quote": "Will there be blackouts in Britain this winter?. Probably not, but the electricity grid is becoming increasingly dysfunctional",
+    "source": "BBC Business",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "date": "2026-12-31",
+    "quote": "But now engineers are having to intervene much more frequently - instructing generators to increase or reduce output, for example. In June alone, Neso says it took more than 200,000 of these so-called balancing actions. […] In 2003, the government told Parliament that around 2-3% of electricity demand in England and Wales was traded through the balancing mechanism - the market engineers use to make these adjustments. Neso's latest figures show Britain's balancing volumes are now equivalent to around 15% of demand.",
     "tag": null,
-    "verified": "publisher feed",
-    "headline": "Will there be blackouts in Britain this winter?",
-    "standfirst": "Probably not, but the electricity grid is becoming increasingly dysfunctional",
-    "link": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter#:~:text=Will%20there%20be%20blackouts%20in%20Britain%20this%20winter%3F"
+    "verified": "page text",
+    "pieces": [
+     "But now engineers are having to intervene much more frequently - instructing generators to increase or reduce output, for example. In June alone, Neso says it took more than 200,000 of these so-called balancing actions.",
+     "In 2003, the government told Parliament that around 2-3% of electricity demand in England and Wales was traded through the balancing mechanism - the market engineers use to make these adjustments. Neso's latest figures show Britain's balancing volumes are now equivalent to around 15% of demand."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo#:~:text=But%20now%20engineers%20are%20having%20to%20intervene,now%20equivalent%20to%20around%2015%25%20of%20demand."
    },
    {
     "source": "Energy UK",
@@ -659,6 +698,37 @@
   ],
   "gasdem": [
    {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "On the supply side, renewable power generation reached record levels in the UK in 2026, growing by significantly more than the rise in electricity demand. […] (Carbon Brief’s analysis of electricity generation combines data from Great Britain with estimates for Northern Ireland, to provide figures for the UK.) […] Gas generation fell 2TWh year-on-year, with the rise in clean power enough to also cover higher demand and lower net electricity imports, as shown in the figure below. […] In total, renewables supplied more than any other source of electricity, making up nearly 50% of the generation mix.",
+    "tag": "Gas burn -2TWh",
+    "verified": "page text",
+    "pieces": [
+     "On the supply side, renewable power generation reached record levels in the UK in 2026, growing by significantly more than the rise in electricity demand.",
+     "(Carbon Brief’s analysis of electricity generation combines data from Great Britain with estimates for Northern Ireland, to provide figures for the UK.)",
+     "Gas generation fell 2TWh year-on-year, with the rise in clean power enough to also cover higher demand and lower net electricity imports, as shown in the figure below.",
+     "In total, renewables supplied more than any other source of electricity, making up nearly 50% of the generation mix."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=On%20the%20supply%20side%2C%20renewable%20power%20generation,up%20nearly%2050%25%20of%20the%20generation%20mix."
+   },
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "However, when wind is switched off due to grid constraints, gas-fired power stations in other parts of the country are usually required to turn up, so that demand can be met. […] This increase in gas generation to compensate for curtailed wind also reached a record high of 12TWh, up 24% from 2025. Moreover, the cost of this surged by 93%, compared to 2025, due to high gas prices driven by the crisis in the Middle East. […] As a result, the total cost of grid constraints was up 59% year on year, reaching £2.3bn in 2026.",
+    "tag": "Record constraint gas",
+    "verified": "page text",
+    "pieces": [
+     "However, when wind is switched off due to grid constraints, gas-fired power stations in other parts of the country are usually required to turn up, so that demand can be met.",
+     "This increase in gas generation to compensate for curtailed wind also reached a record high of 12TWh, up 24% from 2025. Moreover, the cost of this surged by 93%, compared to 2025, due to high gas prices driven by the crisis in the Middle East.",
+     "As a result, the total cost of grid constraints was up 59% year on year, reaching £2.3bn in 2026."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=However%2C%20when%20wind%20is%20switched%20off%20due,year%20on%20year%2C%20reaching%20%C2%A32.3bn%20in%202026."
+   },
+   {
     "source": "Climate Change Committee",
     "title": "Energy bill increases since the start of the Iran war have been three times higher for a typical fossil fuel household than for a modern electric household",
     "url": "https://www.theccc.org.uk/2026/11/25/assessing-typical-household-energy-bills/",
@@ -682,19 +752,6 @@
     ],
     "tag": "Structural shift",
     "link": "https://www.resolutionfoundation.org/comment/worried-about-next-weeks-price-cap-heres-what-it-means-for-january/#:~:text=Families%20also%20have%20less%20room%20for%20manoeuvre,back%20further%20than%20they%20had%20in%202022%2D23.",
-    "verified": "page text"
-   },
-   {
-    "source": "E3G",
-    "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
-    "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
-    "date": "2026-11-02",
-    "quote": "To help fund the Defence Investment Plan, the Department for Energy Security and Net Zero has cut £2.5bn from the Warm Homes Plan, cutting funding from the heat pump budget by £1bn and cutting £1.5bn of funding to support green loans intended for social housing, innovative businesses and community energy.",
-    "pieces": [
-     "To help fund the Defence Investment Plan, the Department for Energy Security and Net Zero has cut £2.5bn from the Warm Homes Plan, cutting funding from the heat pump budget by £1bn and cutting £1.5bn of funding to support green loans intended for social housing, innovative businesses and community energy."
-    ],
-    "tag": "Budget cut",
-    "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=To%20help%20fund%20the%20Defence%20Investment%20Plan%2C,social%20housing%2C%20innovative%20businesses%20and%20community%20energy.",
     "verified": "page text"
    },
    {
@@ -735,22 +792,23 @@
     "tag": null,
     "link": "https://www.energy-uk.org.uk/publications/heat-networks-a-landmark-year-but-a-hard-road-ahead/#:~:text=Engage%20Consulting%20can%20see%20the%20foundations%20for,by%202050%20are%20not%20yet%20in%20place.",
     "verified": "page text"
-   },
-   {
-    "source": "E3G",
-    "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
-    "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
-    "date": "2026-11-02",
-    "quote": "These cuts weaken national and economic security. Electric energy systems with rooftop solar, domestic batteries, and electric heating are more difficult for hostile actors to attack compared to gas pipelines and terminals. Every home that moves from a gas boiler to a heat pump reduces the UK economy’s exposure to volatile international gas markets, the source of the price shocks households have faced since 2021 and which have cost the UK £183 billion.",
-    "pieces": [
-     "These cuts weaken national and economic security. Electric energy systems with rooftop solar, domestic batteries, and electric heating are more difficult for hostile actors to attack compared to gas pipelines and terminals. Every home that moves from a gas boiler to a heat pump reduces the UK economy’s exposure to volatile international gas markets, the source of the price shocks households have faced since 2021 and which have cost the UK £183 billion."
-    ],
-    "tag": null,
-    "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=These%20cuts%20weaken%20national%20and%20economic%20security.,which%20have%20cost%20the%20UK%20%C2%A3183%20billion.",
-    "verified": "page text"
    }
   ],
   "hp": [
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "Finally, if a similar number of heat pumps were installed in 2026 as in 2025 – around 125,000 – then this would have added around 0.4TWh to national electricity demand […] (Government figures show a fall in the number of retrofit installations due to the end of the ECO energy efficiency scheme, but trade group the Heat Pump Association says that overall sales were “static” in the first part of the year, with growing sales for new builds.)",
+    "tag": "Retrofit installs fall",
+    "verified": "page text",
+    "pieces": [
+     "Finally, if a similar number of heat pumps were installed in 2026 as in 2025 – around 125,000 – then this would have added around 0.4TWh to national electricity demand",
+     "(Government figures show a fall in the number of retrofit installations due to the end of the ECO energy efficiency scheme, but trade group the Heat Pump Association says that overall sales were “static” in the first part of the year, with growing sales for new builds.)"
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=Finally%2C%20if%20a%20similar%20number%20of%20heat,year%2C%20with%20growing%20sales%20for%20new%20builds.%29"
+   },
    {
     "source": "Carbon Brief",
     "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
@@ -779,19 +837,6 @@
     "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=To%20drive%20electrification%2C%20the%20Government%20also%20needs,call%20to%20convert%20to%20a%20heat%20pump."
    },
    {
-    "source": "E3G",
-    "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
-    "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
-    "date": "2026-11-02",
-    "quote": "To help fund the Defence Investment Plan, the Department for Energy Security and Net Zero has cut £2.5bn from the Warm Homes Plan, cutting funding from the heat pump budget by £1bn and cutting £1.5bn of funding to support green loans intended for social housing, innovative businesses and community energy.",
-    "pieces": [
-     "To help fund the Defence Investment Plan, the Department for Energy Security and Net Zero has cut £2.5bn from the Warm Homes Plan, cutting funding from the heat pump budget by £1bn and cutting £1.5bn of funding to support green loans intended for social housing, innovative businesses and community energy."
-    ],
-    "tag": "Budget cut",
-    "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=To%20help%20fund%20the%20Defence%20Investment%20Plan%2C,social%20housing%2C%20innovative%20businesses%20and%20community%20energy.",
-    "verified": "page text"
-   },
-   {
     "source": "Energy UK",
     "title": "Standing charges on gas should go – but electricity is a different story",
     "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
@@ -803,23 +848,21 @@
      "Based on average prices during 2025 and 2026, moving gas standing charge costs to the unit rate would reduce the ‘spark gap’ (electricity unit price to gas unit price ratio) from around 3.7 to 3.2. The analysis assumes a 75% Renewables Obligation discount, discontinuation of the Energy Company Obligation, Warm Home Discount costs included in the unit rate, and 5% VAT on electricity throughout. This makes a considerable dent in lowering the spark gap below 3.0, the point at which heat pump running costs are lower than gas boilers for most households, and therefore key to accelerating electrification over the coming years."
     ],
     "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=Based%20on%20average%20prices%20during%202025%20and,to%20accelerating%20electrification%20over%20the%20coming%20years."
-   },
-   {
-    "source": "E3G",
-    "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
-    "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
-    "date": "2026-11-02",
-    "quote": "UK household energy bills could increase by as much as a quarter, or by £470 a year, in January 2027 due to the closure of the Strait of Hormuz and the resulting surge in global gas prices. This will hurt for households who are already struggling with a cost-of-living crisis. It is also a stark reminder of the UK’s continued dependence on international gas markets and the urgent need to move to a cleaner more-resilient energy system. The Chancellor’s response has been to provide a £100 payment to 20 million households. While this support will offer some short-term relief, it is a one-off measure that does little to reduce long-term dependence on gas or encourage the switch from gas boilers to heat pumps. Reliance on gas means the UK will remain vulnerable to economic shocks and military threats.",
-    "pieces": [
-     "UK household energy bills could increase by as much as a quarter, or by £470 a year, in January 2027 due to the closure of the Strait of Hormuz and the resulting surge in global gas prices. This will hurt for households who are already struggling with a cost-of-living crisis. It is also a stark reminder of the UK’s continued dependence on international gas markets and the urgent need to move to a cleaner more-resilient energy system.",
-     "The Chancellor’s response has been to provide a £100 payment to 20 million households. While this support will offer some short-term relief, it is a one-off measure that does little to reduce long-term dependence on gas or encourage the switch from gas boilers to heat pumps. Reliance on gas means the UK will remain vulnerable to economic shocks and military threats."
-    ],
-    "tag": null,
-    "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=UK%20household%20energy%20bills%20could%20increase%20by,vulnerable%20to%20economic%20shocks%20and%20military%20threats.",
-    "verified": "page text"
    }
   ],
   "brent": [
+   {
+    "source": "CNBC Economy",
+    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "date": "2026-12-31",
+    "quote": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes. Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "tag": "Biggest annual gain in 5 years",
+    "verified": "publisher feed",
+    "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "standfirst": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html#:~:text=Oil%20prices%20post%20biggest%20annual%20gain%20in%205%20years%20as%20Trump%20weighs%20renewed%20Iran%20strikes"
+   },
    {
     "source": "CNBC Economy",
     "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -831,18 +874,6 @@
     "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
     "standfirst": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
     "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html#:~:text=Oil%20gains%20more%20than%205%25%20this%20week%20as%20Iranian%20tanker%20attacks%20spread%20beyond%20Strait%20of%20Hormuz"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-    "date": "2026-12-17",
-    "quote": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-    "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html#:~:text=Oil%20prices%20surge%204%25%20as%20Iran%20escalates%20attacks%20on%20Middle%20East%20tankers"
    },
    {
     "source": "CNBC Economy",
@@ -872,6 +903,36 @@
    }
   ],
   "nbp": [
+   {
+    "source": "BBC Business",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "date": "2027-01-01",
+    "quote": "For electricity, average unit prices have gone up from 26.32p per kilowatt-hour to 32.69p. The electricity price is often pegged to gas, owing to gas-fired generation […] Gas has increased from 7.97p per kilowatt-hour to 10.96p, higher than in the wake of the invasion of Ukraine […] Daily standing charges are now 54.77p for electricity and 29.65p for gas",
+    "tag": "Gas rate above 2022",
+    "verified": "page text",
+    "pieces": [
+     "For electricity, average unit prices have gone up from 26.32p per kilowatt-hour to 32.69p. The electricity price is often pegged to gas, owing to gas-fired generation",
+     "Gas has increased from 7.97p per kilowatt-hour to 10.96p, higher than in the wake of the invasion of Ukraine",
+     "Daily standing charges are now 54.77p for electricity and 29.65p for gas"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo#:~:text=For%20electricity%2C%20average%20unit%20prices%20have%20gone,54.77p%20for%20electricity%20and%2029.65p%20for%20gas"
+   },
+   {
+    "source": "BBC Business",
+    "title": "Household energy bills forecast to fall in spring - but by just 1%",
+    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+    "date": "2026-12-31",
+    "quote": "While wholesale energy costs had risen because of the Middle East conflict, they have started to ease. Cornwall said the wholesale part of a typical annual bill is forecast to be around £130 lower in spring. […] However, that saving will go to \"the rising cost of running and upgrading the energy network\". […] This includes upgrading the main lines that carry power across the country from renewable energy sources such as wind turbines as well as local cables that bring it into homes.",
+    "tag": "Wholesale easing",
+    "verified": "page text",
+    "pieces": [
+     "While wholesale energy costs had risen because of the Middle East conflict, they have started to ease. Cornwall said the wholesale part of a typical annual bill is forecast to be around £130 lower in spring.",
+     "However, that saving will go to \"the rising cost of running and upgrading the energy network\".",
+     "This includes upgrading the main lines that carry power across the country from renewable energy sources such as wind turbines as well as local cables that bring it into homes."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo#:~:text=While%20wholesale%20energy%20costs%20had%20risen%20because,local%20cables%20that%20bring%20it%20into%20homes."
+   },
    {
     "source": "Carbon Brief",
     "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
@@ -928,6 +989,36 @@
    }
   ],
   "power": [
+   {
+    "source": "Carbon Brief",
+    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "date": "2027-01-01",
+    "quote": "However, when wind is switched off due to grid constraints, gas-fired power stations in other parts of the country are usually required to turn up, so that demand can be met. […] This increase in gas generation to compensate for curtailed wind also reached a record high of 12TWh, up 24% from 2025. Moreover, the cost of this surged by 93%, compared to 2025, due to high gas prices driven by the crisis in the Middle East. […] As a result, the total cost of grid constraints was up 59% year on year, reaching £2.3bn in 2026.",
+    "tag": "Constraint cost £2.3bn",
+    "verified": "page text",
+    "pieces": [
+     "However, when wind is switched off due to grid constraints, gas-fired power stations in other parts of the country are usually required to turn up, so that demand can be met.",
+     "This increase in gas generation to compensate for curtailed wind also reached a record high of 12TWh, up 24% from 2025. Moreover, the cost of this surged by 93%, compared to 2025, due to high gas prices driven by the crisis in the Middle East.",
+     "As a result, the total cost of grid constraints was up 59% year on year, reaching £2.3bn in 2026."
+    ],
+    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026#:~:text=However%2C%20when%20wind%20is%20switched%20off%20due,year%20on%20year%2C%20reaching%20%C2%A32.3bn%20in%202026."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "date": "2026-12-31",
+    "quote": "When Neso has few alternatives, gas generators can demand very high prices. […] \"Some of the gas plants are absolutely gouging the markets,\" says Adam Bell, an energy analyst at Stonehaven. […] In a separate incident last year, Neso confirmed it had paid gas generators up to £5,750 a megawatt hour - more than 70 times that year's average wholesale price, according to data from energy analysts Montel.",
+    "tag": "£5,750/MWh",
+    "verified": "page text",
+    "pieces": [
+     "When Neso has few alternatives, gas generators can demand very high prices.",
+     "\"Some of the gas plants are absolutely gouging the markets,\" says Adam Bell, an energy analyst at Stonehaven.",
+     "In a separate incident last year, Neso confirmed it had paid gas generators up to £5,750 a megawatt hour - more than 70 times that year's average wholesale price, according to data from energy analysts Montel."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo#:~:text=When%20Neso%20has%20few%20alternatives%2C%20gas%20generators,according%20to%20data%20from%20energy%20analysts%20Montel."
+   },
    {
     "source": "Carbon Brief",
     "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
@@ -987,46 +1078,19 @@
     "verified": "page text"
    },
    {
-    "source": "E3G",
-    "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
-    "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
-    "date": "2026-11-02",
-    "quote": "The measures announced at the budget accept a principle that E3G, industry and energy experts have long argued for: the cost of public policy should be met by the taxpayer, not loaded onto electricity bills, where it falls hardest on lower-income households and inflates the cost of clean electricity. Before the budget, more than 120 businesses and civil society organisations called for the remaining levies on electricity to be moved into general taxation. This would save households around £100 a year and cut business electricity prices by up to 20% in every postcode. Last year’s Budget moved 75% of Renewables Obligation costs off household bills. This year the government has stopped new levies being added to energy bills. The next step at the 2027 Spending Review is to move all the remaining levies off all electricity bills.",
-    "pieces": [
-     "The measures announced at the budget accept a principle that E3G, industry and energy experts have long argued for: the cost of public policy should be met by the taxpayer, not loaded onto electricity bills, where it falls hardest on lower-income households and inflates the cost of clean electricity. Before the budget, more than 120 businesses and civil society organisations called for the remaining levies on electricity to be moved into general taxation. This would save households around £100 a year and cut business electricity prices by up to 20% in every postcode.",
-     "Last year’s Budget moved 75% of Renewables Obligation costs off household bills. This year the government has stopped new levies being added to energy bills. The next step at the 2027 Spending Review is to move all the remaining levies off all electricity bills."
-    ],
-    "tag": "Policy decision",
-    "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=The%20measures%20announced%20at%20the%20budget%20accept,the%20remaining%20levies%20off%20all%20electricity%20bills.",
-    "verified": "page text"
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
-    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
-    "date": "2026-12-17",
-    "quote": "Adam Bell, an energy analyst at PF Global and former official, welcomed the government’s actions on LinkedIn, writing that “some of the prices charged by particular plants…have been egregious”. […] He tells Carbon Brief that some of the proposed measures could save “about £5-6bn” on the UK’s annual bills when combined with a “central dispatch” system – where power plants are told when to switch on and off.",
+    "source": "BBC Business",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "date": "2026-12-31",
+    "quote": "When the wind blows hard in Scotland, wholesale electricity prices can fall across Britain. The problem is that not enough power lines have been built to take that cheap electricity south, creating bottlenecks in the system. […] However, the market operates as if those bottlenecks didn't exist. The market allows Scottish wind farms to sell their electricity regardless of the bottlenecks and traders can export this apparently abundant cheap power. […] The result is that Neso ends up paying wind farms not to generate electricity while at the same time either paying gas-fired power stations to generate replacement electricity or having to buy back electricity that has previously been exported.",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "Adam Bell, an energy analyst at PF Global and former official, welcomed the government’s actions on LinkedIn, writing that “some of the prices charged by particular plants…have been egregious”.",
-     "He tells Carbon Brief that some of the proposed measures could save “about £5-6bn” on the UK’s annual bills when combined with a “central dispatch” system – where power plants are told when to switch on and off."
+     "When the wind blows hard in Scotland, wholesale electricity prices can fall across Britain. The problem is that not enough power lines have been built to take that cheap electricity south, creating bottlenecks in the system.",
+     "However, the market operates as if those bottlenecks didn't exist. The market allows Scottish wind farms to sell their electricity regardless of the bottlenecks and traders can export this apparently abundant cheap power.",
+     "The result is that Neso ends up paying wind farms not to generate electricity while at the same time either paying gas-fired power stations to generate replacement electricity or having to buy back electricity that has previously been exported."
     ],
-    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=Adam%20Bell%2C%20an%20energy%20analyst%20at%20PF,told%20when%20to%20switch%20on%20and%20off."
-   },
-   {
-    "source": "Carbon Brief",
-    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-    "date": "2026-12-09",
-    "quote": "What could be a game-changer is – looking at how electricity prices are going up in the UK, mainly driven by the natural gas price increases. Because our analysis shows that a big chunk of the time, more than 60% of the time, the UK electric[ity] price is determined by the gas price. […] In my view, it is now time for [the] UK to build a modern, nimble and clean power system – and this can be done in a relatively short period of time. Let’s not forget that the UK built the first modern railway system [some] years ago and there is no reason that [the] UK couldn’t build a modern, nimble, clean and affordable energy system.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "What could be a game-changer is – looking at how electricity prices are going up in the UK, mainly driven by the natural gas price increases. Because our analysis shows that a big chunk of the time, more than 60% of the time, the UK electric[ity] price is determined by the gas price.",
-     "In my view, it is now time for [the] UK to build a modern, nimble and clean power system – and this can be done in a relatively short period of time. Let’s not forget that the UK built the first modern railway system [some] years ago and there is no reason that [the] UK couldn’t build a modern, nimble, clean and affordable energy system."
-    ],
-    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol#:~:text=What%20could%20be%20a%20game%2Dchanger%20is%20%E2%80%93,modern%2C%20nimble%2C%20clean%20and%20affordable%20energy%20system."
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo#:~:text=When%20the%20wind%20blows%20hard%20in%20Scotland%2C,back%20electricity%20that%20has%20previously%20been%20exported."
    }
   ],
   "carbon": [
@@ -1119,6 +1183,49 @@
   ],
   "pricecap": [
    {
+    "source": "BBC Business",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "date": "2027-01-01",
+    "quote": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales. […] The rising costs, which come as temperatures dip, reflect the higher price of wholesale gas, caused primarily by the impact of the Iran war.",
+    "tag": "Cap in force: +26%",
+    "verified": "page text",
+    "pieces": [
+     "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+     "The rising costs, which come as temperatures dip, reflect the higher price of wholesale gas, caused primarily by the impact of the Iran war."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo#:~:text=Regulator%20Ofgem%27s%20new%20price%20cap%20has%20now,by%20the%20impact%20of%20the%20Iran%20war."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "date": "2027-01-01",
+    "quote": "For electricity, average unit prices have gone up from 26.32p per kilowatt-hour to 32.69p. The electricity price is often pegged to gas, owing to gas-fired generation […] Gas has increased from 7.97p per kilowatt-hour to 10.96p, higher than in the wake of the invasion of Ukraine […] Daily standing charges are now 54.77p for electricity and 29.65p for gas",
+    "tag": "Gas rate above 2022",
+    "verified": "page text",
+    "pieces": [
+     "For electricity, average unit prices have gone up from 26.32p per kilowatt-hour to 32.69p. The electricity price is often pegged to gas, owing to gas-fired generation",
+     "Gas has increased from 7.97p per kilowatt-hour to 10.96p, higher than in the wake of the invasion of Ukraine",
+     "Daily standing charges are now 54.77p for electricity and 29.65p for gas"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo#:~:text=For%20electricity%2C%20average%20unit%20prices%20have%20gone,54.77p%20for%20electricity%20and%2029.65p%20for%20gas"
+   },
+   {
+    "source": "BBC Business",
+    "title": "Household energy bills forecast to fall in spring - but by just 1%",
+    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+    "date": "2026-12-31",
+    "quote": "Household gas and electricity bills are forecast to fall next April, according to new analysis, but energy costs will remain close to the highest level since 2023 because of a sharp rise on 1 January. […] Energy consultancy Cornwall Insight predicts that bills will fall by less than 1%, or £18, in spring, leaving a typical home paying £2,148 a year.",
+    "tag": "April: -1% forecast",
+    "verified": "page text",
+    "pieces": [
+     "Household gas and electricity bills are forecast to fall next April, according to new analysis, but energy costs will remain close to the highest level since 2023 because of a sharp rise on 1 January.",
+     "Energy consultancy Cornwall Insight predicts that bills will fall by less than 1%, or £18, in spring, leaving a typical home paying £2,148 a year."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo#:~:text=Household%20gas%20and%20electricity%20bills%20are%20forecast,a%20typical%20home%20paying%20%C2%A32%2C148%20a%20year."
+   },
+   {
     "source": "Carbon Brief",
     "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
     "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
@@ -1133,33 +1240,6 @@
      "The plan acknowledges this situation, calling it “absurd” that “we are still hooked on the price of gas” and stressing that the current system is “only fit for a world of cheap gas”."
     ],
     "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature#:~:text=The%2010%2Dyear%20plan%20specifically%20sets%20out%20a,fit%20for%20a%20world%20of%20cheap%20gas%E2%80%9D."
-   },
-   {
-    "source": "BBC Business",
-    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-    "date": "2026-12-16",
-    "quote": "Suren Thiru, chief economist at ICAEW said if policymakers did get cold feet over a rate rise it would only be a \"temporary reprieve\". […] \"January's eye-watering increase in Ofgem's energy price cap [is] likely to propel inflation above 4%, despite the recent easing in oil and gas prices,\" he said.",
-    "tag": "CPI above 4%",
-    "verified": "page text",
-    "pieces": [
-     "Suren Thiru, chief economist at ICAEW said if policymakers did get cold feet over a rate rise it would only be a \"temporary reprieve\".",
-     "\"January's eye-watering increase in Ofgem's energy price cap [is] likely to propel inflation above 4%, despite the recent easing in oil and gas prices,\" he said."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo#:~:text=Suren%20Thiru%2C%20chief%20economist%20at%20ICAEW%20said,in%20oil%20and%20gas%20prices%2C%22%20he%20said."
-   },
-   {
-    "source": "Cornwall Insight",
-    "title": "Energy Bills Rise in January with Little Relief in Sight for Spring",
-    "url": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/",
-    "date": "2026-11-25",
-    "quote": "Households hoping for some relief in the spring are likely to be disappointed, with Cornwall Insight’s first forecast for April 2027 pointing to only a small 1% fall, leaving a typical bill at £2,151 a year. Currently, bills are expected to stay around £2,000 a year for a typical household for the rest of 2027. However, Ofgem will not set the April figure until February and the past year has shown how quickly the outlook can change.",
-    "pieces": [
-     "Households hoping for some relief in the spring are likely to be disappointed, with Cornwall Insight’s first forecast for April 2027 pointing to only a small 1% fall, leaving a typical bill at £2,151 a year. Currently, bills are expected to stay around £2,000 a year for a typical household for the rest of 2027. However, Ofgem will not set the April figure until February and the past year has shown how quickly the outlook can change."
-    ],
-    "tag": "April: only 1% fall",
-    "verified": "page text",
-    "link": "https://www.cornwall-insight.com/press-releases/energy-bills-rise-in-january-with-little-relief-in-sight-for-spring/#:~:text=Households%20hoping%20for%20some%20relief%20in%20the,shown%20how%20quickly%20the%20outlook%20can%20change."
    },
    {
     "source": "Energy UK",
@@ -1190,35 +1270,50 @@
     "verified": "page text"
    },
    {
-    "source": "Energy UK",
-    "title": "How customers can get additional energy support this winter",
-    "url": "https://www.energy-uk.org.uk/news/how-customers-can-get-additional-energy-support-this-winter/",
-    "date": "2026-12-21",
-    "quote": "High energy bills are continuing to add to cost-of-living pressures faced by people around the country. On 1 January 2027, the energy price cap will rise by around £450, meaning a typical home paying for gas and electricity by direct debit will pay £2,166 annually. […] This will add around £80 onto a typical home’s monthly energy bill for the price cap period from January to the end of March 2027.",
+    "source": "BBC Business",
+    "title": "Household energy bills forecast to fall in spring - but by just 1%",
+    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+    "date": "2026-12-31",
+    "quote": "While wholesale energy costs had risen because of the Middle East conflict, they have started to ease. Cornwall said the wholesale part of a typical annual bill is forecast to be around £130 lower in spring. […] However, that saving will go to \"the rising cost of running and upgrading the energy network\". […] This includes upgrading the main lines that carry power across the country from renewable energy sources such as wind turbines as well as local cables that bring it into homes.",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "High energy bills are continuing to add to cost-of-living pressures faced by people around the country. On 1 January 2027, the energy price cap will rise by around £450, meaning a typical home paying for gas and electricity by direct debit will pay £2,166 annually.",
-     "This will add around £80 onto a typical home’s monthly energy bill for the price cap period from January to the end of March 2027."
+     "While wholesale energy costs had risen because of the Middle East conflict, they have started to ease. Cornwall said the wholesale part of a typical annual bill is forecast to be around £130 lower in spring.",
+     "However, that saving will go to \"the rising cost of running and upgrading the energy network\".",
+     "This includes upgrading the main lines that carry power across the country from renewable energy sources such as wind turbines as well as local cables that bring it into homes."
     ],
-    "link": "https://www.energy-uk.org.uk/news/how-customers-can-get-additional-energy-support-this-winter/#:~:text=High%20energy%20bills%20are%20continuing%20to%20add,January%20to%20the%20end%20of%20March%202027."
-   },
-   {
-    "source": "Energy UK",
-    "title": "Standing charges on gas should go – but electricity is a different story",
-    "url": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/",
-    "date": "2026-12-15",
-    "quote": "As the Government has been keen to point out, moving gas standing charge costs to the unit rate will (all else equal) result in lower bills for around 60% of gas-using households, with an average saving of £45. But that means 40% of those households will face an average increase of around £60. Hardly a slam dunk affordability measure. […] The customers whose bills will increase are those who use more gas, so already face higher costs. They include around three million lower-income households, who are among the most fuel-stressed customers in the country. And nearly three-fifths of families with three or more children will be worse off. So, far from clear that it improves fairness either.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "As the Government has been keen to point out, moving gas standing charge costs to the unit rate will (all else equal) result in lower bills for around 60% of gas-using households, with an average saving of £45. But that means 40% of those households will face an average increase of around £60. Hardly a slam dunk affordability measure.",
-     "The customers whose bills will increase are those who use more gas, so already face higher costs. They include around three million lower-income households, who are among the most fuel-stressed customers in the country. And nearly three-fifths of families with three or more children will be worse off. So, far from clear that it improves fairness either."
-    ],
-    "link": "https://www.energy-uk.org.uk/publications/standing-charges-on-gas-should-go-but-electricity-is-a-different-story/#:~:text=As%20the%20Government%20has%20been%20keen%20to,from%20clear%20that%20it%20improves%20fairness%20either."
+    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo#:~:text=While%20wholesale%20energy%20costs%20had%20risen%20because,local%20cables%20that%20bring%20it%20into%20homes."
    }
   ],
   "baddebt": [
+   {
+    "source": "BBC Business",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "date": "2027-01-01",
+    "quote": "\"With several cold months still ahead of us, people struggling to make ends meet face the prospect of even higher bills when they can least afford them,\" said Matt Hartley, from National Debtline. […] He said clients who had contacted the debt advice charity and were behind on their energy bills typically owed £2,505 - a 12% rise from a year earlier.",
+    "tag": "Arrears +12%",
+    "verified": "page text",
+    "pieces": [
+     "\"With several cold months still ahead of us, people struggling to make ends meet face the prospect of even higher bills when they can least afford them,\" said Matt Hartley, from National Debtline.",
+     "He said clients who had contacted the debt advice charity and were behind on their energy bills typically owed £2,505 - a 12% rise from a year earlier."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo#:~:text=%22With%20several%20cold%20months%20still%20ahead%20of,a%2012%25%20rise%20from%20a%20year%20earlier."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "date": "2027-01-01",
+    "quote": "The warm home discount will take an additional £150 off bills for six million households on benefits this winter, and millions of pensioners are also receiving the winter fuel payment. […] Ofgem is consulting on plans to write off some unmanageable debt built up in recent years by some struggling households.",
+    "tag": "Write-off consultation",
+    "verified": "page text",
+    "pieces": [
+     "The warm home discount will take an additional £150 off bills for six million households on benefits this winter, and millions of pensioners are also receiving the winter fuel payment.",
+     "Ofgem is consulting on plans to write off some unmanageable debt built up in recent years by some struggling households."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo#:~:text=The%20warm%20home%20discount%20will%20take%20an,in%20recent%20years%20by%20some%20struggling%20households."
+   },
    {
     "source": "Energy UK",
     "title": "Vulnerability Commitment: Supplier and debt advice sector collaboration",
@@ -1301,19 +1396,6 @@
      "The price cap allowance assumes an efficient supplier generating a normal rate of return would make an EBIT margin of around 2.5%, which amounts to £52 per typical dual-fuel direct debit customer. Suppliers’ failure to meet this low margin on average over a protracted period is damaging for investability."
     ],
     "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=Ofgem%E2%80%99s%20June%202026%20Supplier%20Financial%20Resilience%20Report,a%20protracted%20period%20is%20damaging%20for%20investability."
-   },
-   {
-    "source": "E3G",
-    "title": "The UK’s 2026 Autumn Budget has laid the ground for cleaner and cheaper electricity. The 2027 Spending Review must build on it",
-    "url": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/",
-    "date": "2026-11-02",
-    "quote": "The Budget makes a start. A new Cost Control Framework will govern what can be charged to energy bills, and no new policy costs will be added until it is in place. The government are offering fixed-price contracts to legacy renewables to lower their windfall profits – though to get a good price for consumers, the government needs to increase the windfall tax on these generators. VAT stays off household electricity until July 2027, the gas standard charge will be abolished, and, as previously announced, 10,000 industrial energy users can apply for energy bill discounts worth a quarter of their current costs.",
-    "pieces": [
-     "The Budget makes a start. A new Cost Control Framework will govern what can be charged to energy bills, and no new policy costs will be added until it is in place. The government are offering fixed-price contracts to legacy renewables to lower their windfall profits – though to get a good price for consumers, the government needs to increase the windfall tax on these generators. VAT stays off household electricity until July 2027, the gas standard charge will be abolished, and, as previously announced, 10,000 industrial energy users can apply for energy bill discounts worth a quarter of their current costs."
-    ],
-    "tag": "Policy proposal",
-    "link": "https://www.e3g.org/news/the-uk-s-2026-autumn-budget-has-laid-the-ground-for-cleaner-and-cheaper-electricity-the-2027-spending-review-must-build-on-it/#:~:text=The%20Budget%20makes%20a%20start.%20A%20new,worth%20a%20quarter%20of%20their%20current%20costs.",
-    "verified": "page text"
    },
    {
     "source": "Energy UK",
@@ -1454,6 +1536,21 @@
   ],
   "switching": [
    {
+    "source": "BBC Business",
+    "title": "Energy bills are soaring - here are four things you can do",
+    "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+    "date": "2027-01-01",
+    "quote": "Energy bills have soared by 26% under prices set by Ofgem's January price cap owing to higher wholesale prices caused by the Iran war. […] In an unusual move, Chancellor John Healey has been writing to millions of families to suggest a fixed-rate tariff could help them. […] Ofgem's latest price cap affects variable tariffs in England, Scotland and Wales until the end of March, but experts say it is possible to keep higher bills in check.",
+    "tag": "Chancellor urges fixing",
+    "verified": "page text",
+    "pieces": [
+     "Energy bills have soared by 26% under prices set by Ofgem's January price cap owing to higher wholesale prices caused by the Iran war.",
+     "In an unusual move, Chancellor John Healey has been writing to millions of families to suggest a fixed-rate tariff could help them.",
+     "Ofgem's latest price cap affects variable tariffs in England, Scotland and Wales until the end of March, but experts say it is possible to keep higher bills in check."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#:~:text=Energy%20bills%20have%20soared%20by%2026%25%20under,possible%20to%20keep%20higher%20bills%20in%20check."
+   },
+   {
     "source": "Energy UK",
     "title": "Energy UK Explains: Market Stabilisation Charge (MSC)",
     "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/",
@@ -1466,6 +1563,21 @@
      "Ofgem decided to reactivate the MSC from 25 November 2026 so, if necessary, it will be used again. While now active, the MSC is only triggered if there is a 10% fall in wholesale costs relative to the price cap wholesale element."
     ],
     "link": "https://www.energy-uk.org.uk/publications/energy-uk-explains-market-stabilisation-charge-msc/#:~:text=The%20Market%20Stabilisation%20Charge%20%28MSC%29%20is%20a,relative%20to%20the%20price%20cap%20wholesale%20element."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Energy bills are soaring - here are four things you can do",
+    "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+    "date": "2027-01-01",
+    "quote": "The trouble is that it is very difficult to work out whether a fixed deal is a good deal at the moment, for those renewing fixed deals or looking for one for the first time. […] Some fixed deals have been available at unit prices below the price cap level. But should energy prices fall sharply later in the year then a longer-term fix might not seem such good value compared with the price cap. […] That said, most energy is used during the coldest months, so getting a lower rate at that time could help. The latest forecast by energy consultancy Cornwall Insight suggests prices may fall by only 1% in April.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The trouble is that it is very difficult to work out whether a fixed deal is a good deal at the moment, for those renewing fixed deals or looking for one for the first time.",
+     "Some fixed deals have been available at unit prices below the price cap level. But should energy prices fall sharply later in the year then a longer-term fix might not seem such good value compared with the price cap.",
+     "That said, most energy is used during the coldest months, so getting a lower rate at that time could help. The latest forecast by energy consultancy Cornwall Insight suggests prices may fall by only 1% in April."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#:~:text=The%20trouble%20is%20that%20it%20is%20very,may%20fall%20by%20only%201%25%20in%20April."
    },
    {
     "source": "Resolution Foundation",
@@ -1499,6 +1611,42 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "date": "2027-01-01",
+    "quote": "Will the Iran war end in 2027? Why experts see a prolonged standoff. A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+    "tag": "Prolonged standoff",
+    "verified": "publisher feed",
+    "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "standfirst": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html#:~:text=Will%20the%20Iran%20war%20end%20in%202027%3F%20Why%20experts%20see%20a%20prolonged%20standoff"
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "date": "2026-12-31",
+    "quote": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes. Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "tag": "Renewed strikes weighed",
+    "verified": "publisher feed",
+    "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "standfirst": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html#:~:text=Oil%20prices%20post%20biggest%20annual%20gain%20in%205%20years%20as%20Trump%20weighs%20renewed%20Iran%20strikes"
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+    "date": "2026-12-31",
+    "quote": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says. The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+    "tag": "Red Sea mines",
+    "verified": "publisher feed",
+    "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "standfirst": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html#:~:text=Houthis%20deploy%20mines%20at%20oil%20chokepoint%20in%20southern%20Red%20Sea%2C%20Saudi%20military%20says"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
     "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
     "date": "2026-12-29",
@@ -1511,30 +1659,6 @@
    },
    {
     "source": "CNBC Economy",
-    "title": "Trump says 'no immediate plan' for new military action against Iran",
-    "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-    "date": "2026-12-23",
-    "quote": "Trump says 'no immediate plan' for new military action against Iran. Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-    "tag": "De-escalation signal",
-    "verified": "publisher feed",
-    "headline": "Trump says 'no immediate plan' for new military action against Iran",
-    "standfirst": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html#:~:text=Trump%20says%20%27no%20immediate%20plan%27%20for%20new%20military%20action%20against%20Iran"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-    "date": "2026-12-21",
-    "quote": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue. Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-    "tag": "No resolution near",
-    "verified": "publisher feed",
-    "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "standfirst": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-    "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html#:~:text=Rubio%20confirms%20U.S.%20is%20not%20close%20to%20resolving%20Iran%20war%20as%20attacks%20in%20Hormuz%20continue"
-   },
-   {
-    "source": "CNBC Economy",
     "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
     "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
     "date": "2026-12-20",
@@ -1544,18 +1668,6 @@
     "headline": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
     "standfirst": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
     "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html#:~:text=Iran%2Dbacked%20Houthis%20strike%20Jeddah%20gas%20company%2C%20Saudi%2Dled%20coalition%20says"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-    "date": "2026-12-18",
-    "quote": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz. Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-    "tag": "Attacks spread",
-    "verified": "publisher feed",
-    "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "standfirst": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-    "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html#:~:text=Oil%20gains%20more%20than%205%25%20this%20week%20as%20Iranian%20tanker%20attacks%20spread%20beyond%20Strait%20of%20Hormuz"
    },
    {
     "source": "Carbon Brief",
